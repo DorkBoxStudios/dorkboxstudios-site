@@ -746,7 +746,7 @@ const GALLERIES = {
     }
   }
 
-  fetch('assets/music/tracks.json')
+  fetch('assets/music/tracks.json?v=3')
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (data && Array.isArray(data.featuredTracks)) {
