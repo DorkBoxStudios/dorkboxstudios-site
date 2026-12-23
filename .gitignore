@@ -1,0 +1,11 @@
+# Prevent accidental commits of secrets, keys, or local temp files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+*.log
+.DS_Store
+Thumbs.db

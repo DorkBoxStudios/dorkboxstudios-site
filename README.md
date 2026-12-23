@@ -24,7 +24,7 @@ const SITE_CONFIG = {
 1. **Create a public GitHub repository** (e.g. `dorkboxstudios-site`).
 2. **Push this folder to GitHub:**
    ```powershell
-   cd C:\Users\Scott\.gemini\antigravity\scratch\dorkbloxstudios-site
+   cd <path-to-your-site-folder>
    git init
    git branch -M main
    git add .
@@ -54,7 +54,7 @@ Remove any old Namecheap parking/redirect records on `@` or `www`. Wait ~5–15 
 
 ## Preview Locally Anytime
 ```powershell
-cd C:\Users\Scott\.gemini\antigravity\scratch\dorkbloxstudios-site
+cd <path-to-your-site-folder>
 py -m http.server 8777
 ```
 Then open `http://localhost:8777`.

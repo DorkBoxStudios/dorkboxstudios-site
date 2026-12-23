@@ -5,7 +5,6 @@
                     "handle":  "@dorkboxstudios",
                     "bio":  "AI-Native Product Builder",
                     "sunoProfileUrl":  "https://suno.com/@dorkboxstudios",
-                    "googleDriveRootUrl":  "https://drive.google.com/drive/folders/14h0EWkmx6XkPoo9HMV-3Evm1VpJXfTr2",
                     "workflow":  [
                                      {
                                          "step":  1,
@@ -61,12 +60,7 @@
                                               "primaryCover":  "assets/music/covers/whatever-im-bored.webp",
                                               "thumb":  "assets/music/thumbs/whatever-im-bored-512.jpg",
                                               "alternateCover":  "assets/music/alternates/whatever-im-bored-dreampop-alt.webp"
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1w9XRLA82z4q7dsysFzySw8RzOVtV7XWb",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1w93lkX84TlMr2_gl2Va1c2iX4eKzviIZ/view",
-                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1Vg3iwPe1D71yL1VX-5jrYAUJja5700kQ/view"
-                                               }
+                                          }
                            },
                            {
                                "slug":  "beautiful-haze",
@@ -98,12 +92,7 @@
                                               "primaryCover":  "assets/music/covers/beautiful-haze.webp",
                                               "thumb":  "assets/music/thumbs/beautiful-haze-512.jpg",
                                               "alternateCover":  "assets/music/alternates/beautiful-haze-vaporwave-alt.webp"
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1oQwRdu0MvS4whsBvFbNmgEs-5nylJjkU",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1nJgUe-ePLhhAI04Nzovbkis19XGnONGB/view",
-                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1OH7u1rZszZPAXbPHK2MszRQJAXl8hpi3/view"
-                                               }
+                                          }
                            },
                            {
                                "slug":  "the-electric-rain",
@@ -133,12 +122,7 @@
                                               "primaryCover":  "assets/music/covers/the-electric-rain.webp",
                                               "thumb":  "assets/music/thumbs/the-electric-rain-512.jpg",
                                               "alternateCover":  "assets/music/alternates/the-electric-rain-glamrock-alt.webp"
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1n8TshB6t8l3gwT01XJ9x77WOqV4lrXir",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1XyB02iy4r8vO6Q8HELow0u5_gzvf4xIJ/view",
-                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1AxdKOTXEHUedpfk6yUx-qH9GzAk_AIGy/view"
-                                               }
+                                          }
                            },
                            {
                                "slug":  "neon-cascade",
@@ -167,12 +151,7 @@
                                               "primaryCover":  "assets/music/covers/neon-cascade.webp",
                                               "thumb":  "assets/music/thumbs/neon-cascade-512.jpg",
                                               "alternateCover":  null
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1aftj_RfL64pcv5byC5m__nGcgZ9mlGlg",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1PacZnlCB369uO5NG5pYObkwDStMZPq-A/view",
-                                                   "alternateFileUrl":  null
-                                               }
+                                          }
                            },
                            {
                                "slug":  "main-character-energy",
@@ -201,12 +180,7 @@
                                               "primaryCover":  "assets/music/covers/main-character-energy.webp",
                                               "thumb":  "assets/music/thumbs/main-character-energy-512.jpg",
                                               "alternateCover":  null
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1BUv1mzyH4JlgCqPHSV31B3gb1dYdK-0e",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1uWYwSQHsnu_I8ZYjR2YOhi2h093q3By4/view",
-                                                   "alternateFileUrl":  null
-                                               }
+                                          }
                            },
                            {
                                "slug":  "pixel-promise",
@@ -235,12 +209,7 @@
                                               "primaryCover":  "assets/music/covers/pixel-promise.webp",
                                               "thumb":  "assets/music/thumbs/pixel-promise-512.jpg",
                                               "alternateCover":  null
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1InKxJXlYn8awcBpXCrKiRI7D4Ghrs4w_",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1tSot6aRRRc8MynnBVQt80fLZf38uzRIs/view",
-                                                   "alternateFileUrl":  null
-                                               }
+                                          }
                            },
                            {
                                "slug":  "starlight-symphony",
@@ -268,12 +237,7 @@
                                               "primaryCover":  "assets/music/covers/starlight-symphony.webp",
                                               "thumb":  "assets/music/thumbs/starlight-symphony-512.jpg",
                                               "alternateCover":  null
-                                          },
-                               "googleDrive":  {
-                                                   "folderUrl":  "https://drive.google.com/drive/folders/1-DaLHmYnzOkN3iw3CRXIgmbPNyus9i56",
-                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1fjwz2g39JQfyVcMoLTTJv-soS60qgcO0/view",
-                                                   "alternateFileUrl":  null
-                                               }
+                                          }
                            }
                        ]
 }
