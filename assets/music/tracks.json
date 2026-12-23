@@ -1,0 +1,279 @@
+﻿{
+    "project":  {
+                    "title":  "Dorkbox Studios â€” AI-Native Music \u0026 Visual Direction Showcase",
+                    "studioName":  "Dorkbox Studios",
+                    "handle":  "@dorkboxstudios",
+                    "bio":  "AI-Native Product Builder",
+                    "sunoProfileUrl":  "https://suno.com/@dorkboxstudios",
+                    "googleDriveRootUrl":  "https://drive.google.com/drive/folders/14h0EWkmx6XkPoo9HMV-3Evm1VpJXfTr2",
+                    "workflow":  [
+                                     {
+                                         "step":  1,
+                                         "phase":  "Sound-Tag Profiling \u0026 Style Engineering",
+                                         "tool":  "Google Gemini",
+                                         "summary":  "Profiled target genres, tempos, production techniques, and mood tags (e.g., slowed \u0026 reverb, dark dream pop, gated reverb, art pop, uplifting trance) and used Gemini to synthesize cohesive Suno style prompts."
+                                     },
+                                     {
+                                         "step":  2,
+                                         "phase":  "Lyric Co-Creation",
+                                         "tool":  "Google Gemini",
+                                         "summary":  "Generated original song lyrics with Gemini tailored directly to each profiled sound signatureâ€”matching vocal cadence, hook repetition, and emotional arcs to each genre."
+                                     },
+                                     {
+                                         "step":  3,
+                                         "phase":  "AI Audio Production",
+                                         "tool":  "Suno",
+                                         "summary":  "Produced and published tracks on Suno under @dorkboxstudios using the Gemini-crafted lyrics and style-tag stacks."
+                                     },
+                                     {
+                                         "step":  4,
+                                         "phase":  "Custom Cover Art Direction \u0026 Asset Pipeline",
+                                         "tool":  "Antigravity + Nano Banana + Google Drive",
+                                         "summary":  "Translated each track\u0027s lyrics and genre tags into bespoke, text-free 1:1 album artwork (plus alternate visual directions), automatically organized and archived into per-song Google Drive folders, and published live on Suno."
+                                     }
+                                 ],
+                    "showcaseAssets":  {
+                                           "heroGrid":  "assets/music/hero-grid.webp",
+                                           "sunoProfileCropped":  "assets/music/suno-profile.webp",
+                                           "sunoProfileFull":  "showcase/suno-profile-full.png"
+                                       }
+                },
+    "featuredTracks":  [
+                           {
+                               "slug":  "whatever-im-bored",
+                               "title":  "Whatever, I\u0027m Bored",
+                               "sunoUrl":  "https://suno.com/song/72238bd4-f80c-41ac-9365-0d11a22267f7",
+                               "primaryGenre":  "Dark Dream Pop / Lo-Fi Goth",
+                               "sunoCategory":  "Dream Pop",
+                               "styleTags":  [
+                                                 "80 BPM",
+                                                 "slowed and reverb",
+                                                 "dark dream pop",
+                                                 "e-girl aesthetic",
+                                                 "jaded punk synth",
+                                                 "minimal lo-fi goth",
+                                                 "hypnotic repeating vocal hook",
+                                                 "melancholic apathy"
+                                             ],
+                               "lyricHook":  "Black eyeliner, static screen... / I don\u0027t care, you know what I mean.",
+                               "artDirection":  "35mm analog bedroom photography lit solely by harsh blue-white CRT TV static, capturing torn fishnets, smudged eyeliner, and spilled cigarette ash in late-night melancholic apathy.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/whatever-im-bored.webp",
+                                              "thumb":  "assets/music/thumbs/whatever-im-bored-512.jpg",
+                                              "alternateCover":  "assets/music/alternates/whatever-im-bored-dreampop-alt.webp"
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1w9XRLA82z4q7dsysFzySw8RzOVtV7XWb",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1w93lkX84TlMr2_gl2Va1c2iX4eKzviIZ/view",
+                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1Vg3iwPe1D71yL1VX-5jrYAUJja5700kQ/view"
+                                               }
+                           },
+                           {
+                               "slug":  "beautiful-haze",
+                               "title":  "Beautiful Haze",
+                               "sunoUrl":  "https://suno.com/song/04b80706-f38d-4387-862f-e33f06fd78c4",
+                               "primaryGenre":  "Slowed \u0026 Reverb / Dream Pop",
+                               "sunoCategory":  "Indie Pop",
+                               "styleTags":  [
+                                                 "Slowed and reverb",
+                                                 "indie pop",
+                                                 "psychedelic pop",
+                                                 "dream pop",
+                                                 "synth-pop",
+                                                 "lo-fi",
+                                                 "atmospheric",
+                                                 "ambient",
+                                                 "ethereal",
+                                                 "chopped and screwed",
+                                                 "vaporwave",
+                                                 "melancholic",
+                                                 "hypnotic",
+                                                 "nostalgic",
+                                                 "reverb-drenched",
+                                                 "chillwave"
+                                             ],
+                               "lyricHook":  "Let the universe bend, let it blur at the edges / We\u0027re dancing on top of the window ledges",
+                               "artDirection":  "Reverb-drenched 35mm twilight dreamscape showing backlit silhouettes dancing weightlessly along a weathered rooftop ledge above fading neon streetlights, framed in lavender-pink mist and bokeh orbs.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/beautiful-haze.webp",
+                                              "thumb":  "assets/music/thumbs/beautiful-haze-512.jpg",
+                                              "alternateCover":  "assets/music/alternates/beautiful-haze-vaporwave-alt.webp"
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1oQwRdu0MvS4whsBvFbNmgEs-5nylJjkU",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1nJgUe-ePLhhAI04Nzovbkis19XGnONGB/view",
+                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1OH7u1rZszZPAXbPHK2MszRQJAXl8hpi3/view"
+                                               }
+                           },
+                           {
+                               "slug":  "the-electric-rain",
+                               "title":  "The Electric Rain",
+                               "sunoUrl":  "https://suno.com/song/655a2af6-fcc8-4159-9027-2813be365cf6",
+                               "primaryGenre":  "Art Pop / Glam Rock",
+                               "sunoCategory":  "ART POP",
+                               "styleTags":  [
+                                                 "ART POP",
+                                                 "ELECTROPOP",
+                                                 "DANCE-POP",
+                                                 "GLAM ROCK",
+                                                 "THEATRICAL",
+                                                 "EXPERIMENTAL",
+                                                 "FASHION-DRIVEN",
+                                                 "HIGH-CONCEPT",
+                                                 "POWER POP",
+                                                 "ANTHEMIC",
+                                                 "ELECTRONIC R\u0026B",
+                                                 "MELODRAMATIC",
+                                                 "SYNTH-HEAVY",
+                                                 "SOULFUL"
+                                             ],
+                               "lyricHook":  "I\u0027m walking out of shadows in a gown of golden light / Washing off the damage in the electronic rain",
+                               "artDirection":  "High-fashion editorial avant-garde photography of a figure in a billowing liquid-gold couture gown bathed in glowing cyan and violet electronic rain, framed by floating mirror shards and towering concrete angels.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/the-electric-rain.webp",
+                                              "thumb":  "assets/music/thumbs/the-electric-rain-512.jpg",
+                                              "alternateCover":  "assets/music/alternates/the-electric-rain-glamrock-alt.webp"
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1n8TshB6t8l3gwT01XJ9x77WOqV4lrXir",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1XyB02iy4r8vO6Q8HELow0u5_gzvf4xIJ/view",
+                                                   "alternateFileUrl":  "https://drive.google.com/file/d/1AxdKOTXEHUedpfk6yUx-qH9GzAk_AIGy/view"
+                                               }
+                           },
+                           {
+                               "slug":  "neon-cascade",
+                               "title":  "Neon Cascade",
+                               "sunoUrl":  "https://suno.com/song/bf474ab5-4d23-4aef-86c1-468eae2fb390",
+                               "primaryGenre":  "80s New Wave / Darkwave",
+                               "sunoCategory":  "Post-Punk",
+                               "styleTags":  [
+                                                 "Vinyl Post-Punk",
+                                                 "Darkwave",
+                                                 "Coldwave",
+                                                 "Synth-Pop",
+                                                 "Gated Reverb",
+                                                 "Drum Machine",
+                                                 "New Wave",
+                                                 "Dance-Pop",
+                                                 "Funk-Infused",
+                                                 "Art Pop",
+                                                 "MTV",
+                                                 "Glamorous",
+                                                 "High-Fashion"
+                                             ],
+                               "lyricHook":  "Oh, the city lights, a shimmering cascade / Another perfect night, a memory made",
+                               "artDirection":  "Authentic 1985 35mm tungsten-film 12-inch vinyl sleeve aesthetic featuring teased hair, electric-blue eyeshadow, shoulder-pad leather blazer, belt-clipped Walkman with orange foam headphones, velvet rope, pop-up headlight sports car, fog mist, and cascading neon light tubes.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/neon-cascade.webp",
+                                              "thumb":  "assets/music/thumbs/neon-cascade-512.jpg",
+                                              "alternateCover":  null
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1aftj_RfL64pcv5byC5m__nGcgZ9mlGlg",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1PacZnlCB369uO5NG5pYObkwDStMZPq-A/view",
+                                                   "alternateFileUrl":  null
+                                               }
+                           },
+                           {
+                               "slug":  "main-character-energy",
+                               "title":  "Main Character Energy",
+                               "sunoUrl":  "https://suno.com/song/7725a61e-e663-49d1-9767-ebfc1e1e72f0",
+                               "primaryGenre":  "Camp Disco / 80s Synth-Pop",
+                               "sunoCategory":  "Pop",
+                               "styleTags":  [
+                                                 "Pop",
+                                                 "Synth-Pop",
+                                                 "Indie Pop",
+                                                 "\u002780s Influence",
+                                                 "Camp",
+                                                 "Theatrical",
+                                                 "Glittery",
+                                                 "Slumber Party Pop",
+                                                 "Anthemic",
+                                                 "Queer Pop",
+                                                 "High Femme Aesthetic",
+                                                 "Disco",
+                                                 "Female Vocals"
+                                             ],
+                               "lyricHook":  "Got that main character energy, watch me twirl / We\u0027re living this life in fluorescent pink!",
+                               "artDirection":  "Maximalist glossy 35mm camp disco photography with a joyful high-femme 80s pop icon in a hot-pink and gold sequined ruffle dress twirling through shattering mirror confetti on a glowing fluorescent-pink dancefloor beneath a giant silver disco ball.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/main-character-energy.webp",
+                                              "thumb":  "assets/music/thumbs/main-character-energy-512.jpg",
+                                              "alternateCover":  null
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1BUv1mzyH4JlgCqPHSV31B3gb1dYdK-0e",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1uWYwSQHsnu_I8ZYjR2YOhi2h093q3By4/view",
+                                                   "alternateFileUrl":  null
+                                               }
+                           },
+                           {
+                               "slug":  "pixel-promise",
+                               "title":  "Pixel Promise",
+                               "sunoUrl":  "https://suno.com/song/8bacc661-0e63-4ad2-91bb-33eab461c2c6",
+                               "primaryGenre":  "Uplifting Trance / Future Bass",
+                               "sunoCategory":  "Trance",
+                               "styleTags":  [
+                                                 "Uplifting Trance",
+                                                 "Melodic EDM",
+                                                 "Future Bass",
+                                                 "Pop-EDM",
+                                                 "Uplifting",
+                                                 "Anthemic",
+                                                 "Vocal-Driven",
+                                                 "Wistful",
+                                                 "Sweet",
+                                                 "Sidechain Pumping",
+                                                 "Supersaw",
+                                                 "Feel-Good",
+                                                 "Crossover"
+                                             ],
+                               "lyricHook":  "The glass is cold, but the message is warm / It\u0027s a Pixel Promise on a digital face",
+                               "artDirection":  "Cinematic melodic-EDM split composition across rain-beaded glass at nightâ€”a hooded youth in cool midnight rain presses palm-to-palm with a radiant golden, coral-pink, and cyan pixelated figure as glowing emotional waveforms bloom across the pane.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/pixel-promise.webp",
+                                              "thumb":  "assets/music/thumbs/pixel-promise-512.jpg",
+                                              "alternateCover":  null
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1InKxJXlYn8awcBpXCrKiRI7D4Ghrs4w_",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1tSot6aRRRc8MynnBVQt80fLZf38uzRIs/view",
+                                                   "alternateFileUrl":  null
+                                               }
+                           },
+                           {
+                               "slug":  "starlight-symphony",
+                               "title":  "Starlight Symphony",
+                               "sunoUrl":  "https://suno.com/song/8abe9a0a-4de0-40e6-ab97-cff8596ea43c",
+                               "primaryGenre":  "Folk-EDM / Progressive House",
+                               "sunoCategory":  "Folk-EDM",
+                               "styleTags":  [
+                                                 "Folk-EDM",
+                                                 "Progressive House",
+                                                 "Melodic",
+                                                 "Uplifting",
+                                                 "Emotional",
+                                                 "Genre-Fusing",
+                                                 "Pop Crossover",
+                                                 "Anthemic",
+                                                 "Vocal-Driven",
+                                                 "Acoustic Elements",
+                                                 "Pentatonic Melodies",
+                                                 "Sentimental"
+                                             ],
+                               "lyricHook":  "Oh, we found the rhythm, a beat in the starry night / Dancing with the cosmos, bathed in the morning light.",
+                               "artDirection":  "Panoramic Folk-EDM sunrise-meets-cosmos artwork: two silhouettes hand-in-hand on a windswept grassy hilltop (acoustic guitar slung on his back) overlooking a glowing distant city valley as dawn rays break and golden sparks rise into swirling celestial symphony ribbons across a deep sapphire Milky Way sky.",
+                               "assets":  {
+                                              "primaryCover":  "assets/music/covers/starlight-symphony.webp",
+                                              "thumb":  "assets/music/thumbs/starlight-symphony-512.jpg",
+                                              "alternateCover":  null
+                                          },
+                               "googleDrive":  {
+                                                   "folderUrl":  "https://drive.google.com/drive/folders/1-DaLHmYnzOkN3iw3CRXIgmbPNyus9i56",
+                                                   "primaryFileUrl":  "https://drive.google.com/file/d/1fjwz2g39JQfyVcMoLTTJv-soS60qgcO0/view",
+                                                   "alternateFileUrl":  null
+                                               }
+                           }
+                       ]
+}

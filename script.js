@@ -115,6 +115,18 @@ const GALLERIES = {
       alt: 'Toy Snatchers 16:9 Ads Manager creative',
       caption: 'Go-Live Launch Kit — High-CTR 1920×1080 Ads Manager creative'
     }
+  ],
+  'suno-showcase': [
+    {
+      src: 'assets/music/hero-grid.webp',
+      alt: 'DorkBox Studios 7-Track AI Music and Cover Art Showcase Grid',
+      caption: 'DorkBox Studios — 7 Original AI-Native Music Releases & Bespoke 1:1 Cover Art'
+    },
+    {
+      src: 'assets/music/suno-profile.webp',
+      alt: 'Live Suno profile for @dorkboxstudios',
+      caption: 'Live Release Proof — suno.com/@dorkboxstudios (7 Published Tracks)'
+    }
   ]
 };
 
@@ -219,6 +231,23 @@ const GALLERIES = {
     });
   });
 
+  // 5b. Suno music interactive view switcher
+  const sunoTabs = document.querySelectorAll('[data-suno-view]');
+  const sunoPanels = document.querySelectorAll('[data-suno-panel]');
+  sunoTabs.forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const view = tab.getAttribute('data-suno-view');
+      sunoTabs.forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+      sunoPanels.forEach((panel) => {
+        panel.classList.toggle('is-active', panel.getAttribute('data-suno-panel') === view);
+      });
+    });
+  });
+
   // 6. Interactive Brand Palette Hex Copy + Toast
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
@@ -256,6 +285,8 @@ const GALLERIES = {
 
   let activeGroup = null;
   let activeIndex = 0;
+  let activeTracks = [];
+  let activeTrackMode = false;
   let lastFocused = null;
 
   function clearModalContent() {
@@ -292,9 +323,119 @@ const GALLERIES = {
   function openGallery(group, index) {
     if (!GALLERIES[group] || !modal) return;
     lastFocused = document.activeElement;
+    activeTrackMode = false;
     activeGroup = group;
     activeIndex = Math.max(0, Math.min(index || 0, GALLERIES[group].length - 1));
     renderGalleryItem();
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (modalClose) modalClose.focus();
+  }
+
+  function renderTrackDetail() {
+    const track = activeTracks[activeIndex];
+    if (!track || !modalContent) return;
+    clearModalContent();
+
+    const wrap = document.createElement('div');
+    wrap.className = 'track-detail-view';
+
+    const img = document.createElement('img');
+    img.className = 'track-detail-art';
+    img.src = track.assets.primaryCover;
+    img.alt = track.title + ' full-resolution 1:1 album cover';
+    wrap.appendChild(img);
+
+    const meta = document.createElement('div');
+    meta.className = 'track-detail-meta';
+
+    const title = document.createElement('h3');
+    title.textContent = track.title;
+    meta.appendChild(title);
+
+    const genre = document.createElement('p');
+    genre.className = 'track-detail-genre';
+    genre.textContent = track.primaryGenre;
+    meta.appendChild(genre);
+
+    if (track.lyricHook) {
+      const quote = document.createElement('blockquote');
+      quote.className = 'track-detail-quote';
+      quote.textContent = '"' + track.lyricHook + '"';
+      meta.appendChild(quote);
+    }
+
+    if (track.artDirection) {
+      const artLabel = document.createElement('p');
+      artLabel.className = 'track-detail-section-label';
+      artLabel.textContent = 'Visual Art Direction';
+      meta.appendChild(artLabel);
+
+      const artNote = document.createElement('p');
+      artNote.className = 'track-detail-art-note';
+      artNote.textContent = track.artDirection;
+      meta.appendChild(artNote);
+    }
+
+    if (Array.isArray(track.styleTags) && track.styleTags.length) {
+      const tagLabel = document.createElement('p');
+      tagLabel.className = 'track-detail-section-label';
+      tagLabel.textContent = 'Profiled Sound Tags (' + track.styleTags.length + ')';
+      meta.appendChild(tagLabel);
+
+      const tagsWrap = document.createElement('div');
+      tagsWrap.className = 'skill-tags';
+      track.styleTags.forEach((tag) => {
+        const span = document.createElement('span');
+        span.textContent = tag;
+        tagsWrap.appendChild(span);
+      });
+      meta.appendChild(tagsWrap);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'track-detail-actions';
+
+    const sunoBtn = document.createElement('a');
+    sunoBtn.className = 'btn btn-primary btn-sm';
+    sunoBtn.href = track.sunoUrl;
+    sunoBtn.target = '_blank';
+    sunoBtn.rel = 'noopener noreferrer';
+    sunoBtn.textContent = 'Listen on Suno ↗';
+    actions.appendChild(sunoBtn);
+
+    if (track.assets && track.assets.alternateCover) {
+      let showingAlt = false;
+      const altBtn = document.createElement('button');
+      altBtn.type = 'button';
+      altBtn.className = 'btn btn-secondary btn-sm';
+      altBtn.textContent = 'Toggle Alternate Cover';
+      altBtn.addEventListener('click', () => {
+        showingAlt = !showingAlt;
+        img.src = showingAlt ? track.assets.alternateCover : track.assets.primaryCover;
+        altBtn.textContent = showingAlt ? 'Show Final Cover' : 'Toggle Alternate Cover';
+      });
+      actions.appendChild(altBtn);
+    }
+
+    meta.appendChild(actions);
+    wrap.appendChild(meta);
+    modalContent.appendChild(wrap);
+
+    if (modalCaption) modalCaption.textContent = track.title + ' — ' + track.primaryGenre;
+    if (modalCounter) modalCounter.textContent = 'TRACK ' + (activeIndex + 1) + ' / ' + activeTracks.length;
+    const showNav = activeTracks.length > 1;
+    if (modalPrev) modalPrev.hidden = !showNav;
+    if (modalNext) modalNext.hidden = !showNav;
+  }
+
+  function openTrackDetail(index) {
+    if (!activeTracks.length || !modal) return;
+    lastFocused = document.activeElement;
+    activeGroup = null;
+    activeTrackMode = true;
+    activeIndex = Math.max(0, Math.min(index || 0, activeTracks.length - 1));
+    renderTrackDetail();
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
     if (modalClose) modalClose.focus();
@@ -304,6 +445,7 @@ const GALLERIES = {
     if (!modal || !modalContent) return;
     lastFocused = document.activeElement;
     activeGroup = null;
+    activeTrackMode = false;
     clearModalContent();
 
     const video = document.createElement('video');
@@ -331,12 +473,18 @@ const GALLERIES = {
     modal.hidden = true;
     document.body.style.overflow = '';
     activeGroup = null;
+    activeTrackMode = false;
     if (lastFocused && typeof lastFocused.focus === 'function') {
       lastFocused.focus();
     }
   }
 
   function stepGallery(delta) {
+    if (activeTrackMode && activeTracks.length) {
+      activeIndex = (activeIndex + delta + activeTracks.length) % activeTracks.length;
+      renderTrackDetail();
+      return;
+    }
     if (!activeGroup || !GALLERIES[activeGroup]) return;
     const len = GALLERIES[activeGroup].length;
     activeIndex = (activeIndex + delta + len) % len;
@@ -380,9 +528,234 @@ const GALLERIES = {
   document.addEventListener('keydown', (e) => {
     if (!modal || modal.hidden) return;
     if (e.key === 'Escape') closeModal();
-    else if (e.key === 'ArrowLeft' && activeGroup) stepGallery(-1);
-    else if (e.key === 'ArrowRight' && activeGroup) stepGallery(1);
+    else if (e.key === 'ArrowLeft' && (activeGroup || activeTrackMode)) stepGallery(-1);
+    else if (e.key === 'ArrowRight' && (activeGroup || activeTrackMode)) stepGallery(1);
   });
+
+  // 7b. Load & render Suno discography + embedded player + alternate cover explorations from tracks.json
+  function getSunoSongId(url) {
+    if (!url) return '';
+    const match = url.match(/\/song\/([a-zA-Z0-9-]+)/);
+    return match ? match[1] : '';
+  }
+
+  let playingTrackIndex = 0;
+
+  function loadTrackInDock(idx, scrollToPlayer) {
+    const track = activeTracks[idx];
+    if (!track) return;
+    playingTrackIndex = idx;
+    const songId = getSunoSongId(track.sunoUrl);
+    const frame = document.getElementById('suno-embed-frame');
+    const titleEl = document.getElementById('suno-now-title');
+    const genreEl = document.getElementById('suno-now-genre');
+    const linkEl = document.getElementById('suno-now-link');
+    const dockEl = document.getElementById('suno-player-dock');
+
+    if (frame && songId) {
+      const embedUrl = 'https://suno.com/embed/' + songId;
+      if (frame.src !== embedUrl) {
+        frame.src = embedUrl;
+      }
+      frame.title = 'Suno player: ' + track.title;
+    }
+    if (titleEl) titleEl.textContent = track.title;
+    if (genreEl) genreEl.textContent = track.primaryGenre;
+    if (linkEl) linkEl.href = track.sunoUrl;
+
+    document.querySelectorAll('#suno-discography-grid .track-card').forEach((cardEl, cardIdx) => {
+      const active = cardIdx === idx;
+      cardEl.classList.toggle('is-playing', active);
+      const btn = cardEl.querySelector('.track-play-btn');
+      if (btn) btn.textContent = active ? '♪ Loaded' : '▶ Play Track';
+    });
+
+    if (scrollToPlayer && dockEl) {
+      dockEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  function renderSunoUI(tracks) {
+    activeTracks = tracks;
+    const grid = document.getElementById('suno-discography-grid');
+    const altGrid = document.getElementById('suno-alt-grid');
+
+    if (grid) {
+      while (grid.firstChild) grid.removeChild(grid.firstChild);
+      tracks.forEach((track, idx) => {
+        const card = document.createElement('div');
+        card.className = 'track-card' + (idx === playingTrackIndex ? ' is-playing' : '');
+
+        const coverBtn = document.createElement('button');
+        coverBtn.type = 'button';
+        coverBtn.className = 'track-cover-btn';
+        coverBtn.setAttribute('aria-label', 'Inspect ' + track.title + ' artwork and details');
+        coverBtn.addEventListener('click', () => openTrackDetail(idx));
+
+        const img = document.createElement('img');
+        img.src = track.assets.thumb;
+        img.alt = track.title + ' album cover art';
+        img.loading = 'lazy';
+        coverBtn.appendChild(img);
+
+        if (track.assets.alternateCover) {
+          const badge = document.createElement('span');
+          badge.className = 'track-cover-badge';
+          badge.textContent = '+ Alt Art';
+          coverBtn.appendChild(badge);
+        }
+        card.appendChild(coverBtn);
+
+        const body = document.createElement('div');
+        body.className = 'track-body';
+
+        const title = document.createElement('h4');
+        title.className = 'track-title';
+        title.textContent = track.title;
+        body.appendChild(title);
+
+        const genre = document.createElement('p');
+        genre.className = 'track-genre';
+        genre.textContent = track.primaryGenre;
+        body.appendChild(genre);
+
+        if (track.lyricHook) {
+          const lyric = document.createElement('p');
+          lyric.className = 'track-lyric';
+          lyric.textContent = '"' + track.lyricHook + '"';
+          body.appendChild(lyric);
+        }
+
+        if (Array.isArray(track.styleTags) && track.styleTags.length) {
+          const tags = document.createElement('div');
+          tags.className = 'track-tags';
+          track.styleTags.slice(0, 3).forEach((tag) => {
+            const s = document.createElement('span');
+            s.textContent = tag;
+            tags.appendChild(s);
+          });
+          if (track.styleTags.length > 3) {
+            const more = document.createElement('span');
+            more.textContent = '+' + (track.styleTags.length - 3);
+            tags.appendChild(more);
+          }
+          body.appendChild(tags);
+        }
+
+        const footer = document.createElement('div');
+        footer.className = 'track-footer';
+
+        const playBtn = document.createElement('button');
+        playBtn.type = 'button';
+        playBtn.className = 'track-play-btn';
+        playBtn.textContent = idx === playingTrackIndex ? '♪ Loaded' : '▶ Play Track';
+        playBtn.addEventListener('click', () => loadTrackInDock(idx, true));
+        footer.appendChild(playBtn);
+
+        const infoBtn = document.createElement('button');
+        infoBtn.type = 'button';
+        infoBtn.className = 'track-info-btn';
+        infoBtn.textContent = 'Details';
+        infoBtn.addEventListener('click', () => openTrackDetail(idx));
+        footer.appendChild(infoBtn);
+
+        body.appendChild(footer);
+        card.appendChild(body);
+        grid.appendChild(card);
+      });
+    }
+
+    if (altGrid) {
+      while (altGrid.firstChild) altGrid.removeChild(altGrid.firstChild);
+      const altGroup = [];
+      tracks.forEach((track, idx) => {
+        if (!track.assets || !track.assets.alternateCover) return;
+        const finalIdx = altGroup.length;
+        altGroup.push({
+          src: track.assets.primaryCover,
+          alt: track.title + ' final release cover',
+          caption: track.title + ' — Final Selected Release Cover'
+        });
+        const altIdx = altGroup.length;
+        altGroup.push({
+          src: track.assets.alternateCover,
+          alt: track.title + ' alternate concept cover',
+          caption: track.title + ' — Alternate Art Direction Concept'
+        });
+
+        const pair = document.createElement('div');
+        pair.className = 'alt-pair-card';
+
+        const head = document.createElement('div');
+        head.className = 'alt-pair-head';
+        const h4 = document.createElement('h4');
+        h4.textContent = track.title;
+        const sub = document.createElement('span');
+        sub.textContent = track.primaryGenre;
+        head.appendChild(h4);
+        head.appendChild(sub);
+        pair.appendChild(head);
+
+        const imgs = document.createElement('div');
+        imgs.className = 'alt-pair-images';
+
+        const finalBtn = document.createElement('button');
+        finalBtn.type = 'button';
+        finalBtn.className = 'alt-img-btn';
+        finalBtn.setAttribute('aria-label', 'Zoom final cover for ' + track.title);
+        finalBtn.addEventListener('click', () => openGallery('suno-alternates', finalIdx));
+        const finalImg = document.createElement('img');
+        finalImg.src = track.assets.thumb;
+        finalImg.alt = track.title + ' final cover';
+        finalImg.loading = 'lazy';
+        const finalLbl = document.createElement('span');
+        finalLbl.className = 'alt-img-label alt-img-label-final';
+        finalLbl.textContent = 'Final Release';
+        finalBtn.appendChild(finalImg);
+        finalBtn.appendChild(finalLbl);
+
+        const altBtn = document.createElement('button');
+        altBtn.type = 'button';
+        altBtn.className = 'alt-img-btn';
+        altBtn.setAttribute('aria-label', 'Zoom alternate cover for ' + track.title);
+        altBtn.addEventListener('click', () => openGallery('suno-alternates', altIdx));
+        const altImg = document.createElement('img');
+        altImg.src = track.assets.alternateCover;
+        altImg.alt = track.title + ' alternate concept';
+        altImg.loading = 'lazy';
+        const altLbl = document.createElement('span');
+        altLbl.className = 'alt-img-label';
+        altLbl.textContent = 'Alt Concept';
+        altBtn.appendChild(altImg);
+        altBtn.appendChild(altLbl);
+
+        imgs.appendChild(finalBtn);
+        imgs.appendChild(altBtn);
+        pair.appendChild(imgs);
+
+        if (track.artDirection) {
+          const note = document.createElement('p');
+          note.className = 'alt-pair-note';
+          note.textContent = track.artDirection;
+          pair.appendChild(note);
+        }
+
+        altGrid.appendChild(pair);
+      });
+      GALLERIES['suno-alternates'] = altGroup;
+    }
+  }
+
+  fetch('assets/music/tracks.json')
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (data && Array.isArray(data.featuredTracks)) {
+        renderSunoUI(data.featuredTracks);
+      }
+    })
+    .catch(() => {
+      // Silent fallback if opened offline without a local HTTP server
+    });
 
   // 8. Scrollspy active nav state
   const sections = ['work', 'pipeline', 'brand', 'resume', 'contact']
