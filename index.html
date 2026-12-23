@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DorkBox Studios — Scott Bush | AI-Native Product Builder &amp; Portfolio</title>
+  <meta name="description" content="Portfolio and technical resume of Scott Bush (WhoisOP), founder of DorkBox Studios — an AI-native creative technology and interactive media studio shipping OAuth web apps, multiplayer games, and automated media pipelines.">
+  <meta name="theme-color" content="#101013">
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dorkboxstudios.com/">
+  <meta property="og:title" content="DorkBox Studios — Scott Bush | AI-Native Portfolio &amp; Resume">
+  <meta property="og:description" content="AI-native creative technology &amp; interactive media studio. Shipped work: Hevygotchi (approved Hevy OAuth 2.0 web app), Winged Roblox Racers, Toy Snatchers, and DorkBox Brand Systems.">
+  <meta property="og:image" content="https://dorkboxstudios.com/assets/brand/og-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="assets/brand/favicon-512.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to projects</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="DorkBox Studios Home">
+        <img src="assets/brand/logo-darkbg.png" alt="DorkBox Studios" class="nav-logo" width="180" height="45">
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#pipeline">AI Pipeline</a>
+        <a href="#brand">Brand System</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Links</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="print-resume-btn" title="Print or save as PDF resume">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/></svg>
+          <span>PDF Resume</span>
+        </button>
+        <a href="#work" class="btn btn-primary btn-sm">Explore Work</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#work">Work</a>
+      <a href="#pipeline">AI Pipeline</a>
+      <a href="#brand">Brand System</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Links</a>
+      <button type="button" class="btn btn-ghost btn-sm" id="mobile-print-btn">Print / Save PDF Resume</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/brand/hero-banner.webp" alt="" class="hero-bg-img">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>DorkBox Studios &middot; Portfolio &amp; Technical Resume</span>
+          </div>
+
+          <h1 id="hero-title">
+            Scott Bush
+            <span class="hero-handle">WhoisOP</span>
+          </h1>
+
+          <p class="hero-role">Founder &amp; AI-Native Product Builder</p>
+
+          <p class="hero-summary">
+            Building <strong>DorkBox Studios</strong> &mdash; an independent AI-native creative technology and interactive media studio. I combine autonomous coding agents, live Model Context Protocol (MCP) engine integrations, Human-in-the-Loop QA, and automated generative media pipelines to ship full-stack OAuth web apps and live multiplayer games from blank canvas to public launch in days.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">
+              <span>View Shipped Work</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#pipeline" class="btn btn-secondary">AI Production Pipeline</a>
+            <a href="#resume" class="btn btn-ghost">Resume Summary</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proof-of-Work Metrics Strip -->
+      <div class="container">
+        <div class="metrics-strip" role="list" aria-label="Key highlights">
+          <div class="metric-item" role="listitem">
+            <span class="metric-value">3 Live</span>
+            <span class="metric-label">Shipped Products (OAuth Web App + 2 Multiplayer Games)</span>
+          </div>
+          <div class="metric-item" role="listitem">
+            <span class="metric-value">Approved</span>
+            <span class="metric-label">Hevy OAuth 2.0 Unlimited Logins (&ldquo;Works with Hevy&rdquo;)</span>
+          </div>
+          <div class="metric-item" role="listitem">
+            <span class="metric-value">5 Devices</span>
+            <span class="metric-label">HITL QA Across iOS, Android, iPad, Desktop &amp; Console</span>
+          </div>
+          <div class="metric-item" role="listitem">
+            <span class="metric-value">60 FPS</span>
+            <span class="metric-label">Automated Capture, Audio &amp; FFmpeg Broadcast Trailers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shipped Work & Case Studies -->
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SHIPPED PRODUCTS &amp; CASE STUDIES</span>
+            <h2 id="work-heading">Commercial Proof-of-Work</h2>
+            <p class="section-lead">
+              Live production software spanning read-only OAuth 2.0 web engineering, real-time multiplayer game systems, server-authoritative monetization, and studio brand design.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Work (4)</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; OAuth</button>
+            <button type="button" class="filter-btn" data-filter="games" role="tab" aria-selected="false">Multiplayer Games</button>
+            <button type="button" class="filter-btn" data-filter="brand" role="tab" aria-selected="false">Brand &amp; Systems</button>
+          </div>
+        </div>
+
+        <div class="case-studies">
+          <!-- CASE STUDY 1: HEVYGOTCHI -->
+          <article class="project-card project-hevy" data-category="web" id="project-hevygotchi">
+            <div class="project-header">
+              <div class="project-title-group">
+                <img src="assets/hevygotchi/logo.png" alt="Hevygotchi pixel-art logo" class="project-icon pixel-art" width="64" height="64">
+                <div>
+                  <div class="badge-row">
+                    <span class="badge badge-live">Live on Render</span>
+                    <span class="badge badge-accent">Works with Hevy &middot; Approved OAuth</span>
+                    <span class="badge badge-neutral">Hevy API Contest</span>
+                    <span class="badge badge-neutral">Zero Dependencies</span>
+                  </div>
+                  <h3>Hevygotchi</h3>
+                  <p class="project-tagline">A retro LCD Tamagotchi powered by Hevy OAuth: skip leg day, hatch a wobbling Chicken-Leg Titan!</p>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="#" class="btn btn-primary btn-sm" id="hevy-live-btn" data-config-link="hevygotchiLiveUrl" target="_blank" rel="noopener noreferrer" hidden>
+                  <span>Try Live App</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-gallery="hevygotchi">
+                  <span>Inspect All 5 Views</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Showcase Switcher -->
+            <div class="hevy-stage">
+              <div class="stage-tabs" role="tablist" aria-label="Hevygotchi showcase views">
+                <button type="button" class="stage-tab is-active" data-hevy-view="desktop" role="tab" aria-selected="true">Desktop Showcase</button>
+                <button type="button" class="stage-tab" data-hevy-view="cards" role="tab" aria-selected="false">Collector Cards (14% vs 95%)</button>
+                <button type="button" class="stage-tab" data-hevy-view="mobile" role="tab" aria-selected="false">Mobile Portrait UX</button>
+              </div>
+
+              <div class="stage-panel is-active" data-hevy-panel="desktop">
+                <button type="button" class="media-frame" data-lightbox-group="hevygotchi" data-lightbox-index="0" aria-label="Open Hevygotchi desktop showcase full screen">
+                  <img src="assets/hevygotchi/desktop-hero.webp" alt="Hevygotchi desktop showcase showing Atomic Purple handheld shell, official Works with Hevy badge, Demo Splits, and Active Pet Diagnostics" loading="eager">
+                  <span class="media-zoom-hint">Click to zoom</span>
+                </button>
+              </div>
+
+              <div class="stage-panel" data-hevy-panel="cards">
+                <div class="cards-compare">
+                  <button type="button" class="compare-card" data-lightbox-group="hevygotchi" data-lightbox-index="1" aria-label="Inspect Chicken-Leg Titan exported collector card">
+                    <span class="compare-pill compare-pill-warn">14% Symmetry &middot; Skip Leg Day</span>
+                    <img src="assets/hevygotchi/card-chicken-leg.webp" alt="Exported 640x848 Collector Card PNG showing Chicken-Leg Titan with 14% symmetry in Atomic Purple shell" loading="lazy">
+                    <span class="compare-caption">Chicken-Leg Titan &mdash; Atomic Purple (640&times;848 PNG)</span>
+                  </button>
+                  <button type="button" class="compare-card" data-lightbox-group="hevygotchi" data-lightbox-index="2" aria-label="Inspect Symmetric Legend exported collector card">
+                    <span class="compare-pill compare-pill-good">95% Symmetry &middot; Hevy Legend Crown</span>
+                    <img src="assets/hevygotchi/card-symmetric-legend.webp" alt="Exported 640x848 Collector Card PNG showing Symmetric Legend with 95% symmetry and Hevy Legend crown in Iron Slate shell" loading="lazy">
+                    <span class="compare-caption">Symmetric Legend &mdash; Iron Slate (640&times;848 PNG)</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="stage-panel" data-hevy-panel="mobile">
+                <div class="mobile-stage-grid">
+                  <button type="button" class="phone-frame" data-lightbox-group="hevygotchi" data-lightbox-index="3" aria-label="Inspect Hevygotchi mobile portrait screenshot">
+                    <img src="assets/hevygotchi/mobile-portrait.webp" alt="Hevygotchi vertical mobile phone showcase at 390x844 showing full handheld and Connect Hevy CTA above the fold" loading="lazy">
+                  </button>
+                  <div class="mobile-stage-notes">
+                    <h4>Engineered for Vertical Mobile Ergonomics</h4>
+                    <p>
+                      Tuned specifically for <code>360px&ndash;480px</code> vertical phones so the entire sculpted handheld shell, 96&times;80 LCD, tactile A/B/C thumb buttons, and primary <strong>Connect Hevy</strong> CTA all fit cleanly above the fold with zero horizontal overflow.
+                    </p>
+                    <ul class="check-list">
+                      <li>4 switchable hardware shell colorways (Atomic Purple, Classic Gray, Cyber Yellow, Iron Slate)</li>
+                      <li>Synthesized Web Audio API 8-bit piezo button chirps &amp; toggleable LCD backlight</li>
+                      <li>Instant 6-preset Demo Sandbox + interactive Proportion Lab sliders</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Key Highlights -->
+            <p class="project-desc">
+              Hevygotchi turns real Hevy workout logs into a retro monochrome LCD virtual pet whose body proportions, mood, and evolutions react directly to a rolling 28-day training split. Officially reviewed and approved by Hevy for unlimited 1-tap read-only OAuth 2.0 logins, and submitted to the Hevy API Contest under <em>Funniest Idea: humor or delight, and it has to work</em>.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h4>1-Tap Read-Only Hevy OAuth 2.0</h4>
+                <p>Zero API keys to paste. Uses strictly read-only scopes (<code>read-workout</code>, <code>read-exercise</code>, <code>read-profile</code>) with the official <em>Works with Hevy</em> badge and <code>/privacy</code> policy.</p>
+              </div>
+              <div class="feature-box">
+                <h4>96&times;80 Custom Pixel-Buffer LCD</h4>
+                <p>HTML5 Canvas raw pixel buffer, 4-shade olive LCD palette, custom 3&times;5 bitmap font, 4 hardware-button screens, modular scaling anatomy, and wobbling top-heavy physics.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Zero-Dependency Stateless Backend</h4>
+                <p>Pure Python 3 standard library. OAuth tokens are compressed and sealed in authenticated-encrypted (<code>SHA-256 CTR + HMAC-SHA256</code>) <code>HttpOnly</code> cookies &mdash; zero database, zero tokens on disk.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Client-Side 640&times;848 PNG Exporter</h4>
+                <p>Generates shareable collector cards matching the active shell colorway, live LCD snapshot, Symmetry %, Evolution tier, and 4 pixel muscle split bars right in the browser.</p>
+              </div>
+            </div>
+
+            <!-- Expandable Deep Dive -->
+            <details class="tech-drawer">
+              <summary>
+                <span>Technical Architecture, Workout Engine &amp; Security Hardening Audit</span>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="drawer-body">
+                <div class="drawer-cols">
+                  <div>
+                    <h5>Workout Split &amp; Evolution Engine (<code>analyzer.py</code>)</h5>
+                    <ul>
+                      <li>Maps 20 official Hevy <code>muscle_group</code> tags (weighted primary + secondary sets, excluding warmups) into 5 visual body zones: <strong>Torso, Arms, Core, Legs, Cardio</strong>.</li>
+                      <li>Computes Symmetry Score (0&ndash;100%), dynamic Archetypes (<em>Chicken-Leg Titan, T-Rex Quadzilla, Curl Bro Goblin, Popeye Gremlin, Symmetric Legend, Rusty Relic</em>), weekly streaks, and workout-name quips.</li>
+                      <li>5 permanent all-time Evolution Tiers: <code>Gym Sprout</code> (0+) &rarr; <code>Dumbbell Imp</code> (5+) &rarr; <code>Barbell Beast</code> (20+) &rarr; <code>Plate Titan</code> (50+) &rarr; <code>Hevy Legend</code> (100+, straight vs. crooked crown).</li>
+                      <li>5 recency moods from <code>Pumped</code> (0&ndash;1d) to <code>Rusty</code> (10d+, literal LCD cobwebs).</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h5>Security Audit &amp; Production Hardening</h5>
+                    <ul>
+                      <li>Signed stateless OAuth CSRF <code>state</code> bound to short-lived <code>HttpOnly</code> cookie to prevent OAuth Login CSRF.</li>
+                      <li>Eliminated all dynamic <code>innerHTML</code> in favor of safe DOM construction (<code>createElement</code> + <code>textContent</code>) to prevent DOM XSS.</li>
+                      <li>Strict response headers: allow-listed <code>Content-Security-Policy</code>, <code>X-Frame-Options: DENY</code>, <code>X-Content-Type-Options: nosniff</code>, <code>Referrer-Policy: no-referrer</code>.</li>
+                      <li>Same-origin POST validation (<code>Sec-Fetch-Site</code> / <code>Origin</code>), bounded 16 KB JSON payloads, finite numeric clamping, and bounded per-user LRU caching.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <div class="skill-tags">
+              <span>Python (Stdlib)</span>
+              <span>OAuth 2.0</span>
+              <span>REST APIs</span>
+              <span>HTML5 Canvas</span>
+              <span>Web Audio API</span>
+              <span>App Security &amp; CSP</span>
+              <span>Google Antigravity</span>
+              <span>Render</span>
+            </div>
+          </article>
+
+          <!-- CASE STUDY 2: WINGED ROBLOX RACERS -->
+          <article class="project-card" data-category="games" id="project-winged-racers">
+            <div class="project-header">
+              <div class="project-title-group">
+                <img src="assets/winged-racers/icon.webp" alt="Winged Roblox Racers game icon" class="project-icon" width="64" height="64">
+                <div>
+                  <div class="badge-row">
+                    <span class="badge badge-live">Live on Roblox</span>
+                    <span class="badge badge-accent">Blank Canvas via Agentic AI</span>
+                    <span class="badge badge-neutral">1080p 60 FPS Trailer</span>
+                    <span class="badge badge-neutral">Hybrid Monetization</span>
+                  </div>
+                  <h3>Winged Roblox Racers</h3>
+                  <p class="project-tagline">Fast 2.5D side-scrolling arcade racer built from scratch with volumetric neon sky-gates, live sky chaos, and animated avatar wings.</p>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://www.roblox.com/games/123914300374924/Winged-Roblox-Racers" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  <span>Play on Roblox</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-video="assets/winged-racers/trailer.mp4" data-video-title="Winged Roblox Racers — 60 FPS Gameplay Trailer" data-video-poster="assets/winged-racers/hero.webp">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none"/></svg>
+                  <span>Watch 60 FPS Trailer</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="media-showcase">
+              <div class="media-top-row">
+                <div class="video-poster-card">
+                  <div class="video-poster-media">
+                    <img src="assets/winged-racers/hero.webp" alt="Winged Roblox Racers front-page hero artwork showing winged avatars racing through glowing neon sky-gates" loading="lazy">
+                    <div class="video-poster-overlay">
+                      <button type="button" class="play-circle-btn" data-open-video="assets/winged-racers/trailer.mp4" data-video-title="Winged Roblox Racers — 60 FPS Gameplay Trailer" data-video-poster="assets/winged-racers/hero.webp" aria-label="Play Winged Roblox Racers 60 FPS trailer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>
+                      </button>
+                      <span class="poster-label">Play 60 FPS Trailer</span>
+                    </div>
+                  </div>
+                  <span class="thumb-caption">Official 60 FPS Gameplay Trailer</span>
+                </div>
+
+                <button type="button" class="thumb-tile thumb-featured" data-lightbox-group="winged-racers" data-lightbox-index="0" aria-label="Inspect 2x2 live gameplay and mobile UI grid">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/winged-racers/grid-2x2.webp" alt="2x2 live gameplay and mobile UI showcase showing 3D pillars, UFO cow abduction, Confetti Storm 2X, Top Flyers leaderboard, and Revive modal" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">2&times;2 Live Gameplay &amp; Mobile UI Grid</span>
+                </button>
+              </div>
+
+              <div class="media-strip-row">
+                <button type="button" class="thumb-tile" data-lightbox-group="winged-racers" data-lightbox-index="1" aria-label="Inspect HD gameplay action screenshot">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/winged-racers/hd-action.webp" alt="Winged Roblox Racers HD in-game action frame" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">HD In-Game Action</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="winged-racers" data-lightbox-index="2" aria-label="Inspect live UFO cow sky event screenshot">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/winged-racers/ufo-events.webp" alt="Winged Roblox Racers live parallax sky event featuring UFO abducting a cow" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Live SkyEvents (UFO)</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="winged-racers" data-lightbox-index="3" aria-label="Inspect mobile leaderboard UI">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/winged-racers/mobile-ui.webp" alt="Unified DorkBox Studios mobile Top Flyers leaderboard UI" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Mobile UI Kit</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="winged-racers" data-lightbox-index="4" aria-label="Inspect front-page progression thumbnail and ad creatives">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/winged-racers/thumb-progression.webp" alt="Winged Roblox Racers wing progression front-page thumbnail" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">+4 Art &amp; Ad Creatives</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              Built end-to-end from a blank canvas via voice- and prompt-directed agentic workflows wired directly into a live 3D engine through MCP. Players equip 8 animated wing sets with rainbow trails, race through glowing volumetric pillars across 5 shifting biomes, trigger dynamic weather multipliers, and compete on Global Top 10 leaderboards.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h4>Volumetric 3D Pillars &amp; Live SkyEvents</h4>
+                <p>Sculpted brushed-metal sky-gates with glowing neon rings and <code>PointLight</code> gaps, paired with parallax sky events: banner planes, UFO cow abductions, drones, flocks, dragons, and witches.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Retention, Weather &amp; Leaderboards</h4>
+                <p>8 animated <code>Motor6D</code> wing sets, 3 power-ups, Rainbow Fever 2X, Dynamic Weather storms, 12-hour Free Lucky Spin, Mini-Missions, and <code>OrderedDataStore</code> Global Top 10 rankings.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Unified Responsive UI Kit (<code>UIStyle</code>)</h4>
+                <p>Reusable studio UI kit with dynamic <code>UIScale</code> viewport fitting, zero border clipping, clean text layering, and automatic mobile thumbstick hiding for unobstructed 1-tap play.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Hybrid Server-Authoritative Monetization</h4>
+                <p>Integrated <code>AdService</code> Rewarded Video Ads (Free Revive) with automatic Day-1 fallback to a 15 R$ Instant Revive Developer Product fulfilled server-side via <code>ProcessReceipt</code>.</p>
+              </div>
+            </div>
+
+            <details class="tech-drawer">
+              <summary>
+                <span>Engineering Systems &amp; Automated 60 FPS Broadcast Pipeline</span>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="drawer-body">
+                <div class="drawer-cols">
+                  <div>
+                    <h5>Gameplay &amp; Procedural World Engineering</h5>
+                    <ul>
+                      <li>Procedural smooth rolling terrain + turquoise river valley with forgiving 2.5D arcade physics and portrait/landscape adaptive camera framing.</li>
+                      <li>5 live shifting worlds: <em>Skyline Meadow, Candy Clouds, Neon Pulse, Golden Sunset, Cosmic Galaxy</em>.</li>
+                      <li>Rotating <strong>Dynamic Weather</strong> multipliers (<em>Confetti Storm 2X, Electric Sky Storm, Rainbow Starfall 2X</em>).</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h5>Automated 60 FPS Capture &amp; Marketing Ops</h5>
+                    <ul>
+                      <li>Recorded zero-crash autopilot HD gameplay (<code>1904&times;848</code>) paired with clean internal 48 kHz stereo game audio.</li>
+                      <li>Scripted <code>ffmpeg</code> mastering into 16:9 widescreen &amp; 9:16 vertical 60 FPS trailers, plus front-page thumbnails and 4 Ads Manager creatives.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <div class="skill-tags">
+              <span>Live MCP Coding</span>
+              <span>Luau</span>
+              <span>Voice-Driven AI Dev</span>
+              <span>Motor6D &amp; 3D Systems</span>
+              <span>OrderedDataStore</span>
+              <span>AdService + ProcessReceipt</span>
+              <span>FFmpeg 60 FPS Pipeline</span>
+            </div>
+          </article>
+
+          <!-- CASE STUDY 3: TOY SNATCHERS -->
+          <article class="project-card" data-category="games" id="project-toy-snatchers">
+            <div class="project-header">
+              <div class="project-title-group">
+                <img src="assets/toy-snatchers/icon.webp" alt="Toy Snatchers game icon" class="project-icon" width="64" height="64">
+                <div>
+                  <div class="badge-row">
+                    <span class="badge badge-live">Live on Roblox</span>
+                    <span class="badge badge-accent">Server-Authoritative</span>
+                    <span class="badge badge-neutral">5-Platform HITL QA</span>
+                    <span class="badge badge-neutral">Full Launch Kit</span>
+                  </div>
+                  <h3>Toy Snatchers</h3>
+                  <p class="project-tagline">Vibrant multiplayer stealth-and-collect adventure across giant themed rooms with 60+ rare toys, pet hatching, and rebirth loops.</p>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://www.roblox.com/games/127334326837118/Toy-Snatchers" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                  <span>Play on Roblox</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" data-open-video="assets/toy-snatchers/trailer.mp4" data-video-title="Toy Snatchers — Official Gameplay Trailer" data-video-poster="assets/toy-snatchers/hero.webp">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none"/></svg>
+                  <span>Watch Trailer</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="media-showcase">
+              <div class="media-top-row">
+                <div class="video-poster-card">
+                  <div class="video-poster-media">
+                    <img src="assets/toy-snatchers/hero.webp" alt="Toy Snatchers hero thumbnail: Don't Wake the Giant, Grab Toys, Hatch Pets" loading="lazy">
+                    <div class="video-poster-overlay">
+                      <button type="button" class="play-circle-btn" data-open-video="assets/toy-snatchers/trailer.mp4" data-video-title="Toy Snatchers — Official Gameplay Trailer" data-video-poster="assets/toy-snatchers/hero.webp" aria-label="Play Toy Snatchers trailer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>
+                      </button>
+                      <span class="poster-label">Play Gameplay Trailer</span>
+                    </div>
+                  </div>
+                  <span class="thumb-caption">Official Gameplay Trailer</span>
+                </div>
+
+                <button type="button" class="thumb-tile thumb-featured" data-lightbox-group="toy-snatchers" data-lightbox-index="0" aria-label="Inspect Toy Snatchers 2x2 gameplay and collectibles grid">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/toy-snatchers/grid-2x2.webp" alt="2x2 portfolio grid showing Kitchen Chase, Basement stealth, Legendary Pets, and Legendary Toys" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">2&times;2 Live Gameplay &amp; Collectibles</span>
+                </button>
+              </div>
+
+              <div class="media-strip-row">
+                <button type="button" class="thumb-tile" data-lightbox-group="toy-snatchers" data-lightbox-index="1" aria-label="Inspect Kitchen Chase live screenshot">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/toy-snatchers/kitchen-chase.webp" alt="Toy Snatchers live Kitchen Chase gameplay screenshot" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Kitchen Chase</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="toy-snatchers" data-lightbox-index="2" aria-label="Inspect Basement stealth screenshot">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/toy-snatchers/basement.webp" alt="Toy Snatchers Basement level screenshot" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Basement Room</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="toy-snatchers" data-lightbox-index="3" aria-label="Inspect Legendary Pets lineup">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/toy-snatchers/pets-lineup.webp" alt="Toy Snatchers Legendary Pets lineup showcase" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Legendary Pets</span>
+                </button>
+                <button type="button" class="thumb-tile" data-lightbox-group="toy-snatchers" data-lightbox-index="4" aria-label="Inspect Legendary Toys lineup and ad creative">
+                  <div class="thumb-img-wrap">
+                    <img src="assets/toy-snatchers/toys-lineup.webp" alt="Toy Snatchers Legendary Toys lineup showcase" loading="lazy">
+                  </div>
+                  <span class="thumb-caption">Legendary Toys &amp; Ad</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              A multiplayer stealth-and-collect world where players sneak through 6 giant themed rooms (Bedroom, Kitchen, Game Room, Pink Room, Craft Room, Basement), hide from patrolling giants, hatch 18+ pets, collect 60+ rare/legendary/secret toys, and rebirth for progression.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h4>Anti-Exploit Security &amp; Persistence</h4>
+                <p>Audited economy and purchase flows for strict server-authoritative validation; verified anti-duping <code>DataStore</code> session locking across live multiplayer servers.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Cross-Platform HITL UI Polish</h4>
+                <p>Eliminated topbar overlap (chat/mic safe margins), modal Z-index bugs, and TV safe-zone clipping across iPhone, Android, iPad, Desktop, Xbox, and PlayStation.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Milestone Badge System</h4>
+                <p>Designed custom artwork and wired 5 server-side <code>BadgeService</code> triggers: <em>First Toy Snatched, Pet Whisperer, Lucky Legend, Basement Explorer, Rebirth Master</em>.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Go-Live Marketing &amp; Ad Ops</h4>
+                <p>Delivered 16:9 thumbnails, 1024&times;1024 icon, 45s widescreen &amp; vertical trailers (clean single-song edit), and 5 high-CTR Ads Manager creatives + campaign playbook.</p>
+              </div>
+            </div>
+
+            <details class="tech-drawer">
+              <summary>
+                <span>Security Audit, Device Compatibility &amp; Launch Operations</span>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="drawer-body">
+                <div class="drawer-cols">
+                  <div>
+                    <h5>Backend Integrity &amp; Device Auditing</h5>
+                    <ul>
+                      <li>Confirmed all economy mutations and reward grants run server-side with anti-duping session locks.</li>
+                      <li>Evaluated VR ergonomics and tuned Playable Devices configuration for optimal launch retention and zero UI clipping on console/mobile.</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h5>End-to-End Storefront Assets</h5>
+                    <ul>
+                      <li>Produced 18-pet and rare-toy showcase galleries for storefront conversion and social promotion.</li>
+                      <li>Mastered 45-second 16:9 and 9:16 trailers with zero audio clipping plus 5 targeted 1920&times;1080 Ads Manager variants.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <div class="skill-tags">
+              <span>Server-Authoritative Architecture</span>
+              <span>DataStore Session Locking</span>
+              <span>BadgeService</span>
+              <span>Cross-Platform QA</span>
+              <span>Live MCP Debugging</span>
+              <span>Ads Creative Strategy</span>
+            </div>
+          </article>
+
+          <!-- CASE STUDY 4: DORKBOX BRAND SYSTEM -->
+          <article class="project-card" data-category="brand" id="brand">
+            <div class="project-header">
+              <div class="project-title-group">
+                <img src="assets/brand/emblem.webp" alt="DorkBox Studios Crimson Red emblem" class="project-icon" width="64" height="64">
+                <div>
+                  <div class="badge-row">
+                    <span class="badge badge-accent">Brand &amp; Design System</span>
+                    <span class="badge badge-neutral">12-Asset Web Kit</span>
+                    <span class="badge badge-neutral">6-Platform Social Identity</span>
+                  </div>
+                  <h3>DorkBox Studios &mdash; Brand &amp; Multi-Platform Identity</h3>
+                  <p class="project-tagline">Studio-grade geometric Crimson Red identity engineered across web, community storefronts, and 6 social platforms via multi-agent art direction.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-showcase-grid">
+              <div class="brand-surface brand-surface-dark">
+                <span class="surface-label">Dark UI Wordmark</span>
+                <img src="assets/brand/logo-darkbg.png" alt="DorkBox Studios dark background horizontal logo" loading="lazy">
+              </div>
+              <div class="brand-surface brand-surface-light">
+                <span class="surface-label">Light / Press Kit Wordmark</span>
+                <img src="assets/brand/logo-lightbg.png" alt="DorkBox Studios light background horizontal logo" loading="lazy">
+              </div>
+              <div class="brand-palette-card">
+                <span class="surface-label">Interactive Brand Palette (Click to Copy Hex)</span>
+                <div class="swatches">
+                  <button type="button" class="swatch" data-copy-hex="#E41930" style="--swatch:#E41930"><span>Crimson</span><code>#E41930</code></button>
+                  <button type="button" class="swatch" data-copy-hex="#AA0E22" style="--swatch:#AA0E22"><span>Crimson Dark</span><code>#AA0E22</code></button>
+                  <button type="button" class="swatch" data-copy-hex="#101013" style="--swatch:#101013"><span>Jet Black</span><code>#101013</code></button>
+                  <button type="button" class="swatch" data-copy-hex="#19191E" style="--swatch:#19191E"><span>Charcoal</span><code>#19191E</code></button>
+                  <button type="button" class="swatch" data-copy-hex="#26262E" style="--swatch:#26262E"><span>Slate Border</span><code>#26262E</code></button>
+                  <button type="button" class="swatch swatch-light" data-copy-hex="#C8CCD6" style="--swatch:#C8CCD6"><span>Cool Gray</span><code>#C8CCD6</code></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h4>Bold Geometric Emblem Suite</h4>
+                <p>Minimalist Crimson Red emblem inspired by AAA game studio marks, paired with dark/light horizontal logos, stacked transparent wordmark, and 512/64px favicons.</p>
+              </div>
+              <div class="feature-box">
+                <h4>12-Asset Web Graphics Kit</h4>
+                <p>Includes 1920&times;1080 hero banner (with open left composition for typography), 1920&times;600 headers, 1200&times;630 OpenGraph share card, featured cards, and documented <code>Brand-Guide.md</code>.</p>
+              </div>
+              <div class="feature-box">
+                <h4>6-Platform Social Media Kit</h4>
+                <p>Consistent avatars, banners, watermarks, and offline screens tailored for YouTube, Twitch, Instagram, X (Twitter), Threads, and TikTok.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Multi-Agent Typography QA</h4>
+                <p>Orchestrated parallel generative subagents with strict visual review gates to enforce consistent hex values, contrast ratios, and crisp typography across every deliverable.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI-Native Engineering & Production Pipeline -->
+    <section class="section section-alt" id="pipeline" aria-labelledby="pipeline-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">HOW IT&rsquo;S BUILT</span>
+            <h2 id="pipeline-heading">AI-Native Engineering &amp; Production Pipeline</h2>
+            <p class="section-lead">
+              AI applied as a systematic engineering multiplier &mdash; connecting live tooling, multi-agent orchestration, structured QA, and automated broadcast pipelines rather than ad-hoc chat prompts.
+            </p>
+          </div>
+        </div>
+
+        <div class="pipeline-grid">
+          <div class="pipeline-card">
+            <span class="pipeline-num">01</span>
+            <h3>Live MCP Coding &amp; Engine Orchestration</h3>
+            <p>Connected autonomous coding agents directly to a live 3D game engine via <strong>Model Context Protocol (MCP)</strong> to inspect scene graphs, edit client/server modules, execute live playtests, read runtime logs, and iterate without manual copy-pasting.</p>
+            <div class="mini-tags"><span>MCP</span><span>Agentic Workflows</span><span>Client-Server Luau</span></div>
+          </div>
+
+          <div class="pipeline-card">
+            <span class="pipeline-num">02</span>
+            <h3>Voice &amp; Prompt-Driven Rapid Prototyping</h3>
+            <p>Built <em>Winged Roblox Racers</em> and <em>Hevygotchi</em> from blank canvas through rapid voice- and prompt-directed sprints &mdash; shipping procedural 3D worlds, custom pixel-buffer renderers, OAuth backends, and physics tuning in days.</p>
+            <div class="mini-tags"><span>Rapid Prototyping</span><span>Systems Design</span><span>Google Antigravity</span></div>
+          </div>
+
+          <div class="pipeline-card">
+            <span class="pipeline-num">03</span>
+            <h3>Human-in-the-Loop (HITL) Multi-Device QA</h3>
+            <p>Conducted structured real-device and emulator verification across <strong>iOS, Android, iPad, Desktop, and Console (Xbox/PS5)</strong>, directing automated visual captures and pixel-level fixes for safe zones, stroke clipping, and mobile ergonomics.</p>
+            <div class="mini-tags"><span>HITL QA</span><span>Responsive UI/UX</span><span>Visual Verification</span></div>
+          </div>
+
+          <div class="pipeline-card">
+            <span class="pipeline-num">04</span>
+            <h3>Multi-Agent Generative Media &amp; Brand Systems</h3>
+            <p>Orchestrated parallel generative image subagents to ship cohesive storefront art, 1024&times;1024 icons, high-CTR ad creatives, studio emblems, a 12-asset web kit, and a 6-platform social identity with strict brand QA.</p>
+            <div class="mini-tags"><span>Multi-Agent Ops</span><span>Art Direction</span><span>Ad Optimization</span></div>
+          </div>
+
+          <div class="pipeline-card pipeline-card-wide">
+            <span class="pipeline-num">05</span>
+            <h3>Automated 60 FPS Video, Audio &amp; Cloud Pipelines</h3>
+            <p>Combined autonomous in-engine gameplay autopilot capture, internal 48 kHz stereo audio extraction, scripted <code>ffmpeg</code> 1080p 60 FPS mastering (16:9 widescreen + 9:16 vertical Shorts/TikTok), and CLI cloud asset deployment with rate-limit backoff.</p>
+            <div class="mini-tags"><span>FFmpeg Automation</span><span>60 FPS Mastering</span><span>PowerShell</span><span>CLI Cloud Ops</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume & Skills Matrix -->
+    <section class="section" id="resume" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">EXECUTIVE SUMMARY &amp; CREDENTIALS</span>
+            <h2 id="resume-heading">Resume Overview</h2>
+            <p class="section-lead">
+              A concise, recruiter-ready breakdown of shipped outcomes and core technical capabilities. Use the <strong>PDF Resume</strong> button in the header to print or save a clean formatted copy.
+            </p>
+          </div>
+        </div>
+
+        <div class="resume-layout">
+          <div class="resume-main">
+            <div class="resume-block">
+              <div class="resume-role-head">
+                <div>
+                  <h3>Founder &amp; AI-Native Product Builder</h3>
+                  <p class="resume-org">DorkBox Studios &middot; Independent Creative Technology &amp; Interactive Media Studio</p>
+                </div>
+                <span class="resume-date">2026 &mdash; Present</span>
+              </div>
+
+              <ul class="resume-bullets">
+                <li><strong>Hevygotchi (Live OAuth 2.0 Web App):</strong> Conceived, engineered, security-audited, and launched a multi-user web app officially approved by Hevy for unlimited 1-tap read-only OAuth logins (<em>Works with Hevy</em>). Built a zero-dependency Python backend with authenticated-encrypted (<code>SHA-256 CTR + HMAC-SHA256</code>) stateless cookies, custom 96&times;80 HTML5 Canvas pixel renderer, synthesized Web Audio SFX, and 640&times;848 client-side PNG card exporter.</li>
+                <li><strong>Winged Roblox Racers (Live Multiplayer Arcade Game):</strong> Directed an end-to-end blank-canvas build via live MCP coding and voice-driven agentic iteration, shipping volumetric 3D obstacles, parallax <code>SkyEvents</code>, 8 animated <code>Motor6D</code> wing sets, hybrid <code>AdService</code> + server-validated <code>ProcessReceipt</code> monetization, and automated 1080p 60 FPS broadcast trailers.</li>
+                <li><strong>Toy Snatchers (Live Multiplayer Stealth-and-Collect Game):</strong> Hardened server-authoritative economy and anti-duping <code>DataStore</code> session locking, resolved cross-platform UI layouts across 5 device classes via HITL QA, implemented 5 server-side <code>BadgeService</code> milestones, and executed full storefront and Ads Manager creative ops.</li>
+                <li><strong>Brand &amp; Multi-Agent Production Systems:</strong> Established the DorkBox Studios visual identity across web and 6 social platforms, backed by repeatable PowerShell/<code>ffmpeg</code> media automation and CLI cloud deployment workflows.</li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="resume-sidebar" aria-label="Technical skills matrix">
+            <div class="skills-card">
+              <h4>AI &amp; Agentic Engineering</h4>
+              <div class="skill-tags">
+                <span>Google Antigravity</span>
+                <span>Model Context Protocol (MCP)</span>
+                <span>Multi-Agent Orchestration</span>
+                <span>Voice-Driven Dev</span>
+                <span>HITL QA</span>
+                <span>Generative Art Direction</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h4>Backend, APIs &amp; Security</h4>
+              <div class="skill-tags">
+                <span>Python 3</span>
+                <span>OAuth 2.0</span>
+                <span>REST APIs</span>
+                <span>Stateless Crypto Cookies</span>
+                <span>CSP / XSS / CSRF Defense</span>
+                <span>Server-Authoritative Logic</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h4>Frontend &amp; Interactive Systems</h4>
+              <div class="skill-tags">
+                <span>HTML5 Canvas</span>
+                <span>JavaScript / CSS3</span>
+                <span>Web Audio API</span>
+                <span>Luau</span>
+                <span>Responsive Mobile/Console UI</span>
+                <span>Hybrid Monetization</span>
+              </div>
+            </div>
+
+            <div class="skills-card">
+              <h4>DevOps &amp; Media Automation</h4>
+              <div class="skill-tags">
+                <span>GitHub &amp; GitHub Pages</span>
+                <span>Render Cloud</span>
+                <span>FFmpeg (60 FPS)</span>
+                <span>PowerShell Scripting</span>
+                <span>CLI Cloud Automation</span>
+                <span>Brand Systems</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Links -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/logo-darkbg.png" alt="DorkBox Studios" class="footer-logo" width="160" height="40">
+        <p>
+          <strong>Scott Bush (WhoisOP)</strong> &mdash; AI-Native Creative Technology &amp; Interactive Media Studio.
+        </p>
+        <p class="footer-domain">dorkboxstudios.com</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Live Products</h4>
+          <ul>
+            <li><a href="#project-hevygotchi" id="footer-hevy-link">Hevygotchi Web App</a></li>
+            <li><a href="https://www.roblox.com/games/123914300374924/Winged-Roblox-Racers" target="_blank" rel="noopener noreferrer">Winged Roblox Racers &nearr;</a></li>
+            <li><a href="https://www.roblox.com/games/127334326837118/Toy-Snatchers" target="_blank" rel="noopener noreferrer">Toy Snatchers &nearr;</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#work">Shipped Work</a></li>
+            <li><a href="#pipeline">AI Pipeline</a></li>
+            <li><a href="#brand">Brand System</a></li>
+            <li><a href="#resume">Resume Overview</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col" id="footer-connect-col" hidden>
+          <h4>Connect</h4>
+          <ul id="footer-connect-list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; <span id="current-year">2026</span> DorkBox Studios &middot; Scott Bush. Built as a zero-dependency static site.</span>
+      <a href="#top" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox & Video Modal -->
+  <div class="modal-backdrop" id="media-modal" role="dialog" aria-modal="true" aria-labelledby="modal-caption" hidden>
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <div class="modal-meta">
+          <span class="modal-counter" id="modal-counter"></span>
+          <span class="modal-caption" id="modal-caption"></span>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close viewer">&times;</button>
+      </div>
+
+      <div class="modal-stage" id="modal-stage">
+        <button type="button" class="modal-nav modal-prev" id="modal-prev" aria-label="Previous image">&lsaquo;</button>
+        <div class="modal-content" id="modal-content"></div>
+        <button type="button" class="modal-nav modal-next" id="modal-next" aria-label="Next image">&rsaquo;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
