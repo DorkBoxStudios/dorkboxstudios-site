@@ -1,6 +1,6 @@
 # DorkBox Studios — Portfolio & Technical Resume (`dorkboxstudios.com`)
 
-Static, zero-dependency portfolio and technical resume website for **Scott Bush (`WhoisOP`) / DorkBox Studios**, built for **$0/month hosting on GitHub Pages** with your existing Namecheap domain (`dorkboxstudios.com`).
+Static, zero-dependency portfolio and technical resume website for **Scott Bush / DorkBox Studios**, built for **$0/month hosting on GitHub Pages** with your existing Namecheap domain (`dorkboxstudios.com`).
 
 ## What's Inside
 - `index.html`, `styles.css`, `script.js` — Responsive single-page portfolio & print-ready PDF resume following `Brand-Guide.md` (`#E41930` Crimson Red, `#101013` Jet Black, `#19191E` Charcoal, `Montserrat` + `Inter` + `JetBrains Mono`).
