@@ -17,24 +17,24 @@ const SITE_CONFIG = {
 const GALLERIES = {
   hevygotchi: [
     {
-      src: 'assets/hevygotchi/desktop-hero.webp',
+      src: 'assets/hevygotchi/desktop-hero.webp?v=5',
       alt: 'Hevygotchi desktop showcase',
-      caption: 'Hevygotchi Desktop — Atomic Purple shell, Works with Hevy badge, Demo Splits & Active Pet Diagnostics'
+      caption: 'Hevygotchi Desktop — Atomic Purple shell, Front/Back View toggle, Works with Hevy badge & 8 Demo Splits'
     },
     {
-      src: 'assets/hevygotchi/card-chicken-leg.webp',
+      src: 'assets/hevygotchi/card-chicken-leg.webp?v=5',
       alt: 'Chicken-Leg Titan Collector Card PNG',
       caption: 'Exported 640×848 Collector Card — Chicken-Leg Titan (14% Symmetry · Skip Leg Day · Atomic Purple)'
     },
     {
-      src: 'assets/hevygotchi/card-symmetric-legend.webp',
+      src: 'assets/hevygotchi/card-symmetric-legend.webp?v=5',
       alt: 'Symmetric Legend Collector Card PNG',
       caption: 'Exported 640×848 Collector Card — Symmetric Legend (95% Symmetry · Hevy Legend Crown · Iron Slate)'
     },
     {
-      src: 'assets/hevygotchi/mobile-portrait.webp',
+      src: 'assets/hevygotchi/mobile-portrait.webp?v=5',
       alt: 'Hevygotchi mobile portrait view',
-      caption: 'Mobile Portrait UX (390×844) — Sculpted handheld, thumb buttons & Connect Hevy CTA above the fold'
+      caption: 'Mobile Portrait UX (390×844) — Sculpted handheld, Front/Back View toggle & Connect Hevy CTA above the fold'
     },
     {
       src: 'assets/hevygotchi/logo.png',
