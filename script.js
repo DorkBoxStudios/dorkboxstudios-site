@@ -42,6 +42,53 @@ const GALLERIES = {
       caption: 'Hevygotchi 512×512 Transparent Pixel-Art App Icon'
     }
   ],
+  'twisted-tower': [
+    {
+      src: 'assets/twisted-tower/grid-2x2.webp',
+      alt: 'Twisted Tower 2x2 live gameplay and UI grid',
+      caption: '2×2 Live Gameplay & UI — Cyber Spiral, Zone 3 Solar Surge, Neon Speed Trails Modal & Responsive HUD'
+    },
+    {
+      src: 'assets/twisted-tower/zone3-solar.webp',
+      alt: 'Twisted Tower Zone 3 Solar Surge live gameplay',
+      caption: 'Zone 3: Solar Surge (1.3× Speed) — Outside-in orbital camera & smoked-glass laser barriers'
+    },
+    {
+      src: 'assets/twisted-tower/cyber-spiral.webp',
+      alt: 'Twisted Tower Zone 1 Cyber Spiral live gameplay',
+      caption: 'Zone 1: Cyber Spiral — Parametric 3D helix track with AI rival bots (NOVA, SPARK, VORTEX)'
+    },
+    {
+      src: 'assets/twisted-tower/trails-modal.webp',
+      alt: 'Twisted Tower Neon Speed Trails shop modal',
+      caption: 'Unified DorkBox UIStyle Kit — Neon Speed Trails progression modal'
+    },
+    {
+      src: 'assets/twisted-tower/thumb-race.webp',
+      alt: 'Twisted Tower Jump or Duck Race front-page thumbnail',
+      caption: 'Front-Page Art — Jump or Duck Race multiplayer sprint'
+    },
+    {
+      src: 'assets/twisted-tower/thumb-survive2x.webp',
+      alt: 'Twisted Tower Survive 2x Speed front-page thumbnail',
+      caption: 'Front-Page Art — Survive 2.0× Speed Plasma Surge escalation'
+    },
+    {
+      src: 'assets/twisted-tower/desktop-ready.webp',
+      alt: 'Twisted Tower desktop HUD audit screenshot',
+      caption: 'Desktop UI Audit — Clean ready screen, mission bar & keybind cues'
+    },
+    {
+      src: 'assets/twisted-tower/mobile-hud.webp',
+      alt: 'Twisted Tower mobile HUD audit screenshot',
+      caption: 'Mobile Portrait/Landscape HUD Audit — Zero clipping & thumb-zone Jump/Duck ergonomics'
+    },
+    {
+      src: 'assets/twisted-tower/instant-revive-icon.webp',
+      alt: 'Twisted Tower procedural .NET vector Instant Revive icon',
+      caption: 'Procedural .NET System.Drawing 512×512 Vector Icon — 10 R$ Instant Revive Developer Product'
+    }
+  ],
   'winged-racers': [
     {
       src: 'assets/winged-racers/grid-2x2.webp',
