@@ -177,14 +177,69 @@ const GALLERIES = {
   ],
   'mirror-process': [
     {
-      src: 'assets/mirrors/process_photos/sliderail_prototype_photo_1_closeup.jpg',
-      alt: 'Close-up of 45-degree horizontal dovetail slide-rail test print on Bambu Lab P2S',
-      caption: 'Close-up of the first 3D-printed 45° horizontal dovetail slide-rail prototype on the Bambu Lab P2S — crisp zero-support rails and smooth glide channels'
+      src: 'assets/mirrors/process_evolution/stage1_v1_straight_pins_back.webp',
+      alt: 'v1 solid 5.5 mm rear mirror tray with straight corner pegs',
+      caption: 'v1 (Retired) · CAD — Original solid 5.5 mm rear mirror tray (~211 cm³) with 4 straight corner alignment pegs'
     },
     {
-      src: 'assets/mirrors/process_photos/sliderail_prototype_photo_2_wide.jpg',
-      alt: 'Wide shot of the 2-piece 3D-printed slide-rail prototype test pair',
-      caption: 'Full view of the 2-piece slide-rail prototype test pair before rolling the rail system & ~45% lighter skeletonized back panel out across all 4 mirror frames'
+      src: 'assets/mirrors/process_evolution/stage1_v1_straight_holes_front.webp',
+      alt: 'v1 front frame underside with straight cylindrical corner sockets',
+      caption: 'v1 (Retired) · CAD — Underside of v1 front frame showing straight cylindrical sockets (required super glue)'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_snapfit_proto_pins_iso.webp',
+      alt: 'v2 mini snap-fit test prototype back with 4 split-cantilever pins',
+      caption: 'v2 (Tested & Retired) · CAD — Mini 68 mm snap-fit test prototype back with 4 split-cantilever vertical pins'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_snapfit_proto_sockets_iso.webp',
+      alt: 'v2 front test plate with 45-degree self-supporting undercut sockets',
+      caption: 'v2 (Tested & Retired) · CAD — Matching front test plate with 45° self-supporting undercut sockets'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_snapfit_pin_closeup.webp',
+      alt: 'v2 close-up of split-cantilever pin geometry and flex slot',
+      caption: 'v2 (Tested & Retired) · CAD — Close-up of split-cantilever pin (failed at 224 mm scale due to Z-layer shear)'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_snapfit_mated_section.webp',
+      alt: 'v2 CAD cross-section showing mated undercut catch geometry',
+      caption: 'v2 (Tested & Retired) · CAD — Cross-section showing mated undercut catch geometry'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage3_sliderail_cad_rails.webp',
+      alt: 'v3 CAD model of 45-degree dovetail slide-rail test back',
+      caption: 'v3 (Breakthrough) · CAD — Horizontal 45° dovetail slide-rail test back printed flat along strong XY layer lines'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage3_sliderail_cad_grooves.webp',
+      alt: 'v3 CAD model of front underside with funnel entries and solid stop wall',
+      caption: 'v3 (Breakthrough) · CAD — Front underside showing left open funnel entries and solid 8 mm right stop wall'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage3_sliderail_cad_endview.webp',
+      alt: 'v3 end-view cross-section showing 0.30 mm flank clearance and 45-degree dovetail',
+      caption: 'v3 (Breakthrough) · CAD — End-view cross-section showing uniform 0.30 mm flank clearance & 45° dovetail interlock'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage3_sliderail_printed_photo_1.jpg',
+      alt: 'Real Bambu Lab P2S print of 45-degree dovetail slide-rail prototype',
+      caption: 'v3 (Breakthrough) · Real P2S Print — Crisp zero-support 45° dovetail rails right off the PEI plate'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage3_sliderail_printed_photo_2.jpg',
+      alt: 'Wide view of 2-piece physical slide-rail prototype test pair',
+      caption: 'v3 (Breakthrough) · Real P2S Print — Full 2-piece test pair that validated tool-free, glue-free glide'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage4_final_skeleton_back.webp',
+      alt: 'v4 final 4.2 mm skeletonized back panel with dovetail rails and mirror pocket',
+      caption: 'v4 (Final Production) · CAD — 4.2 mm skeletonized back (~44–47% less filament) with 45° rails & rear keyholes'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage4_final_front_grooves.webp',
+      alt: 'v4 final front frame underside with full-length horizontal dovetail channels',
+      caption: 'v4 (Final Production) · CAD — Final front frame underside with full-length 45° dovetail channels & right stop wall'
     }
   ]
 };

@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to projects</a>
@@ -958,32 +958,49 @@
 
             <details class="tech-drawer">
               <summary>
-                <span>Engineering &amp; Prototyping Process (Autodesk Fusion + Bambu Lab P2S Test Prints)</span>
+                <span>Prototype to Production: 4-Stage Mechanical Evolution (v1 &rarr; v4 &middot; 13 CAD Renders &amp; P2S Prints)</span>
                 <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
               </summary>
               <div class="drawer-body">
-                <div class="proto-drawer-grid">
-                  <div class="proto-thumbs">
-                    <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="0" aria-label="Inspect close-up of 45-degree dovetail slide-rail test print">
-                      <div class="thumb-img-wrap proto-thumb-wrap">
-                        <img src="assets/mirrors/process_photos/sliderail_prototype_photo_1_closeup.jpg" alt="Close-up of the first 3D-printed 45-degree horizontal dovetail slide-rail prototype on Bambu Lab P2S" loading="lazy">
-                      </div>
-                      <span class="thumb-caption">45&deg; Dovetail Rail Close-Up (P2S Print)</span>
-                    </button>
-                    <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="1" aria-label="Inspect wide shot of 2-piece slide-rail prototype pair">
-                      <div class="thumb-img-wrap proto-thumb-wrap">
-                        <img src="assets/mirrors/process_photos/sliderail_prototype_photo_2_wide.jpg" alt="Wide shot of the 2-piece 3D-printed slide-rail prototype pair" loading="lazy">
-                      </div>
-                      <span class="thumb-caption">2-Piece Prototype Test Pair (Zero Supports)</span>
-                    </button>
-                  </div>
+                <div class="home-evo-grid">
+                  <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="0" aria-label="Inspect v1 Straight Pegs CAD render">
+                    <div class="thumb-img-wrap home-evo-wrap">
+                      <img src="assets/mirrors/process_evolution/stage1_v1_straight_pins_back.webp" alt="v1 solid 5.5mm back tray with straight alignment pegs" loading="lazy">
+                    </div>
+                    <span class="thumb-caption">v1 &middot; Straight Pegs (Retired)</span>
+                  </button>
+                  <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="2" aria-label="Inspect v2 Split-Cantilever Snap-Fit CAD render">
+                    <div class="thumb-img-wrap home-evo-wrap">
+                      <img src="assets/mirrors/process_evolution/stage2_snapfit_proto_pins_iso.webp" alt="v2 split-cantilever vertical snap-fit prototype back" loading="lazy">
+                    </div>
+                    <span class="thumb-caption">v2 &middot; Vertical Snap-Fit (Retired)</span>
+                  </button>
+                  <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="9" aria-label="Inspect v3 real Bambu Lab P2S 45-degree dovetail slide-rail print">
+                    <div class="thumb-img-wrap home-evo-wrap">
+                      <img src="assets/mirrors/process_evolution/stage3_sliderail_printed_photo_1.jpg" alt="Real Bambu Lab P2S print of the 45-degree horizontal dovetail slide-rail prototype" loading="lazy">
+                    </div>
+                    <span class="thumb-caption">v3 &middot; 45&deg; Dovetail Print (Breakthrough)</span>
+                  </button>
+                  <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="11" aria-label="Inspect v4 final skeletonized dovetail back CAD render">
+                    <div class="thumb-img-wrap home-evo-wrap">
+                      <img src="assets/mirrors/process_evolution/stage4_final_skeleton_back.webp" alt="v4 final 4.2mm skeletonized back panel with 45-degree horizontal dovetail rails" loading="lazy">
+                    </div>
+                    <span class="thumb-caption">v4 &middot; Skeleton Back (Production)</span>
+                  </button>
+                </div>
+
+                <div class="drawer-cols">
                   <div>
-                    <h5>Fusion DFM &amp; Physical Validation</h5>
+                    <h5>Why We Iterated (v1 &rarr; v2 &rarr; v3 &rarr; v4)</h5>
                     <ul>
-                      <li><strong>Prototype-First Iteration:</strong> Printed a compact 2-piece test pair on the Bambu Lab P2S to physically verify rail glide tolerance (<code>0.30 mm</code> flank clearance), leading-edge bevels, and snug-lock friction detents before rebuilding all 4 full-size frames.</li>
-                      <li><strong>Zero-Defect CAD Checks:</strong> Verified <code>0</code> mated interferences and <code>0</code> timeline errors in Autodesk Fusion across every front base &amp; back panel, watertight manifold solids, and zero supports required (<code>0.16 mm</code> Optimal, 3 walls).</li>
-                      <li><strong>Full Production Export:</strong> Synced <code>.f3d</code>, <code>.step</code>, 2-plate Bambu <code>.3mf</code> print profiles, and web-ready <code>.glb</code> assemblies powering the live 3D configurator above.</li>
+                      <li><strong>v1 &rarr; v2:</strong> Straight corner pegs needed super glue; vertical split-cantilever snap-fit pins worked on a 68 mm test coupon but failed at 224 mm scale from blind-hole constriction (<code>6.30 &rarr; ~5.5 mm</code>) and PLA Z-layer shear.</li>
+                      <li><strong>v3 &rarr; v4 Breakthrough:</strong> Pivoted to flat XY-printed 45&deg; horizontal dovetail rails (<code>0.30 mm</code> flank clearance, zero supports), verified physically on the Bambu Lab P2S, then skeletonized to <code>4.2 mm</code> (~44&ndash;47% less back filament) with gravity-safe rear keyholes.</li>
                     </ul>
+                  </div>
+                  <div class="home-evo-cta">
+                    <h5>Full 13-Image Breakdown</h5>
+                    <p>Click any tile above to browse all 13 CAD cross-sections &amp; real P2S test prints in the Lightbox, or jump to the full stage-by-stage timeline on the configurator page.</p>
+                    <a href="mirrors/#engineering-process" class="btn btn-secondary btn-sm">Read Full 4-Stage Story &rarr;</a>
                   </div>
                 </div>
               </div>
@@ -1293,6 +1310,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>

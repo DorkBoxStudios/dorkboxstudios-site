@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>3D Mirror Frame Configurator — DorkBox Studios</title>
-  <meta name="description" content="Explore DorkBox Studios' 4-color 3D-printed mirror frames in interactive 3D. Customize all 4 AMS filament slots with live Matte, Basic, and Silk PLA finishes.">
+  <meta name="description" content="Explore DorkBox Studios' 4-color 3D-printed mirror frames in interactive 3D, customize all 4 AMS filament slots, and follow the full prototype-to-production engineering story.">
   <meta name="theme-color" content="#101013">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; object-src 'none';">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dorkboxstudios.com/mirrors/">
   <meta property="og:title" content="3D Mirror Frame Configurator — DorkBox Studios">
-  <meta property="og:description" content="Orbit 4 original 3D-printed mirror frames in real-time 3D and preview live 4-color Bambu AMS filament combinations.">
+  <meta property="og:description" content="Orbit 4 original 3D-printed mirror frames in real-time 3D, preview live 4-color Bambu AMS filament combinations, and see the 4-stage prototype-to-production engineering story.">
   <meta property="og:image" content="https://dorkboxstudios.com/assets/mirrors/previews/hyperslime.png">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../styles.css?v=8">
-  <link rel="stylesheet" href="mirrors.css?v=2">
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <link rel="stylesheet" href="mirrors.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -36,7 +36,7 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="../#work">Portfolio</a>
         <a href="./" class="is-active">3D Mirrors</a>
-        <a href="../#pipeline">AI Pipeline</a>
+        <a href="#engineering-process">How It's Made</a>
         <a href="../#resume">Resume</a>
       </nav>
 
@@ -66,35 +66,36 @@
 
       <section class="mirror-gallery-grid" id="mirror-gallery-grid" aria-label="Mirror frame collection"></section>
 
-      <!-- Behind-the-Scenes Engineering & Prototyping Process -->
+      <!-- Prototype-to-Production Engineering Evolution Timeline -->
       <section class="process-section" id="engineering-process" aria-labelledby="process-heading">
         <div class="process-header">
-          <span class="section-kicker">HOW IT&rsquo;S ENGINEERED &middot; AUTODESK FUSION + BAMBU LAB P2S</span>
-          <h2 id="process-heading">Horizontal 45&deg; Dovetail Slide-Rail &amp; Prototype Testing</h2>
-          <p id="process-summary">
-            Iterated from vertical split-pin snap-fits to a prototype-verified horizontal 45&deg; dovetail slide-rail back panel with skeletonized weight-saving cutouts (~45% less back filament), zero glue, zero supports, and gravity-safe wall hanging.
-          </p>
+          <span class="section-kicker">PROTOTYPE TO PRODUCTION &middot; AUTODESK FUSION + BAMBU LAB P2S</span>
+          <h2 id="process-heading">How We Engineered a Glue-Free 3D-Printed Mirror Frame</h2>
+          <p id="process-subtitle">From straight pegs &amp; super glue to a custom zero-support 45&deg; horizontal dovetail slide-rail system.</p>
         </div>
 
-        <div class="process-grid">
-          <div class="process-photos-grid" id="process-photos-grid"></div>
+        <nav class="evo-stepper" id="evo-stepper" aria-label="Engineering evolution stages"></nav>
 
-          <div class="process-specs-col">
+        <ol class="evo-timeline" id="evo-timeline"></ol>
+
+        <div class="final-specs">
+          <h3 class="final-specs-title">Final Production Specs (v4)</h3>
+          <div class="final-specs-grid">
             <div class="feature-box">
               <h4>Horizontal 45&deg; Dovetail Slide-Rail</h4>
               <p>Slides left-to-right with an open funnel entry, solid 8 mm right stop wall, <code>0.30 mm</code> perpendicular flank clearance, leading-edge bevels, and gentle snug-lock friction detents &mdash; tool-free and glue-free.</p>
             </div>
             <div class="feature-box">
               <h4>~45% Lighter Skeletonized Back Panel</h4>
-              <p>Thinned from <code>5.5 mm &rarr; 4.2 mm</code> with a <code>118 &times; 118 mm</code> rounded center window (keeping a rigid <code>16.3 mm</code> continuous shelf under all 4 glass edges): <strong>46.6% less back filament</strong> on square frames (<code>210.9 &rarr; 112.5 cm&sup3;</code>) and <strong>43.5% less</strong> on Floppy Disk Y2K (<code>237.4 &rarr; 134.2 cm&sup3;</code>).</p>
+              <p>Thinned from <code>5.5 mm &rarr; 4.2 mm</code> with a <code>118 &times; 118 mm</code> rounded center window (keeping a rigid <code>16.3 mm</code> continuous shelf under all 4 glass edges): <strong>46.6% less back filament</strong> on square frames and <strong>43.5% less</strong> on Floppy Disk Y2K.</p>
             </div>
             <div class="feature-box">
               <h4>Gravity-Safe Dual Keyhole Hanging</h4>
-              <p>Two built-in rear keyhole slots sit in the upper strip clear of the top rail and mirror pocket. Gravity pulls straight down perpendicular to the horizontal rails so the frame cannot slide off the wall.</p>
+              <p>Two built-in rear keyhole slots sit in the upper strip clear of the top rail and mirror pocket. Gravity pulls straight down perpendicular to the horizontal rails, so the frame cannot slide off the wall.</p>
             </div>
             <div class="feature-box">
               <h4>Fusion-Verified Zero-Support Printability</h4>
-              <p>Verified in Autodesk Fusion with <strong>0 mated interferences</strong>, <strong>0 timeline errors</strong>, watertight manifold solids, and zero supports required (<code>0.16 mm</code> Optimal, 3 walls on Bambu Lab P2S).</p>
+              <p>Verified in Autodesk Fusion with <strong>0 mated interferences</strong>, <strong>0 timeline errors</strong>, watertight solids, and zero supports (<code>0.16 mm</code> Optimal, 3 walls on Bambu Lab P2S).</p>
             </div>
           </div>
         </div>
@@ -109,6 +110,24 @@
     </div>
   </footer>
 
-  <script src="gallery.js?v=2"></script>
+  <!-- Evolution Lightbox (reuses shared modal styles from styles.css) -->
+  <div class="modal-backdrop" id="evo-lightbox" role="dialog" aria-modal="true" aria-labelledby="evo-lb-caption" hidden>
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <div class="modal-meta">
+          <span class="modal-counter" id="evo-lb-counter"></span>
+          <span class="modal-caption" id="evo-lb-caption"></span>
+        </div>
+        <button type="button" class="modal-close" id="evo-lb-close" aria-label="Close viewer">&times;</button>
+      </div>
+      <div class="modal-stage">
+        <button type="button" class="modal-nav modal-prev" id="evo-lb-prev" aria-label="Previous image">&lsaquo;</button>
+        <div class="modal-content" id="evo-lb-content"></div>
+        <button type="button" class="modal-nav modal-next" id="evo-lb-next" aria-label="Next image">&rsaquo;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="gallery.js?v=3"></script>
 </body>
 </html>

@@ -832,3 +832,303 @@
     min-height: 290px;
   }
 }
+
+/* ==========================================================================
+   4-Stage Prototype-to-Production Engineering Evolution Timeline
+   ========================================================================== */
+.evo-stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.evo-step,
+.evo-stage {
+  --stage-color: #9CA3AF;
+}
+
+.evo-step[data-status="tested"],
+.evo-stage[data-status="tested"] { --stage-color: #F59E0B; }
+
+.evo-step[data-status="breakthrough"],
+.evo-stage[data-status="breakthrough"] { --stage-color: #22D3EE; }
+
+.evo-step[data-status="production"],
+.evo-stage[data-status="production"] { --stage-color: #22C55E; }
+
+.evo-step {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--stage-color);
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.evo-step:hover {
+  border-color: var(--stage-color);
+  transform: translateY(-2px);
+}
+
+.evo-step-ver {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--stage-color);
+}
+
+.evo-step-name {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.evo-step-status {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--text-dim);
+}
+
+.evo-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.evo-timeline::before {
+  content: '';
+  position: absolute;
+  left: 19px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: linear-gradient(180deg, #9CA3AF 0%, #F59E0B 35%, #22D3EE 68%, #22C55E 100%);
+  opacity: 0.55;
+}
+
+.evo-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 16px;
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.evo-marker {
+  position: relative;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid var(--stage-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 900;
+  color: var(--stage-color);
+}
+
+.evo-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.evo-stage[data-status="production"] .evo-card {
+  border-color: rgba(34, 197, 94, 0.45);
+  box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.12), var(--shadow-lg);
+}
+
+.evo-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.evo-version,
+.evo-status {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.evo-version {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-strong);
+}
+
+.evo-status {
+  color: var(--stage-color);
+  border: 1px solid currentColor;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.evo-card h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.evo-summary {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.evo-lesson {
+  padding: 10px 14px;
+  border-left: 3px solid var(--stage-color);
+  background: rgba(255, 255, 255, 0.035);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.87rem;
+  color: #E5E7EB;
+  line-height: 1.5;
+}
+
+.evo-lesson strong {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--stage-color);
+}
+
+.evo-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.evo-media {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #141419;
+  text-align: left;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.evo-media:hover {
+  border-color: var(--crimson);
+  transform: translateY(-2px);
+}
+
+.evo-media-img {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  background: #2B303B;
+  overflow: hidden;
+}
+
+.evo-media-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.evo-media[data-type="real_photo"] .evo-media-img img {
+  object-fit: cover;
+}
+
+.evo-media-tag {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(16, 16, 19, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.evo-media[data-type="real_photo"] .evo-media-tag {
+  color: #6EE7B7;
+  border-color: rgba(34, 197, 94, 0.5);
+}
+
+.evo-media-cap {
+  padding: 7px 9px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+  border-top: 1px solid var(--border);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.final-specs {
+  margin-top: 36px;
+}
+
+.final-specs-title {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.final-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 720px) {
+  .evo-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .evo-timeline::before {
+    left: 14px;
+  }
+  .evo-stage {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 10px;
+  }
+  .evo-marker {
+    width: 30px;
+    height: 30px;
+    font-size: 0.82rem;
+  }
+  .evo-card {
+    padding: 16px;
+  }
+  .evo-media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .final-specs-grid {
+    grid-template-columns: 1fr;
+  }
+}

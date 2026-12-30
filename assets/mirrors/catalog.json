@@ -1,396 +1,493 @@
-{
-  "schemaVersion": "1.0",
-  "brand": "DorkBox Studios",
-  "productLine": "4-Color 3D-Printed Mirror Frames (5.9\" x 5.9\" Glass Tile)",
-  "coordinateSystem": {
-    "units": "meters",
-    "upAxis": "+Y",
-    "frontAxis": "+Z",
-    "origin": "centered_bbox"
-  },
-  "finishPresets": {
-    "matte": {
-      "label": "Matte PLA",
-      "roughness": 0.72,
-      "metalness": 0.0
-    },
-    "basic": {
-      "label": "Basic PLA",
-      "roughness": 0.42,
-      "metalness": 0.0
-    },
-    "silk": {
-      "label": "Silk PLA",
-      "roughness": 0.24,
-      "metalness": 0.65
-    }
-  },
-  "filamentPalette": [
-    {
-      "name": "Matte Charcoal Black",
-      "hex": "#1E1E1E",
-      "finish": "matte"
-    },
-    {
-      "name": "Matte Ivory White",
-      "hex": "#F4F2EC",
-      "finish": "matte"
-    },
-    {
-      "name": "Neon Slime Green",
-      "hex": "#39FF14",
-      "finish": "basic"
-    },
-    {
-      "name": "Retro Kelly Green",
-      "hex": "#2A8A4E",
-      "finish": "matte"
-    },
-    {
-      "name": "Electric Cyan",
-      "hex": "#00E5FF",
-      "finish": "basic"
-    },
-    {
-      "name": "Cobalt Blue",
-      "hex": "#1D4ED8",
-      "finish": "basic"
-    },
-    {
-      "name": "Electric Purple",
-      "hex": "#9B30FF",
-      "finish": "basic"
-    },
-    {
-      "name": "Hot Pink",
-      "hex": "#FF2E93",
-      "finish": "basic"
-    },
-    {
-      "name": "Bubblegum Pink",
-      "hex": "#FF5898",
-      "finish": "basic"
-    },
-    {
-      "name": "Cherry Red",
-      "hex": "#E11D48",
-      "finish": "basic"
-    },
-    {
-      "name": "Cyber Orange",
-      "hex": "#FF6A00",
-      "finish": "basic"
-    },
-    {
-      "name": "Tangerine Orange",
-      "hex": "#FF8020",
-      "finish": "basic"
-    },
-    {
-      "name": "Acid Yellow",
-      "hex": "#FFE600",
-      "finish": "basic"
-    },
-    {
-      "name": "Sunny Yellow",
-      "hex": "#FFE030",
-      "finish": "basic"
-    },
-    {
-      "name": "Silk Silver",
-      "hex": "#C8CDD4",
-      "finish": "silk"
-    },
-    {
-      "name": "Silk Gold",
-      "hex": "#E2B649",
-      "finish": "silk"
-    },
-    {
-      "name": "Silk Chrome Purple",
-      "hex": "#A855F7",
-      "finish": "silk"
-    },
-    {
-      "name": "Silk Copper",
-      "hex": "#C8754A",
-      "finish": "silk"
-    }
-  ],
-  "mirrors": [
-    {
-      "slug": "hyperslime",
-      "name": "HyperSlime",
-      "tagline": "Y2K Rave & Skate \u2014 Dripping Slime & Hot-Rod Flames",
-      "style": "Y2K Rave / Skate",
-      "glb": "models/hyperslime.glb",
-      "preview": "previews/hyperslime.png",
-      "dimensionsMm": [
-        224.0,
-        224.0,
-        14.4
-      ],
-      "mirrorGlassMm": [
-        150.0,
-        150.0,
-        2.0
-      ],
-      "stats": {
-        "size_kb": 918.4,
-        "triangles": 43210,
-        "vertices": 28186
-      },
-      "slots": [
-        {
-          "slotIndex": 1,
-          "nodeName": "slot_1",
-          "materialName": "AMS_Slot_1",
-          "label": "Frame Base & Back Tray",
-          "defaultColorName": "Matte Charcoal Black",
-          "defaultHex": "#1E1E1E",
-          "defaultFinish": "matte"
-        },
-        {
-          "slotIndex": 2,
-          "nodeName": "slot_2",
-          "materialName": "AMS_Slot_2",
-          "label": "Top Slime Drip",
-          "defaultColorName": "Neon Slime Green",
-          "defaultHex": "#39FF14",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 3,
-          "nodeName": "slot_3",
-          "materialName": "AMS_Slot_3",
-          "label": "Flames & Corner Stars",
-          "defaultColorName": "Electric Cyan",
-          "defaultHex": "#00E5FF",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 4,
-          "nodeName": "slot_4",
-          "materialName": "AMS_Slot_4",
-          "label": "Inner Stepped Bezel",
-          "defaultColorName": "Electric Purple",
-          "defaultHex": "#9B30FF",
-          "defaultFinish": "basic"
-        }
-      ],
-      "lockedMaterials": [
-        "Mirror_Glass"
-      ],
-      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
-    },
-    {
-      "slug": "acid-meltdown",
-      "name": "Acid Meltdown",
-      "tagline": "Y2K Rave \u2014 Melting Smileys & Cyber Burst",
-      "style": "Y2K Rave",
-      "glb": "models/acid-meltdown.glb",
-      "preview": "previews/acid-meltdown.png",
-      "dimensionsMm": [
-        224.0,
-        224.0,
-        14.4
-      ],
-      "mirrorGlassMm": [
-        150.0,
-        150.0,
-        2.0
-      ],
-      "stats": {
-        "size_kb": 1223.8,
-        "triangles": 57036,
-        "vertices": 37756
-      },
-      "slots": [
-        {
-          "slotIndex": 1,
-          "nodeName": "slot_1",
-          "materialName": "AMS_Slot_1",
-          "label": "Frame Base & Back Tray",
-          "defaultColorName": "Matte Charcoal Black",
-          "defaultHex": "#1E1E1E",
-          "defaultFinish": "matte"
-        },
-        {
-          "slotIndex": 2,
-          "nodeName": "slot_2",
-          "materialName": "AMS_Slot_2",
-          "label": "Bottom Melting Smileys",
-          "defaultColorName": "Neon Slime Green",
-          "defaultHex": "#39FF14",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 3,
-          "nodeName": "slot_3",
-          "materialName": "AMS_Slot_3",
-          "label": "Top Smiley & Sparkles",
-          "defaultColorName": "Acid Yellow",
-          "defaultHex": "#FFE600",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 4,
-          "nodeName": "slot_4",
-          "materialName": "AMS_Slot_4",
-          "label": "Sunburst & Inner Bezel",
-          "defaultColorName": "Cyber Orange",
-          "defaultHex": "#FF6A00",
-          "defaultFinish": "basic"
-        }
-      ],
-      "lockedMaterials": [
-        "Mirror_Glass"
-      ],
-      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
-    },
-    {
-      "slug": "floppy-disk-y2k",
-      "name": "Floppy Disk Y2K",
-      "tagline": "Retro 3.5\" Floppy \u2014 Metallic Shutter & Neon Label",
-      "style": "Retro Tech / Y2K",
-      "glb": "models/floppy-disk-y2k.glb",
-      "preview": "previews/floppy-disk-y2k.png",
-      "dimensionsMm": [
-        226.0,
-        246.0,
-        12.0
-      ],
-      "mirrorGlassMm": [
-        150.0,
-        150.0,
-        2.0
-      ],
-      "stats": {
-        "size_kb": 805.2,
-        "triangles": 41024,
-        "vertices": 23900
-      },
-      "slots": [
-        {
-          "slotIndex": 1,
-          "nodeName": "slot_1",
-          "materialName": "AMS_Slot_1",
-          "label": "Disk Shell & Back Tray",
-          "defaultColorName": "Matte Charcoal Black",
-          "defaultHex": "#1E1E1E",
-          "defaultFinish": "matte"
-        },
-        {
-          "slotIndex": 2,
-          "nodeName": "slot_2",
-          "materialName": "AMS_Slot_2",
-          "label": "Sliding Metal Shutter",
-          "defaultColorName": "Silk Silver",
-          "defaultHex": "#C8CDD4",
-          "defaultFinish": "silk"
-        },
-        {
-          "slotIndex": 3,
-          "nodeName": "slot_3",
-          "materialName": "AMS_Slot_3",
-          "label": "Label Bezel & Tab",
-          "defaultColorName": "Hot Pink",
-          "defaultHex": "#FF2E93",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 4,
-          "nodeName": "slot_4",
-          "materialName": "AMS_Slot_4",
-          "label": "Header Bar & Arrow",
-          "defaultColorName": "Electric Cyan",
-          "defaultHex": "#00D8FF",
-          "defaultFinish": "basic"
-        }
-      ],
-      "lockedMaterials": [
-        "Mirror_Glass"
-      ],
-      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
-    },
-    {
-      "slug": "groovy-garden-stars",
-      "name": "Groovy Garden Stars",
-      "tagline": "60s Flower Power \u2014 Smiley Daisies, Peace Signs & Stars",
-      "style": "60s Retro / Hippie",
-      "glb": "models/groovy-garden-stars.glb",
-      "preview": "previews/groovy-garden-stars.png",
-      "dimensionsMm": [
-        224.0,
-        224.0,
-        15.2
-      ],
-      "mirrorGlassMm": [
-        150.0,
-        150.0,
-        2.0
-      ],
-      "stats": {
-        "size_kb": 3961.4,
-        "triangles": 211158,
-        "vertices": 116033
-      },
-      "slots": [
-        {
-          "slotIndex": 1,
-          "nodeName": "slot_1",
-          "materialName": "AMS_Slot_1",
-          "label": "Frame Base & Back Tray",
-          "defaultColorName": "Retro Green",
-          "defaultHex": "#2A8A4E",
-          "defaultFinish": "matte"
-        },
-        {
-          "slotIndex": 2,
-          "nodeName": "slot_2",
-          "materialName": "AMS_Slot_2",
-          "label": "Daisy Petals & Inner Bezel",
-          "defaultColorName": "Hot Pink",
-          "defaultHex": "#FF5898",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 3,
-          "nodeName": "slot_3",
-          "materialName": "AMS_Slot_3",
-          "label": "Top Flower & 5-Point Stars",
-          "defaultColorName": "Tangerine Orange",
-          "defaultHex": "#FF8020",
-          "defaultFinish": "basic"
-        },
-        {
-          "slotIndex": 4,
-          "nodeName": "slot_4",
-          "materialName": "AMS_Slot_4",
-          "label": "Smiley Centers & Peace",
-          "defaultColorName": "Sunny Yellow",
-          "defaultHex": "#FFE030",
-          "defaultFinish": "basic"
-        }
-      ],
-      "lockedMaterials": [
-        "Mirror_Glass"
-      ],
-      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
-    }
-  ],
-  "processDocumentation": {
-    "title": "DorkBox Studios \u2014 Engineering & Prototyping Process",
-    "summary": "Iterated from vertical split-pin snap-fits to a custom horizontal 45-degree dovetail slide-rail back panel with skeletonized weight-saving cutouts (~45% less back filament), zero glue, zero supports, and gravity-safe wall hanging.",
-    "photos": [
-      {
-        "file": "process_photos/sliderail_prototype_photo_1_closeup.jpg",
-        "caption": "Close-up of the first 3D-printed 45\u00b0 horizontal dovetail slide-rail prototype on the Bambu Lab P2S \u2014 crisp zero-support rails and smooth glide channels."
-      },
-      {
-        "file": "process_photos/sliderail_prototype_photo_2_wide.jpg",
-        "caption": "Full view of the 2-piece slide-rail prototype test pair prior to rolling the rail system and skeletonized back panel out across all 4 founding mirror frames."
-      }
-    ]
-  }
+﻿{
+    "schemaVersion":  "1.0",
+    "brand":  "DorkBox Studios",
+    "productLine":  "4-Color 3D-Printed Mirror Frames (5.9\" x 5.9\" Glass Tile)",
+    "coordinateSystem":  {
+                             "units":  "meters",
+                             "upAxis":  "+Y",
+                             "frontAxis":  "+Z",
+                             "origin":  "centered_bbox"
+                         },
+    "finishPresets":  {
+                          "matte":  {
+                                        "label":  "Matte PLA",
+                                        "roughness":  0.72,
+                                        "metalness":  0.0
+                                    },
+                          "basic":  {
+                                        "label":  "Basic PLA",
+                                        "roughness":  0.42,
+                                        "metalness":  0.0
+                                    },
+                          "silk":  {
+                                       "label":  "Silk PLA",
+                                       "roughness":  0.24,
+                                       "metalness":  0.65
+                                   }
+                      },
+    "filamentPalette":  [
+                            {
+                                "name":  "Matte Charcoal Black",
+                                "hex":  "#1E1E1E",
+                                "finish":  "matte"
+                            },
+                            {
+                                "name":  "Matte Ivory White",
+                                "hex":  "#F4F2EC",
+                                "finish":  "matte"
+                            },
+                            {
+                                "name":  "Neon Slime Green",
+                                "hex":  "#39FF14",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Retro Kelly Green",
+                                "hex":  "#2A8A4E",
+                                "finish":  "matte"
+                            },
+                            {
+                                "name":  "Electric Cyan",
+                                "hex":  "#00E5FF",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Cobalt Blue",
+                                "hex":  "#1D4ED8",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Electric Purple",
+                                "hex":  "#9B30FF",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Hot Pink",
+                                "hex":  "#FF2E93",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Bubblegum Pink",
+                                "hex":  "#FF5898",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Cherry Red",
+                                "hex":  "#E11D48",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Cyber Orange",
+                                "hex":  "#FF6A00",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Tangerine Orange",
+                                "hex":  "#FF8020",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Acid Yellow",
+                                "hex":  "#FFE600",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Sunny Yellow",
+                                "hex":  "#FFE030",
+                                "finish":  "basic"
+                            },
+                            {
+                                "name":  "Silk Silver",
+                                "hex":  "#C8CDD4",
+                                "finish":  "silk"
+                            },
+                            {
+                                "name":  "Silk Gold",
+                                "hex":  "#E2B649",
+                                "finish":  "silk"
+                            },
+                            {
+                                "name":  "Silk Chrome Purple",
+                                "hex":  "#A855F7",
+                                "finish":  "silk"
+                            },
+                            {
+                                "name":  "Silk Copper",
+                                "hex":  "#C8754A",
+                                "finish":  "silk"
+                            }
+                        ],
+    "mirrors":  [
+                    {
+                        "slug":  "hyperslime",
+                        "name":  "HyperSlime",
+                        "tagline":  "Y2K Rave \u0026 Skate — Dripping Slime \u0026 Hot-Rod Flames",
+                        "style":  "Y2K Rave / Skate",
+                        "glb":  "models/hyperslime.glb",
+                        "preview":  "previews/hyperslime.png",
+                        "dimensionsMm":  [
+                                             224.0,
+                                             224.0,
+                                             14.4
+                                         ],
+                        "mirrorGlassMm":  [
+                                              150.0,
+                                              150.0,
+                                              2.0
+                                          ],
+                        "stats":  {
+                                      "size_kb":  918.4,
+                                      "triangles":  43210,
+                                      "vertices":  28186
+                                  },
+                        "slots":  [
+                                      {
+                                          "slotIndex":  1,
+                                          "nodeName":  "slot_1",
+                                          "materialName":  "AMS_Slot_1",
+                                          "label":  "Frame Base \u0026 Back Tray",
+                                          "defaultColorName":  "Matte Charcoal Black",
+                                          "defaultHex":  "#1E1E1E",
+                                          "defaultFinish":  "matte"
+                                      },
+                                      {
+                                          "slotIndex":  2,
+                                          "nodeName":  "slot_2",
+                                          "materialName":  "AMS_Slot_2",
+                                          "label":  "Top Slime Drip",
+                                          "defaultColorName":  "Neon Slime Green",
+                                          "defaultHex":  "#39FF14",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  3,
+                                          "nodeName":  "slot_3",
+                                          "materialName":  "AMS_Slot_3",
+                                          "label":  "Flames \u0026 Corner Stars",
+                                          "defaultColorName":  "Electric Cyan",
+                                          "defaultHex":  "#00E5FF",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  4,
+                                          "nodeName":  "slot_4",
+                                          "materialName":  "AMS_Slot_4",
+                                          "label":  "Inner Stepped Bezel",
+                                          "defaultColorName":  "Electric Purple",
+                                          "defaultHex":  "#9B30FF",
+                                          "defaultFinish":  "basic"
+                                      }
+                                  ],
+                        "lockedMaterials":  [
+                                                "Mirror_Glass"
+                                            ],
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                    },
+                    {
+                        "slug":  "acid-meltdown",
+                        "name":  "Acid Meltdown",
+                        "tagline":  "Y2K Rave — Melting Smileys \u0026 Cyber Burst",
+                        "style":  "Y2K Rave",
+                        "glb":  "models/acid-meltdown.glb",
+                        "preview":  "previews/acid-meltdown.png",
+                        "dimensionsMm":  [
+                                             224.0,
+                                             224.0,
+                                             14.4
+                                         ],
+                        "mirrorGlassMm":  [
+                                              150.0,
+                                              150.0,
+                                              2.0
+                                          ],
+                        "stats":  {
+                                      "size_kb":  1223.8,
+                                      "triangles":  57036,
+                                      "vertices":  37756
+                                  },
+                        "slots":  [
+                                      {
+                                          "slotIndex":  1,
+                                          "nodeName":  "slot_1",
+                                          "materialName":  "AMS_Slot_1",
+                                          "label":  "Frame Base \u0026 Back Tray",
+                                          "defaultColorName":  "Matte Charcoal Black",
+                                          "defaultHex":  "#1E1E1E",
+                                          "defaultFinish":  "matte"
+                                      },
+                                      {
+                                          "slotIndex":  2,
+                                          "nodeName":  "slot_2",
+                                          "materialName":  "AMS_Slot_2",
+                                          "label":  "Bottom Melting Smileys",
+                                          "defaultColorName":  "Neon Slime Green",
+                                          "defaultHex":  "#39FF14",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  3,
+                                          "nodeName":  "slot_3",
+                                          "materialName":  "AMS_Slot_3",
+                                          "label":  "Top Smiley \u0026 Sparkles",
+                                          "defaultColorName":  "Acid Yellow",
+                                          "defaultHex":  "#FFE600",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  4,
+                                          "nodeName":  "slot_4",
+                                          "materialName":  "AMS_Slot_4",
+                                          "label":  "Sunburst \u0026 Inner Bezel",
+                                          "defaultColorName":  "Cyber Orange",
+                                          "defaultHex":  "#FF6A00",
+                                          "defaultFinish":  "basic"
+                                      }
+                                  ],
+                        "lockedMaterials":  [
+                                                "Mirror_Glass"
+                                            ],
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                    },
+                    {
+                        "slug":  "floppy-disk-y2k",
+                        "name":  "Floppy Disk Y2K",
+                        "tagline":  "Retro 3.5\" Floppy — Metallic Shutter \u0026 Neon Label",
+                        "style":  "Retro Tech / Y2K",
+                        "glb":  "models/floppy-disk-y2k.glb",
+                        "preview":  "previews/floppy-disk-y2k.png",
+                        "dimensionsMm":  [
+                                             226.0,
+                                             246.0,
+                                             12.0
+                                         ],
+                        "mirrorGlassMm":  [
+                                              150.0,
+                                              150.0,
+                                              2.0
+                                          ],
+                        "stats":  {
+                                      "size_kb":  805.2,
+                                      "triangles":  41024,
+                                      "vertices":  23900
+                                  },
+                        "slots":  [
+                                      {
+                                          "slotIndex":  1,
+                                          "nodeName":  "slot_1",
+                                          "materialName":  "AMS_Slot_1",
+                                          "label":  "Disk Shell \u0026 Back Tray",
+                                          "defaultColorName":  "Matte Charcoal Black",
+                                          "defaultHex":  "#1E1E1E",
+                                          "defaultFinish":  "matte"
+                                      },
+                                      {
+                                          "slotIndex":  2,
+                                          "nodeName":  "slot_2",
+                                          "materialName":  "AMS_Slot_2",
+                                          "label":  "Sliding Metal Shutter",
+                                          "defaultColorName":  "Silk Silver",
+                                          "defaultHex":  "#C8CDD4",
+                                          "defaultFinish":  "silk"
+                                      },
+                                      {
+                                          "slotIndex":  3,
+                                          "nodeName":  "slot_3",
+                                          "materialName":  "AMS_Slot_3",
+                                          "label":  "Label Bezel \u0026 Tab",
+                                          "defaultColorName":  "Hot Pink",
+                                          "defaultHex":  "#FF2E93",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  4,
+                                          "nodeName":  "slot_4",
+                                          "materialName":  "AMS_Slot_4",
+                                          "label":  "Header Bar \u0026 Arrow",
+                                          "defaultColorName":  "Electric Cyan",
+                                          "defaultHex":  "#00D8FF",
+                                          "defaultFinish":  "basic"
+                                      }
+                                  ],
+                        "lockedMaterials":  [
+                                                "Mirror_Glass"
+                                            ],
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                    },
+                    {
+                        "slug":  "groovy-garden-stars",
+                        "name":  "Groovy Garden Stars",
+                        "tagline":  "60s Flower Power — Smiley Daisies, Peace Signs \u0026 Stars",
+                        "style":  "60s Retro / Hippie",
+                        "glb":  "models/groovy-garden-stars.glb",
+                        "preview":  "previews/groovy-garden-stars.png",
+                        "dimensionsMm":  [
+                                             224.0,
+                                             224.0,
+                                             15.2
+                                         ],
+                        "mirrorGlassMm":  [
+                                              150.0,
+                                              150.0,
+                                              2.0
+                                          ],
+                        "stats":  {
+                                      "size_kb":  3961.4,
+                                      "triangles":  211158,
+                                      "vertices":  116033
+                                  },
+                        "slots":  [
+                                      {
+                                          "slotIndex":  1,
+                                          "nodeName":  "slot_1",
+                                          "materialName":  "AMS_Slot_1",
+                                          "label":  "Frame Base \u0026 Back Tray",
+                                          "defaultColorName":  "Retro Green",
+                                          "defaultHex":  "#2A8A4E",
+                                          "defaultFinish":  "matte"
+                                      },
+                                      {
+                                          "slotIndex":  2,
+                                          "nodeName":  "slot_2",
+                                          "materialName":  "AMS_Slot_2",
+                                          "label":  "Daisy Petals \u0026 Inner Bezel",
+                                          "defaultColorName":  "Hot Pink",
+                                          "defaultHex":  "#FF5898",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  3,
+                                          "nodeName":  "slot_3",
+                                          "materialName":  "AMS_Slot_3",
+                                          "label":  "Top Flower \u0026 5-Point Stars",
+                                          "defaultColorName":  "Tangerine Orange",
+                                          "defaultHex":  "#FF8020",
+                                          "defaultFinish":  "basic"
+                                      },
+                                      {
+                                          "slotIndex":  4,
+                                          "nodeName":  "slot_4",
+                                          "materialName":  "AMS_Slot_4",
+                                          "label":  "Smiley Centers \u0026 Peace",
+                                          "defaultColorName":  "Sunny Yellow",
+                                          "defaultHex":  "#FFE030",
+                                          "defaultFinish":  "basic"
+                                      }
+                                  ],
+                        "lockedMaterials":  [
+                                                "Mirror_Glass"
+                                            ],
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                    }
+                ],
+    "processDocumentation":  {
+                                 "title":  "How We Engineered a Glue-Free 3D-Printed Mirror Frame",
+                                 "subtitle":  "From straight pegs \u0026 super glue to a custom zero-support 45° horizontal dovetail slide-rail system",
+                                 "stages":  [
+                                                {
+                                                    "stage":  1,
+                                                    "id":  "v1-straight-pegs",
+                                                    "title":  "v1 — Straight Alignment Pegs \u0026 Solid Back Tray",
+                                                    "status":  "Retired",
+                                                    "summary":  "Our first full-size frame used 4 simple corner alignment pegs and a solid 5.5 mm thick rear mirror tray (~211 cm³ of filament).",
+                                                    "lessonLearned":  "Aligned cleanly, but had zero mechanical retention — required heavy super glue to hold together and used far too much back-panel filament.",
+                                                    "media":  [
+                                                                  {
+                                                                      "file":  "process_evolution/stage1_v1_straight_pins_back.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Original solid 5.5 mm rear mirror tray with 4 straight corner pegs."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage1_v1_straight_holes_front.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Underside of the v1 front frame showing straight cylindrical corner sockets."
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "stage":  2,
+                                                    "id":  "v2-vertical-snap-fit",
+                                                    "title":  "v2 — Split-Cantilever Vertical Snap-Fit Pins \u0026 45° Undercut Sockets",
+                                                    "status":  "Tested \u0026 Retired",
+                                                    "summary":  "Engineered a zero-support split-cantilever snap-fit pin with a 45° undercut socket and validated it on a compact 68 mm test prototype.",
+                                                    "lessonLearned":  "Worked smoothly on the small test coupon, but on a full 224 mm 4-color print, small vertical blind holes constricted (6.30 mm CAD -\u003e ~5.5 mm printed) and vertical Z-printed PLA legs snapped across weak layer lines when aligning corners 188 mm apart.",
+                                                    "media":  [
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_snapfit_proto_pins_iso.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Mini snap-fit test prototype back with 4 split-cantilever pins."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_snapfit_proto_sockets_iso.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Matching front test plate with 45° self-supporting undercut sockets."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_snapfit_pin_closeup.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Close-up of the split-cantilever pin geometry and flex slot."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_snapfit_mated_section.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "CAD cross-section showing the mated undercut catch geometry."
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "stage":  3,
+                                                    "id":  "v3-dovetail-prototype",
+                                                    "title":  "v3 — Horizontal 45° Dovetail Slide-Rail Prototype",
+                                                    "status":  "Breakthrough Prototype",
+                                                    "summary":  "Pivoted to a horizontal 45° dovetail slide-rail architecture printed flat along the XY layer lines (0.30 mm perpendicular flank clearance, zero supports, closed stop wall, and subtle snug-lock end detents).",
+                                                    "lessonLearned":  "Worked beautifully off the printer on the first try — 10× stronger than vertical pins, effortless glide, zero glue, and gravity-safe when hung on a wall.",
+                                                    "media":  [
+                                                                  {
+                                                                      "file":  "process_evolution/stage3_sliderail_cad_rails.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "CAD model of the 45° dovetail slide-rail test back with tapered leading tips."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage3_sliderail_cad_grooves.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "CAD model of the front underside showing open funnel entries and solid right stop wall."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage3_sliderail_cad_endview.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "End-view cross-section showing uniform 0.30 mm flank clearance and 45° dovetail interlock."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage3_sliderail_printed_photo_1.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Real Bambu Lab P2S print of the 45° slide-rail prototype — crisp zero-support rails right off the PEI plate."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage3_sliderail_printed_photo_2.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Full view of the 2-piece physical prototype that validated the horizontal slide-rail mechanism."
+                                                                  }
+                                                              ]
+                                                },
+                                                {
+                                                    "stage":  4,
+                                                    "id":  "v4-production-skeleton-sliderail",
+                                                    "title":  "v4 (Final Production) — Lightweight Skeletonized Slide-Rail Back",
+                                                    "status":  "Production",
+                                                    "summary":  "Rolled the verified horizontal 45° dovetail slide-rail system out across all 4 founding mirror frames while thinning the back panel to 4.2 mm and carving structural weight-saving cutouts.",
+                                                    "lessonLearned":  "Cut back-panel filament waste by ~44–47% while keeping a continuous 16.3 mm mirror support ledge, built-in dual wall-hanging keyhole slots (gravity pulls perpendicular to the horizontal rails so it can never slide off the wall), and 100% tool-free assembly.",
+                                                    "media":  [
+                                                                  {
+                                                                      "file":  "process_evolution/stage4_final_skeleton_back.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Final lightweight 4.2 mm skeletonized back panel (~46.6% less filament) with horizontal 45° dovetail rails and mirror pocket."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage4_final_front_grooves.webp",
+                                                                      "type":  "cad_render",
+                                                                      "caption":  "Final front frame underside with full-length horizontal 45° dovetail channels and closed right-hand stop wall."
+                                                                  }
+                                                              ]
+                                                }
+                                            ]
+                             }
 }
