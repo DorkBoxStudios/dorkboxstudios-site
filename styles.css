@@ -1626,6 +1626,30 @@ summary:focus-visible {
   color: #FF8795;
 }
 
+.proto-drawer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 22px;
+  padding-top: 14px;
+  align-items: start;
+}
+
+.proto-thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.proto-thumb-wrap {
+  aspect-ratio: 3 / 4;
+}
+
+@media (max-width: 780px) {
+  .proto-drawer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Brand Showcase */
 .brand-showcase-grid {
   display: grid;

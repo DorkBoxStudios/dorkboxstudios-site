@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to projects</a>
@@ -934,36 +934,69 @@
             </div>
 
             <p class="project-desc">
-              Bridging physical product engineering and real-time web commerce: designed 4 original multi-color 3D-printed mirror frames around a real recessed <code>5.9&quot; &times; 5.9&quot;</code> glass tile and snap-fit rear tray, exported clean glTF 2.0 (<code>.glb</code>) assemblies with named AMS material slots, and built a mobile-friendly Three.js configurator right into <code>dorkboxstudios.com/mirrors/</code>.
+              Bridging physical product engineering and real-time web commerce: engineered 4 original multi-color 3D-printed mirror frames in <strong>Autodesk Fusion</strong> around a real recessed <code>5.9&quot; &times; 5.9&quot;</code> glass tile, iterated to a prototype-verified <strong>Horizontal 45&deg; Dovetail Slide-Rail</strong> with a <strong>~45% lighter skeletonized back panel</strong> (0 mated interferences, zero supports, gravity-safe dual keyhole hanging), and built a mobile-friendly Three.js configurator at <code>dorkboxstudios.com/mirrors/</code>.
             </p>
 
             <div class="feature-grid">
               <div class="feature-box">
-                <h4>Real-Time Three.js Studio Lighting</h4>
-                <p>Uses Three.js <code>RoomEnvironment</code> + <code>PMREMGenerator</code> so the recessed <code>Mirror_Glass</code> pane reflects realistically while buyers orbit and zoom smoothly on phone and desktop.</p>
+                <h4>Horizontal 45&deg; Dovetail Slide-Rail</h4>
+                <p>Tool-free, glue-free left-to-right funnel rail with an 8 mm stop wall, <code>0.30 mm</code> flank clearance, snug-lock friction detents, and dual rear keyholes so gravity pulls perpendicular to the rails.</p>
               </div>
               <div class="feature-box">
-                <h4>Live 4-Slot AMS &amp; PLA Finish Swapping</h4>
-                <p>18 Bambu PLA filament swatches (plus custom hex) update <code>AMS_Slot_1</code>&ndash;<code>AMS_Slot_4</code> live with physically matched <strong>Matte</strong>, <strong>Basic</strong>, and <strong>Silk PLA</strong> roughness &amp; metalness.</p>
+                <h4>~45% Lighter Skeletonized Back Panel</h4>
+                <p>Thinned <code>5.5 mm &rarr; 4.2 mm</code> with a <code>118 &times; 118 mm</code> rounded window (<code>16.3 mm</code> continuous glass shelf): <strong>46.6% less back filament</strong> on square frames (<code>210.9 &rarr; 112.5 cm&sup3;</code>) and <strong>43.5% less</strong> on Floppy Disk Y2K.</p>
               </div>
               <div class="feature-box">
-                <h4>Quick Angles &amp; Exploded Assembly View</h4>
-                <p>One-tap <strong>Front / 3D Angle / Back</strong> camera presets plus an <strong>Explode View</strong> toggle that slides the snap-fit rear tray and glass tile apart to show the real internal pocket.</p>
+                <h4>Real-Time Three.js &amp; Live 4-Slot AMS</h4>
+                <p>Studio <code>RoomEnvironment</code> reflections on <code>Mirror_Glass</code>, 18 Bambu PLA swatches with physically matched <strong>Matte / Basic / Silk PLA</strong> finishes, and horizontal <strong>Slide-Rail Explode</strong> animation.</p>
               </div>
               <div class="feature-box">
                 <h4>URL-Synced State &amp; 1-Click Order Copy</h4>
-                <p>Live <code>?s1=...&amp;s2=...&amp;s3=...&amp;s4=...</code> URL syncing lets buyers share custom colorways and copy a complete 4-color filament recipe + preview link straight into an order message.</p>
+                <p>Live <code>?s1=...&amp;s2=...&amp;s3=...&amp;s4=...</code> URL syncing lets buyers share custom colorways and copy a complete 4-color filament recipe + preview link straight into Etsy or Instagram orders.</p>
               </div>
             </div>
 
+            <details class="tech-drawer">
+              <summary>
+                <span>Engineering &amp; Prototyping Process (Autodesk Fusion + Bambu Lab P2S Test Prints)</span>
+                <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </summary>
+              <div class="drawer-body">
+                <div class="proto-drawer-grid">
+                  <div class="proto-thumbs">
+                    <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="0" aria-label="Inspect close-up of 45-degree dovetail slide-rail test print">
+                      <div class="thumb-img-wrap proto-thumb-wrap">
+                        <img src="assets/mirrors/process_photos/sliderail_prototype_photo_1_closeup.jpg" alt="Close-up of the first 3D-printed 45-degree horizontal dovetail slide-rail prototype on Bambu Lab P2S" loading="lazy">
+                      </div>
+                      <span class="thumb-caption">45&deg; Dovetail Rail Close-Up (P2S Print)</span>
+                    </button>
+                    <button type="button" class="thumb-tile" data-lightbox-group="mirror-process" data-lightbox-index="1" aria-label="Inspect wide shot of 2-piece slide-rail prototype pair">
+                      <div class="thumb-img-wrap proto-thumb-wrap">
+                        <img src="assets/mirrors/process_photos/sliderail_prototype_photo_2_wide.jpg" alt="Wide shot of the 2-piece 3D-printed slide-rail prototype pair" loading="lazy">
+                      </div>
+                      <span class="thumb-caption">2-Piece Prototype Test Pair (Zero Supports)</span>
+                    </button>
+                  </div>
+                  <div>
+                    <h5>Fusion DFM &amp; Physical Validation</h5>
+                    <ul>
+                      <li><strong>Prototype-First Iteration:</strong> Printed a compact 2-piece test pair on the Bambu Lab P2S to physically verify rail glide tolerance (<code>0.30 mm</code> flank clearance), leading-edge bevels, and snug-lock friction detents before rebuilding all 4 full-size frames.</li>
+                      <li><strong>Zero-Defect CAD Checks:</strong> Verified <code>0</code> mated interferences and <code>0</code> timeline errors in Autodesk Fusion across every front base &amp; back panel, watertight manifold solids, and zero supports required (<code>0.16 mm</code> Optimal, 3 walls).</li>
+                      <li><strong>Full Production Export:</strong> Synced <code>.f3d</code>, <code>.step</code>, 2-plate Bambu <code>.3mf</code> print profiles, and web-ready <code>.glb</code> assemblies powering the live 3D configurator above.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </details>
+
             <div class="skill-tags">
+              <span>Autodesk Fusion</span>
               <span>Three.js / WebGL</span>
               <span>glTF 2.0 (.glb)</span>
-              <span>Parametric CAD &amp; 3D Print</span>
-              <span>Bambu AMS 4-Color</span>
+              <span>DFM &amp; Prototyping</span>
+              <span>Bambu Lab P2S / AMS</span>
               <span>PBR Material Finishes</span>
               <span>Mobile Touch 3D UX</span>
-              <span>URL State Sync</span>
             </div>
           </article>
 
@@ -1125,7 +1158,7 @@
                 <li><strong>Winged Roblox Racers (Live 2.5D Arcade Game):</strong> Directed an end-to-end blank-canvas build via live MCP coding and voice-driven agentic iteration, shipping volumetric 3D neon sky-gates, parallax <code>SkyEvents</code>, 8 animated <code>Motor6D</code> wing sets, <code>OrderedDataStore</code> Global Top 10, hybrid monetization, and automated 1080p 60 FPS trailers.</li>
                 <li><strong>Toy Snatchers (Live Multiplayer Stealth-Collect Game):</strong> Hardened server-authoritative economy and anti-duping <code>DataStore</code> session locking, resolved cross-platform UI layouts across 5+ device classes via HITL QA, implemented 5 server-side <code>BadgeService</code> milestones, and executed full storefront and Ads Manager creative ops.</li>
                 <li><strong>AI-Native Music &amp; Visual Direction (7 Published Suno Releases):</strong> Built a repeatable multi-modal pipeline profiling 7 music genres into sound-tag stacks, co-writing lyrics and style prompts with Google Gemini, publishing 7 tracks live on Suno (<code>@dorkboxstudios</code>), and directing bespoke 1:1 cover art + alternate concepts via JSON asset pipelines.</li>
-                <li><strong>3D-Printed Mirror Frames &amp; Live WebGL Configurator (CAD + Three.js):</strong> Designed 4 original 4-color Bambu AMS mirror frames with snap-fit rear glass pockets, exported standardized glTF 2.0 (<code>.glb</code>) assemblies, and built a mobile-friendly Three.js 3D color configurator (<code>/mirrors/</code>) with studio glass reflections, live Matte/Basic/Silk PLA finish swapping, exploded assembly inspection, URL-synced color links, and 1-click order summary copy.</li>
+                <li><strong>3D-Printed Mirror Frames &amp; Live WebGL Configurator (Autodesk Fusion + Three.js):</strong> Engineered 4 original 4-color Bambu AMS mirror frames in Autodesk Fusion, iterating via physical Bambu Lab P2S test prints to a zero-support 45&deg; horizontal dovetail slide-rail system with ~45% lighter skeletonized back panels (0 mated interferences, gravity-safe dual keyholes), and built a mobile-friendly Three.js 3D configurator (<code>/mirrors/</code>) with studio glass reflections, live Matte/Basic/Silk PLA swapping, horizontal slide-rail explode view, URL-synced color links, and 1-click order summary copy.</li>
                 <li><strong>Brand &amp; Multi-Agent Production Systems:</strong> Established the DorkBox Studios visual identity across web and 6 social platforms, backed by repeatable PowerShell, <code>.NET System.Drawing</code>, and <code>ffmpeg</code> media automation workflows.</li>
               </ul>
             </div>
@@ -1149,8 +1182,8 @@
             <div class="skills-card">
               <h4>Game Engine, 3D &amp; Interactive</h4>
               <div class="skill-tags">
+                <span>Autodesk Fusion / CAD</span>
                 <span>Three.js / WebGL &amp; glTF</span>
-                <span>Parametric CAD &amp; 3D Print</span>
                 <span>Roblox Studio</span>
                 <span>Luau (Client-Server)</span>
                 <span>Parametric 3D / Helix Math</span>
@@ -1260,6 +1293,6 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=7"></script>
 </body>
 </html>

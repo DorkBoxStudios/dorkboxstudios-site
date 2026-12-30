@@ -174,6 +174,18 @@ const GALLERIES = {
       alt: 'Live Suno profile for @dorkboxstudios',
       caption: 'Live Release Proof — suno.com/@dorkboxstudios (7 Published Tracks)'
     }
+  ],
+  'mirror-process': [
+    {
+      src: 'assets/mirrors/process_photos/sliderail_prototype_photo_1_closeup.jpg',
+      alt: 'Close-up of 45-degree horizontal dovetail slide-rail test print on Bambu Lab P2S',
+      caption: 'Close-up of the first 3D-printed 45° horizontal dovetail slide-rail prototype on the Bambu Lab P2S — crisp zero-support rails and smooth glide channels'
+    },
+    {
+      src: 'assets/mirrors/process_photos/sliderail_prototype_photo_2_wide.jpg',
+      alt: 'Wide shot of the 2-piece 3D-printed slide-rail prototype test pair',
+      caption: 'Full view of the 2-piece slide-rail prototype test pair before rolling the rail system & ~45% lighter skeletonized back panel out across all 4 mirror frames'
+    }
   ]
 };
 

@@ -128,7 +128,7 @@
       "dimensionsMm": [
         224.0,
         224.0,
-        15.7
+        14.4
       ],
       "mirrorGlassMm": [
         150.0,
@@ -181,7 +181,7 @@
       "lockedMaterials": [
         "Mirror_Glass"
       ],
-      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
     },
     {
       "slug": "acid-meltdown",
@@ -193,7 +193,7 @@
       "dimensionsMm": [
         224.0,
         224.0,
-        15.7
+        14.4
       ],
       "mirrorGlassMm": [
         150.0,
@@ -246,7 +246,7 @@
       "lockedMaterials": [
         "Mirror_Glass"
       ],
-      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
     },
     {
       "slug": "floppy-disk-y2k",
@@ -258,7 +258,7 @@
       "dimensionsMm": [
         226.0,
         246.0,
-        13.3
+        12.0
       ],
       "mirrorGlassMm": [
         150.0,
@@ -311,7 +311,7 @@
       "lockedMaterials": [
         "Mirror_Glass"
       ],
-      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
     },
     {
       "slug": "groovy-garden-stars",
@@ -323,7 +323,7 @@
       "dimensionsMm": [
         224.0,
         224.0,
-        16.5
+        15.2
       ],
       "mirrorGlassMm": [
         150.0,
@@ -376,7 +376,21 @@
       "lockedMaterials": [
         "Mirror_Glass"
       ],
-      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+      "notes": "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
     }
-  ]
+  ],
+  "processDocumentation": {
+    "title": "DorkBox Studios \u2014 Engineering & Prototyping Process",
+    "summary": "Iterated from vertical split-pin snap-fits to a custom horizontal 45-degree dovetail slide-rail back panel with skeletonized weight-saving cutouts (~45% less back filament), zero glue, zero supports, and gravity-safe wall hanging.",
+    "photos": [
+      {
+        "file": "process_photos/sliderail_prototype_photo_1_closeup.jpg",
+        "caption": "Close-up of the first 3D-printed 45\u00b0 horizontal dovetail slide-rail prototype on the Bambu Lab P2S \u2014 crisp zero-support rails and smooth glide channels."
+      },
+      {
+        "file": "process_photos/sliderail_prototype_photo_2_wide.jpg",
+        "caption": "Full view of the 2-piece slide-rail prototype test pair prior to rolling the rail system and skeletonized back panel out across all 4 founding mirror frames."
+      }
+    ]
+  }
 }

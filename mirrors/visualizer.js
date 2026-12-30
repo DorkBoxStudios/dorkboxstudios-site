@@ -9,7 +9,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const CATALOG_URL = '../../assets/mirrors/catalog.json?v=1';
+const CATALOG_URL = '../../assets/mirrors/catalog.json?v=3';
 const ASSETS_BASE = '../../assets/mirrors/';
 
 const CAMERA_PRESETS = {
@@ -128,6 +128,7 @@ async function initVisualizer() {
   let loadedModel = null;
   let backTrayMesh = null;
   let mirrorGlassMesh = null;
+  let backTrayRestX = 0;
   let backTrayRestZ = 0;
   let mirrorGlassRestZ = 0;
   let exploded = false;
@@ -149,8 +150,8 @@ async function initVisualizer() {
     const items = [
       dims[0] + ' × ' + dims[1] + ' × ' + dims[2] + ' mm',
       '5.9" × 5.9" Real Glass Tile',
-      '4-Color AMS Print',
-      'Snap-Fit Back Tray'
+      '45° Dovetail Slide-Rail',
+      '~45% Lighter Skeleton Back'
     ];
     items.forEach((txt) => {
       const s = document.createElement('span');
@@ -517,15 +518,16 @@ async function initVisualizer() {
   // 8. Load GLB Model
   const gltfLoader = new GLTFLoader();
   gltfLoader.load(
-    ASSETS_BASE + mirror.glb + '?v=2',
+    ASSETS_BASE + mirror.glb + '?v=3',
     (gltf) => {
       loadedModel = gltf.scene;
 
-      // Keep Mirror_Glass super crisp & reflective; locate back_tray and mirror_glass for Explode view
+      // Keep Mirror_Glass super crisp & reflective; locate back_tray and mirror_glass for Slide-Rail Explode view
       loadedModel.traverse((obj) => {
         if (obj.isMesh) {
           if (obj.name === 'back_tray') {
             backTrayMesh = obj;
+            backTrayRestX = obj.position.x;
             backTrayRestZ = obj.position.z;
           } else if (obj.name === 'mirror_glass') {
             mirrorGlassMesh = obj;
@@ -571,11 +573,14 @@ async function initVisualizer() {
     }
 
     if (backTrayMesh) {
-      const targetZ = exploded ? backTrayRestZ - 0.048 : backTrayRestZ;
+      // Slide horizontally Left (-X) along the 45-degree dovetail rail + slight -Z reveal
+      const targetX = exploded ? backTrayRestX - 0.088 : backTrayRestX;
+      const targetZ = exploded ? backTrayRestZ - 0.014 : backTrayRestZ;
+      backTrayMesh.position.x += (targetX - backTrayMesh.position.x) * 0.12;
       backTrayMesh.position.z += (targetZ - backTrayMesh.position.z) * 0.12;
     }
     if (mirrorGlassMesh) {
-      const targetZ = exploded ? mirrorGlassRestZ - 0.022 : mirrorGlassRestZ;
+      const targetZ = exploded ? mirrorGlassRestZ - 0.018 : mirrorGlassRestZ;
       mirrorGlassMesh.position.z += (targetZ - mirrorGlassMesh.position.z) * 0.12;
     }
 
