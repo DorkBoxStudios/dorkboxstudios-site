@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dorkboxstudios.com/">
   <meta property="og:title" content="DorkBox Studios — Scott Bush | AI-Native Portfolio &amp; Resume">
-  <meta property="og:description" content="AI-native creative technology &amp; interactive media studio. Shipped work: Hevygotchi (approved Hevy OAuth 2.0 web app), Twisted Tower, Winged Roblox Racers, Toy Snatchers, 7 AI-produced Suno music releases, and DorkBox Brand Systems.">
+  <meta property="og:description" content="AI-native creative technology &amp; interactive media studio. Shipped work: Hevygotchi (approved Hevy OAuth 2.0 web app), Twisted Tower, Winged Roblox Racers, Toy Snatchers, 7 AI-produced Suno music releases, Interactive 3D-Printed Mirror Configurator, and DorkBox Brand Systems.">
   <meta property="og:image" content="https://dorkboxstudios.com/assets/brand/og-share-v2.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to projects</a>
@@ -43,6 +43,7 @@
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#work">Work</a>
+        <a href="mirrors/">3D Mirrors</a>
         <a href="#pipeline">AI Pipeline</a>
         <a href="#brand">Brand System</a>
         <a href="#resume">Resume</a>
@@ -63,6 +64,7 @@
 
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
       <a href="#work">Work</a>
+      <a href="mirrors/">3D Mirrors (Live 3D)</a>
       <a href="#pipeline">AI Pipeline</a>
       <a href="#brand">Brand System</a>
       <a href="#resume">Resume</a>
@@ -109,8 +111,8 @@
       <div class="container">
         <div class="metrics-strip" role="list" aria-label="Key highlights">
           <div class="metric-item" role="listitem">
-            <span class="metric-value">5 Live</span>
-            <span class="metric-label">OAuth Web App, 3 Multiplayer Games &amp; 7 Suno Music Releases</span>
+            <span class="metric-value">6 Live</span>
+            <span class="metric-label">OAuth App, 3 Games, 7 Music Releases &amp; 3D Mirror Configurator</span>
           </div>
           <div class="metric-item" role="listitem">
             <span class="metric-value">Approved</span>
@@ -141,10 +143,11 @@
           </div>
 
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Work (6)</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Work (7)</button>
             <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; OAuth</button>
             <button type="button" class="filter-btn" data-filter="games" role="tab" aria-selected="false">Multiplayer Games</button>
             <button type="button" class="filter-btn" data-filter="music" role="tab" aria-selected="false">AI Music &amp; Art</button>
+            <button type="button" class="filter-btn" data-filter="cad" role="tab" aria-selected="false">3D Print &amp; CAD</button>
             <button type="button" class="filter-btn" data-filter="brand" role="tab" aria-selected="false">Brand &amp; Systems</button>
           </div>
         </div>
@@ -863,7 +866,108 @@
             </div>
           </article>
 
-          <!-- CASE STUDY 5: DORKBOX BRAND SYSTEM -->
+          <!-- CASE STUDY 6: INTERACTIVE 3D-PRINTED MIRROR CONFIGURATOR -->
+          <article class="project-card" data-category="cad" id="project-3d-mirrors">
+            <div class="project-header">
+              <div class="project-title-group">
+                <img src="assets/mirrors/previews/hyperslime.png" alt="HyperSlime 3D-printed mirror frame preview" class="project-icon" width="64" height="64">
+                <div>
+                  <div class="badge-row">
+                    <span class="badge badge-live">Live 3D Configurator</span>
+                    <span class="badge badge-accent">Three.js WebGL + glTF 2.0</span>
+                    <span class="badge badge-neutral">4-Color Bambu AMS</span>
+                    <span class="badge badge-neutral">Physical CAD Products</span>
+                  </div>
+                  <h3>4-Color 3D-Printed Mirror Frame Configurator</h3>
+                  <p class="project-tagline">Interactive WebGL studio letting buyers spin 4 original parametric mirror frames in 3D, swap all 4 Bambu AMS PLA filament slots live, and copy exact custom color orders.</p>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="mirrors/" class="btn btn-primary btn-sm">
+                  <span>Open 3D Gallery</span>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="mirrors/hyperslime/" class="btn btn-secondary btn-sm">
+                  <span>Customize HyperSlime in 3D</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="mirror-home-grid">
+              <a href="mirrors/hyperslime/" class="mirror-home-tile">
+                <div class="mirror-home-img">
+                  <img src="assets/mirrors/previews/hyperslime.png" alt="HyperSlime 3D-printed mirror frame" loading="lazy">
+                </div>
+                <div class="mirror-home-foot">
+                  <strong>HyperSlime</strong>
+                  <span>Customize in 3D &rarr;</span>
+                </div>
+              </a>
+              <a href="mirrors/acid-meltdown/" class="mirror-home-tile">
+                <div class="mirror-home-img">
+                  <img src="assets/mirrors/previews/acid-meltdown.png" alt="Acid Meltdown 3D-printed mirror frame" loading="lazy">
+                </div>
+                <div class="mirror-home-foot">
+                  <strong>Acid Meltdown</strong>
+                  <span>Customize in 3D &rarr;</span>
+                </div>
+              </a>
+              <a href="mirrors/floppy-disk-y2k/" class="mirror-home-tile">
+                <div class="mirror-home-img">
+                  <img src="assets/mirrors/previews/floppy-disk-y2k.png" alt="Floppy Disk Y2K 3D-printed mirror frame" loading="lazy">
+                </div>
+                <div class="mirror-home-foot">
+                  <strong>Floppy Disk Y2K</strong>
+                  <span>Customize in 3D &rarr;</span>
+                </div>
+              </a>
+              <a href="mirrors/groovy-garden-stars/" class="mirror-home-tile">
+                <div class="mirror-home-img">
+                  <img src="assets/mirrors/previews/groovy-garden-stars.png" alt="Groovy Garden Stars 3D-printed mirror frame" loading="lazy">
+                </div>
+                <div class="mirror-home-foot">
+                  <strong>Groovy Garden Stars</strong>
+                  <span>Customize in 3D &rarr;</span>
+                </div>
+              </a>
+            </div>
+
+            <p class="project-desc">
+              Bridging physical product engineering and real-time web commerce: designed 4 original multi-color 3D-printed mirror frames around a real recessed <code>5.9&quot; &times; 5.9&quot;</code> glass tile and snap-fit rear tray, exported clean glTF 2.0 (<code>.glb</code>) assemblies with named AMS material slots, and built a mobile-friendly Three.js configurator right into <code>dorkboxstudios.com/mirrors/</code>.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-box">
+                <h4>Real-Time Three.js Studio Lighting</h4>
+                <p>Uses Three.js <code>RoomEnvironment</code> + <code>PMREMGenerator</code> so the recessed <code>Mirror_Glass</code> pane reflects realistically while buyers orbit and zoom smoothly on phone and desktop.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Live 4-Slot AMS &amp; PLA Finish Swapping</h4>
+                <p>18 Bambu PLA filament swatches (plus custom hex) update <code>AMS_Slot_1</code>&ndash;<code>AMS_Slot_4</code> live with physically matched <strong>Matte</strong>, <strong>Basic</strong>, and <strong>Silk PLA</strong> roughness &amp; metalness.</p>
+              </div>
+              <div class="feature-box">
+                <h4>Quick Angles &amp; Exploded Assembly View</h4>
+                <p>One-tap <strong>Front / 3D Angle / Back</strong> camera presets plus an <strong>Explode View</strong> toggle that slides the snap-fit rear tray and glass tile apart to show the real internal pocket.</p>
+              </div>
+              <div class="feature-box">
+                <h4>URL-Synced State &amp; 1-Click Order Copy</h4>
+                <p>Live <code>?s1=...&amp;s2=...&amp;s3=...&amp;s4=...</code> URL syncing lets buyers share custom colorways and copy a complete 4-color filament recipe + preview link straight into an order message.</p>
+              </div>
+            </div>
+
+            <div class="skill-tags">
+              <span>Three.js / WebGL</span>
+              <span>glTF 2.0 (.glb)</span>
+              <span>Parametric CAD &amp; 3D Print</span>
+              <span>Bambu AMS 4-Color</span>
+              <span>PBR Material Finishes</span>
+              <span>Mobile Touch 3D UX</span>
+              <span>URL State Sync</span>
+            </div>
+          </article>
+
+          <!-- CASE STUDY 7: DORKBOX BRAND SYSTEM -->
           <article class="project-card" data-category="brand" id="brand">
             <div class="project-header">
               <div class="project-title-group">
@@ -1021,6 +1125,7 @@
                 <li><strong>Winged Roblox Racers (Live 2.5D Arcade Game):</strong> Directed an end-to-end blank-canvas build via live MCP coding and voice-driven agentic iteration, shipping volumetric 3D neon sky-gates, parallax <code>SkyEvents</code>, 8 animated <code>Motor6D</code> wing sets, <code>OrderedDataStore</code> Global Top 10, hybrid monetization, and automated 1080p 60 FPS trailers.</li>
                 <li><strong>Toy Snatchers (Live Multiplayer Stealth-Collect Game):</strong> Hardened server-authoritative economy and anti-duping <code>DataStore</code> session locking, resolved cross-platform UI layouts across 5+ device classes via HITL QA, implemented 5 server-side <code>BadgeService</code> milestones, and executed full storefront and Ads Manager creative ops.</li>
                 <li><strong>AI-Native Music &amp; Visual Direction (7 Published Suno Releases):</strong> Built a repeatable multi-modal pipeline profiling 7 music genres into sound-tag stacks, co-writing lyrics and style prompts with Google Gemini, publishing 7 tracks live on Suno (<code>@dorkboxstudios</code>), and directing bespoke 1:1 cover art + alternate concepts via JSON asset pipelines.</li>
+                <li><strong>3D-Printed Mirror Frames &amp; Live WebGL Configurator (CAD + Three.js):</strong> Designed 4 original 4-color Bambu AMS mirror frames with snap-fit rear glass pockets, exported standardized glTF 2.0 (<code>.glb</code>) assemblies, and built a mobile-friendly Three.js 3D color configurator (<code>/mirrors/</code>) with studio glass reflections, live Matte/Basic/Silk PLA finish swapping, exploded assembly inspection, URL-synced color links, and 1-click order summary copy.</li>
                 <li><strong>Brand &amp; Multi-Agent Production Systems:</strong> Established the DorkBox Studios visual identity across web and 6 social platforms, backed by repeatable PowerShell, <code>.NET System.Drawing</code>, and <code>ffmpeg</code> media automation workflows.</li>
               </ul>
             </div>
@@ -1044,12 +1149,12 @@
             <div class="skills-card">
               <h4>Game Engine, 3D &amp; Interactive</h4>
               <div class="skill-tags">
+                <span>Three.js / WebGL &amp; glTF</span>
+                <span>Parametric CAD &amp; 3D Print</span>
                 <span>Roblox Studio</span>
                 <span>Luau (Client-Server)</span>
                 <span>Parametric 3D / Helix Math</span>
                 <span>Motor6D Animation</span>
-                <span>DataStore / OrderedDataStore</span>
-                <span>BadgeService</span>
                 <span>HTML5 Canvas &amp; Web Audio</span>
                 <span>6-Device Responsive UI</span>
               </div>
@@ -1101,6 +1206,7 @@
         <div class="footer-col">
           <h4>Live Products</h4>
           <ul>
+            <li><a href="mirrors/">3D Mirror Configurator &rarr;</a></li>
             <li><a href="#project-hevygotchi" id="footer-hevy-link">Hevygotchi Web App</a></li>
             <li><a href="https://www.roblox.com/games/96114329886268/Twisted-Tower" target="_blank" rel="noopener noreferrer">Twisted Tower &nearr;</a></li>
             <li><a href="https://www.roblox.com/games/123914300374924/Winged-Roblox-Racers" target="_blank" rel="noopener noreferrer">Winged Roblox Racers &nearr;</a></li>

@@ -1568,6 +1568,64 @@ summary:focus-visible {
   padding-top: 4px;
 }
 
+/* Homepage 3D Mirror Preview Grid */
+.mirror-home-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.mirror-home-tile {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #141419;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.mirror-home-tile:hover {
+  border-color: var(--crimson);
+  transform: translateY(-2px);
+}
+
+.mirror-home-img {
+  aspect-ratio: 1 / 1;
+  background: #101015;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mirror-home-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.mirror-home-foot {
+  padding: 9px 11px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mirror-home-foot strong {
+  font-size: 0.86rem;
+  color: var(--text);
+}
+
+.mirror-home-foot span {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: #FF8795;
+}
+
 /* Brand Showcase */
 .brand-showcase-grid {
   display: grid;
@@ -2067,6 +2125,9 @@ summary:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .discography-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mirror-home-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .suno-proof-grid,

@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groovy Garden Stars — 3D Mirror Color Configurator | DorkBox Studios</title>
+  <meta name="description" content="Customize the Groovy Garden Stars (60s Flower Power — Smiley Daisies, Peace Signs & Stars 4-Color 3D Mirror Frame) in live interactive 3D. Pick all 4 Bambu AMS filament colors with Matte, Basic, and Silk PLA finishes.">
+  <meta name="theme-color" content="#101013">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+S5cjrE2kA9WKYoBqOcm8PSjn1mZpTjpO5Uc7USBpj0=' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net; base-uri 'self'; object-src 'none';">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dorkboxstudios.com/mirrors/groovy-garden-stars/">
+  <meta property="og:title" content="Groovy Garden Stars — 3D Mirror Color Configurator | DorkBox Studios">
+  <meta property="og:description" content="60s Flower Power — Smiley Daisies, Peace Signs & Stars 4-Color 3D Mirror Frame. Spin in 3D and customize all 4 AMS PLA filament colors live.">
+  <meta property="og:image" content="https://dorkboxstudios.com/assets/mirrors/previews/groovy-garden-stars.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dorkboxstudios.com/assets/mirrors/previews/groovy-garden-stars.png">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="../../assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../../assets/brand/favicon-512.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../styles.css?v=7">
+  <link rel="stylesheet" href="../mirrors.css?v=1">
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body data-mirror-slug="groovy-garden-stars">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../../" class="brand-link" aria-label="DorkBox Studios Home">
+        <img src="../../assets/brand/logo-darkbg.png" alt="DorkBox Studios" class="nav-logo" width="180" height="45">
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../../#work">Portfolio</a>
+        <a href="../" class="is-active">3D Mirrors</a>
+        <a href="../../#pipeline">AI Pipeline</a>
+        <a href="../../#resume">Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../" class="btn btn-ghost btn-sm">&larr; All 4 Mirrors</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mirrors-main">
+    <div class="container">
+      <div class="mirrors-breadcrumb">
+        <div class="crumb-trail">
+          <a href="../../">DorkBox Studios</a>
+          <span>/</span>
+          <a href="../">3D Mirrors</a>
+          <span>/</span>
+          <span>Groovy Garden Stars</span>
+        </div>
+        <div class="design-switcher" id="design-switcher" aria-label="Switch mirror design"></div>
+      </div>
+
+      <div class="configurator-grid">
+        <!-- Left: Interactive 3D WebGL Studio Viewport -->
+        <section class="viewport-panel" aria-label="Interactive 3D mirror preview">
+          <div class="viewport-stage" id="viewport-stage">
+            <div class="viewport-loader" id="viewport-loader">
+              <div class="spinner" aria-hidden="true"></div>
+              <span id="loader-text">Loading 3D Mirror...</span>
+            </div>
+            <span class="viewport-hint">Drag to rotate &middot; Pinch or scroll to zoom</span>
+          </div>
+
+          <div class="viewport-toolbar">
+            <div class="cam-presets" role="group" aria-label="Camera angle presets">
+              <button type="button" class="tool-pill" data-cam-preset="front">Front</button>
+              <button type="button" class="tool-pill is-active" data-cam-preset="angle">3D Angle</button>
+              <button type="button" class="tool-pill" data-cam-preset="back">Back</button>
+            </div>
+            <button type="button" class="tool-pill" id="explode-btn" aria-pressed="false" title="Slide back tray and mirror glass open to inspect snap-fit assembly">Explode View</button>
+          </div>
+        </section>
+
+        <!-- Right: 4-Slot AMS Filament Color Studio -->
+        <section class="controls-panel" aria-label="4-color AMS filament customizer">
+          <div class="controls-head">
+            <div class="badge-row">
+              <span class="badge badge-live">Interactive 3D CAD</span>
+              <span class="badge badge-accent" id="mirror-style-badge">4-Color AMS</span>
+            </div>
+            <h1 id="mirror-title">Groovy Garden Stars</h1>
+            <p id="mirror-tagline">60s Flower Power — Smiley Daisies, Peace Signs & Stars 4-Color 3D Mirror Frame</p>
+            <div class="spec-pills" id="mirror-specs"></div>
+          </div>
+
+          <div>
+            <div class="slot-list" id="slot-list" role="group" aria-label="Select AMS filament slot to customize"></div>
+          </div>
+
+          <div class="palette-box">
+            <div class="palette-head">
+              <strong id="palette-slot-title">Slot 1</strong>
+              <span class="palette-active-readout" id="palette-active-readout"></span>
+            </div>
+
+            <div class="filament-grid" id="filament-grid" aria-label="Bambu PLA filament swatches"></div>
+
+            <div class="custom-picker-row">
+              <label class="custom-color-label" for="custom-color-input">
+                <span>Custom Hex:</span>
+                <input type="color" id="custom-color-input" class="custom-color-input" value="#1e1e1e">
+              </label>
+              <div class="finish-pills" id="finish-pills" role="group" aria-label="PLA finish">
+                <button type="button" class="finish-pill" data-finish-choice="matte">Matte</button>
+                <button type="button" class="finish-pill" data-finish-choice="basic">Basic</button>
+                <button type="button" class="finish-pill" data-finish-choice="silk">Silk</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-summary-box">
+            <h3>Selected 4-Color AMS Recipe</h3>
+            <ul class="order-summary-list" id="order-summary-list"></ul>
+          </div>
+
+          <div class="config-actions">
+            <button type="button" class="btn btn-primary" id="copy-order-btn">Copy Custom Color Selection</button>
+            <div class="config-actions-row">
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-link-btn">Copy Shareable Link</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="reset-colors-btn">Reset to Default</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2026 DorkBox Studios &middot; Scott Bush. Real-time 3D WebGL Configurator.</span>
+      <a href="../" class="back-top">&larr; All Mirror Designs</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="../visualizer.js?v=1"></script>
+</body>
+</html>

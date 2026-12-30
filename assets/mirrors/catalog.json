@@ -1,0 +1,382 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "DorkBox Studios",
+  "productLine": "4-Color 3D-Printed Mirror Frames (5.9\" x 5.9\" Glass Tile)",
+  "coordinateSystem": {
+    "units": "meters",
+    "upAxis": "+Y",
+    "frontAxis": "+Z",
+    "origin": "centered_bbox"
+  },
+  "finishPresets": {
+    "matte": {
+      "label": "Matte PLA",
+      "roughness": 0.72,
+      "metalness": 0.0
+    },
+    "basic": {
+      "label": "Basic PLA",
+      "roughness": 0.42,
+      "metalness": 0.0
+    },
+    "silk": {
+      "label": "Silk PLA",
+      "roughness": 0.24,
+      "metalness": 0.65
+    }
+  },
+  "filamentPalette": [
+    {
+      "name": "Matte Charcoal Black",
+      "hex": "#1E1E1E",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Ivory White",
+      "hex": "#F4F2EC",
+      "finish": "matte"
+    },
+    {
+      "name": "Neon Slime Green",
+      "hex": "#39FF14",
+      "finish": "basic"
+    },
+    {
+      "name": "Retro Kelly Green",
+      "hex": "#2A8A4E",
+      "finish": "matte"
+    },
+    {
+      "name": "Electric Cyan",
+      "hex": "#00E5FF",
+      "finish": "basic"
+    },
+    {
+      "name": "Cobalt Blue",
+      "hex": "#1D4ED8",
+      "finish": "basic"
+    },
+    {
+      "name": "Electric Purple",
+      "hex": "#9B30FF",
+      "finish": "basic"
+    },
+    {
+      "name": "Hot Pink",
+      "hex": "#FF2E93",
+      "finish": "basic"
+    },
+    {
+      "name": "Bubblegum Pink",
+      "hex": "#FF5898",
+      "finish": "basic"
+    },
+    {
+      "name": "Cherry Red",
+      "hex": "#E11D48",
+      "finish": "basic"
+    },
+    {
+      "name": "Cyber Orange",
+      "hex": "#FF6A00",
+      "finish": "basic"
+    },
+    {
+      "name": "Tangerine Orange",
+      "hex": "#FF8020",
+      "finish": "basic"
+    },
+    {
+      "name": "Acid Yellow",
+      "hex": "#FFE600",
+      "finish": "basic"
+    },
+    {
+      "name": "Sunny Yellow",
+      "hex": "#FFE030",
+      "finish": "basic"
+    },
+    {
+      "name": "Silk Silver",
+      "hex": "#C8CDD4",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Gold",
+      "hex": "#E2B649",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Chrome Purple",
+      "hex": "#A855F7",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Copper",
+      "hex": "#C8754A",
+      "finish": "silk"
+    }
+  ],
+  "mirrors": [
+    {
+      "slug": "hyperslime",
+      "name": "HyperSlime",
+      "tagline": "Y2K Rave & Skate \u2014 Dripping Slime & Hot-Rod Flames",
+      "style": "Y2K Rave / Skate",
+      "glb": "models/hyperslime.glb",
+      "preview": "previews/hyperslime.png",
+      "dimensionsMm": [
+        224.0,
+        224.0,
+        15.7
+      ],
+      "mirrorGlassMm": [
+        150.0,
+        150.0,
+        2.0
+      ],
+      "stats": {
+        "size_kb": 918.4,
+        "triangles": 43210,
+        "vertices": 28186
+      },
+      "slots": [
+        {
+          "slotIndex": 1,
+          "nodeName": "slot_1",
+          "materialName": "AMS_Slot_1",
+          "label": "Frame Base & Back Tray",
+          "defaultColorName": "Matte Charcoal Black",
+          "defaultHex": "#1E1E1E",
+          "defaultFinish": "matte"
+        },
+        {
+          "slotIndex": 2,
+          "nodeName": "slot_2",
+          "materialName": "AMS_Slot_2",
+          "label": "Top Slime Drip",
+          "defaultColorName": "Neon Slime Green",
+          "defaultHex": "#39FF14",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 3,
+          "nodeName": "slot_3",
+          "materialName": "AMS_Slot_3",
+          "label": "Flames & Corner Stars",
+          "defaultColorName": "Electric Cyan",
+          "defaultHex": "#00E5FF",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 4,
+          "nodeName": "slot_4",
+          "materialName": "AMS_Slot_4",
+          "label": "Inner Stepped Bezel",
+          "defaultColorName": "Electric Purple",
+          "defaultHex": "#9B30FF",
+          "defaultFinish": "basic"
+        }
+      ],
+      "lockedMaterials": [
+        "Mirror_Glass"
+      ],
+      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+    },
+    {
+      "slug": "acid-meltdown",
+      "name": "Acid Meltdown",
+      "tagline": "Y2K Rave \u2014 Melting Smileys & Cyber Burst",
+      "style": "Y2K Rave",
+      "glb": "models/acid-meltdown.glb",
+      "preview": "previews/acid-meltdown.png",
+      "dimensionsMm": [
+        224.0,
+        224.0,
+        15.7
+      ],
+      "mirrorGlassMm": [
+        150.0,
+        150.0,
+        2.0
+      ],
+      "stats": {
+        "size_kb": 1223.8,
+        "triangles": 57036,
+        "vertices": 37756
+      },
+      "slots": [
+        {
+          "slotIndex": 1,
+          "nodeName": "slot_1",
+          "materialName": "AMS_Slot_1",
+          "label": "Frame Base & Back Tray",
+          "defaultColorName": "Matte Charcoal Black",
+          "defaultHex": "#1E1E1E",
+          "defaultFinish": "matte"
+        },
+        {
+          "slotIndex": 2,
+          "nodeName": "slot_2",
+          "materialName": "AMS_Slot_2",
+          "label": "Bottom Melting Smileys",
+          "defaultColorName": "Neon Slime Green",
+          "defaultHex": "#39FF14",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 3,
+          "nodeName": "slot_3",
+          "materialName": "AMS_Slot_3",
+          "label": "Top Smiley & Sparkles",
+          "defaultColorName": "Acid Yellow",
+          "defaultHex": "#FFE600",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 4,
+          "nodeName": "slot_4",
+          "materialName": "AMS_Slot_4",
+          "label": "Sunburst & Inner Bezel",
+          "defaultColorName": "Cyber Orange",
+          "defaultHex": "#FF6A00",
+          "defaultFinish": "basic"
+        }
+      ],
+      "lockedMaterials": [
+        "Mirror_Glass"
+      ],
+      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+    },
+    {
+      "slug": "floppy-disk-y2k",
+      "name": "Floppy Disk Y2K",
+      "tagline": "Retro 3.5\" Floppy \u2014 Metallic Shutter & Neon Label",
+      "style": "Retro Tech / Y2K",
+      "glb": "models/floppy-disk-y2k.glb",
+      "preview": "previews/floppy-disk-y2k.png",
+      "dimensionsMm": [
+        226.0,
+        246.0,
+        13.3
+      ],
+      "mirrorGlassMm": [
+        150.0,
+        150.0,
+        2.0
+      ],
+      "stats": {
+        "size_kb": 805.2,
+        "triangles": 41024,
+        "vertices": 23900
+      },
+      "slots": [
+        {
+          "slotIndex": 1,
+          "nodeName": "slot_1",
+          "materialName": "AMS_Slot_1",
+          "label": "Disk Shell & Back Tray",
+          "defaultColorName": "Matte Charcoal Black",
+          "defaultHex": "#1E1E1E",
+          "defaultFinish": "matte"
+        },
+        {
+          "slotIndex": 2,
+          "nodeName": "slot_2",
+          "materialName": "AMS_Slot_2",
+          "label": "Sliding Metal Shutter",
+          "defaultColorName": "Silk Silver",
+          "defaultHex": "#C8CDD4",
+          "defaultFinish": "silk"
+        },
+        {
+          "slotIndex": 3,
+          "nodeName": "slot_3",
+          "materialName": "AMS_Slot_3",
+          "label": "Label Bezel & Tab",
+          "defaultColorName": "Hot Pink",
+          "defaultHex": "#FF2E93",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 4,
+          "nodeName": "slot_4",
+          "materialName": "AMS_Slot_4",
+          "label": "Header Bar & Arrow",
+          "defaultColorName": "Electric Cyan",
+          "defaultHex": "#00D8FF",
+          "defaultFinish": "basic"
+        }
+      ],
+      "lockedMaterials": [
+        "Mirror_Glass"
+      ],
+      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+    },
+    {
+      "slug": "groovy-garden-stars",
+      "name": "Groovy Garden Stars",
+      "tagline": "60s Flower Power \u2014 Smiley Daisies, Peace Signs & Stars",
+      "style": "60s Retro / Hippie",
+      "glb": "models/groovy-garden-stars.glb",
+      "preview": "previews/groovy-garden-stars.png",
+      "dimensionsMm": [
+        224.0,
+        224.0,
+        16.5
+      ],
+      "mirrorGlassMm": [
+        150.0,
+        150.0,
+        2.0
+      ],
+      "stats": {
+        "size_kb": 3961.4,
+        "triangles": 211158,
+        "vertices": 116033
+      },
+      "slots": [
+        {
+          "slotIndex": 1,
+          "nodeName": "slot_1",
+          "materialName": "AMS_Slot_1",
+          "label": "Frame Base & Back Tray",
+          "defaultColorName": "Retro Green",
+          "defaultHex": "#2A8A4E",
+          "defaultFinish": "matte"
+        },
+        {
+          "slotIndex": 2,
+          "nodeName": "slot_2",
+          "materialName": "AMS_Slot_2",
+          "label": "Daisy Petals & Inner Bezel",
+          "defaultColorName": "Hot Pink",
+          "defaultHex": "#FF5898",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 3,
+          "nodeName": "slot_3",
+          "materialName": "AMS_Slot_3",
+          "label": "Top Flower & 5-Point Stars",
+          "defaultColorName": "Tangerine Orange",
+          "defaultHex": "#FF8020",
+          "defaultFinish": "basic"
+        },
+        {
+          "slotIndex": 4,
+          "nodeName": "slot_4",
+          "materialName": "AMS_Slot_4",
+          "label": "Smiley Centers & Peace",
+          "defaultColorName": "Sunny Yellow",
+          "defaultHex": "#FFE030",
+          "defaultFinish": "basic"
+        }
+      ],
+      "lockedMaterials": [
+        "Mirror_Glass"
+      ],
+      "notes": "back_tray shares AMS_Slot_1 material so changing Slot 1 updates both front base and snap-fit rear tray."
+    }
+  ]
+}
