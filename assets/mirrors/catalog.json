@@ -430,6 +430,21 @@
                                                                       "file":  "process_evolution/stage2_snapfit_mated_section.webp",
                                                                       "type":  "cad_render",
                                                                       "caption":  "CAD cross-section showing the mated undercut catch geometry."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_v2_broken_pins_full.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Full view of the printed v2 vertical snap-fit test showing all 4 split-cantilever pins sheared cleanly at the Z-layer base."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_v2_broken_pins_detail.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Side-by-side detail of a sheared vertical split-pin next to the underside blind undercut sockets."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage2_v2_broken_pin_macro.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Macro close-up of the snapped split-pin root — illustrating why vertical Z-layer PLA posts shear under load and why we engineered the horizontal XY-layered 45° dovetail slide-rail system."
                                                                   }
                                                               ]
                                                 },

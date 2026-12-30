@@ -207,6 +207,21 @@ const GALLERIES = {
       caption: 'v2 (Tested & Retired) · CAD — Cross-section showing mated undercut catch geometry'
     },
     {
+      src: 'assets/mirrors/process_evolution/stage2_v2_broken_pins_full.jpg',
+      alt: 'Full view of printed v2 vertical snap-fit test with sheared split-cantilever pins',
+      caption: 'v2 (Tested & Retired) · Real P2S Print — All 4 vertical split-cantilever pins sheared cleanly at the Z-layer base'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_v2_broken_pins_detail.jpg',
+      alt: 'Side-by-side detail of sheared vertical split-pin next to blind undercut sockets',
+      caption: 'v2 (Tested & Retired) · Real P2S Print — Side-by-side detail of sheared vertical split-pin next to blind undercut sockets'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage2_v2_broken_pin_macro.jpg',
+      alt: 'Macro close-up of snapped split-pin root showing Z-layer shear',
+      caption: 'v2 (Tested & Retired) · Real P2S Print — Macro close-up of snapped pin root showing why vertical Z-layer PLA posts shear under load'
+    },
+    {
       src: 'assets/mirrors/process_evolution/stage3_sliderail_cad_rails.webp',
       alt: 'v3 CAD model of 45-degree dovetail slide-rail test back',
       caption: 'v3 (Breakthrough) · CAD — Horizontal 45° dovetail slide-rail test back printed flat along strong XY layer lines'

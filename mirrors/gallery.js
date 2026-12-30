@@ -244,7 +244,7 @@
     });
   }
 
-  fetch(ASSETS + 'catalog.json?v=4')
+  fetch(ASSETS + 'catalog.json?v=5')
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {
       if (!data) return;
