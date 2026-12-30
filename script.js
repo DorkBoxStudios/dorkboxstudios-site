@@ -42,6 +42,63 @@ const GALLERIES = {
       caption: 'Hevygotchi 512×512 Transparent Pixel-Art App Icon'
     }
   ],
+  'cat-train': [
+    {
+      src: 'assets/cat-train/grid-2x2.webp',
+      alt: 'Cat Train 2x2 live gameplay, boss, lobby, and shop grid',
+      caption: '2×2 Live Showcase — 100-Cat Rival Chase, King Chonk Boss Fight, Modern Bento Lobby & Cat Coats Shop'
+    },
+    {
+      src: 'assets/cat-train/live-rival-chase.webp',
+      alt: 'Cat Train live 100-cat rival chase gameplay',
+      caption: 'Live Gameplay (Locked 60 FPS) — 100-cat pooled spline rival chase with minimap, Zoomies & live rankings'
+    },
+    {
+      src: 'assets/cat-train/live-king-chonk.webp',
+      alt: 'Cat Train live King Chonk 30-cat arena boss fight',
+      caption: 'Live Arena Event — King Chonk 30-cat boss encounter'
+    },
+    {
+      src: 'assets/cat-train/live-lobby.webp',
+      alt: 'Cat Train modernized glossy Bento lobby UI',
+      caption: 'Modernized UIStyle Kit — Desktop Bento lobby with Daily Quests, Free Spin & Playtime Gifts'
+    },
+    {
+      src: 'assets/cat-train/boss-art.webp',
+      alt: 'Cat Train King Chonk Boss front-page key art',
+      caption: 'Front-Page Key Art — King Chonk Boss event showcase'
+    },
+    {
+      src: 'assets/cat-train/shop-ui.webp',
+      alt: 'Cat Train Cat Coats and Trails shop modal',
+      caption: 'UI Showcase — 12 Natural & Rare Cat Coats & Trails customization modal'
+    },
+    {
+      src: 'assets/cat-train/boosts-ui.webp',
+      alt: 'Cat Train VIP Passes and Boosts store modal',
+      caption: 'Monetization UI — VIP Passes, Regional Pricing & idempotent ProcessReceipt boosts store (7 live SKUs)'
+    },
+    {
+      src: 'assets/cat-train/gifts-ui.webp',
+      alt: 'Cat Train Free Playtime Gifts modal',
+      caption: 'Retention Loop — 6 UTC-persisted Free Playtime Gifts modal'
+    },
+    {
+      src: 'assets/cat-train/poof-summary.webp',
+      alt: 'Cat Train modern POOF match summary screen',
+      caption: 'Match Loop — Modern POOF! run summary with Rewarded Video Ad / 9 Lives Revive CTA'
+    },
+    {
+      src: 'assets/cat-train/ad-poof.webp',
+      alt: 'Cat Train POOF Rivals sponsored ad creative',
+      caption: 'Ads Manager Creative #1 — POOF Rivals high-CTR widescreen variant'
+    },
+    {
+      src: 'assets/cat-train/ad-100cats.webp',
+      alt: 'Cat Train Grow 100-Cat Train sponsored ad creative',
+      caption: 'Ads Manager Creative #2 — Grow a 100-Cat Train widescreen variant'
+    }
+  ],
   'twisted-tower': [
     {
       src: 'assets/twisted-tower/grid-2x2.webp',
