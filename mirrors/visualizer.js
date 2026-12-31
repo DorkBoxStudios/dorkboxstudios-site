@@ -608,7 +608,7 @@ async function initVisualizer() {
   // 8. Load GLB Model
   const gltfLoader = new GLTFLoader();
   gltfLoader.load(
-    ASSETS_BASE + mirror.glb + '?v=3',
+    ASSETS_BASE + mirror.glb + '?v=4',
     (gltf) => {
       loadedModel = gltf.scene;
 
