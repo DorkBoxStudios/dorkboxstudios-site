@@ -23,8 +23,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <link rel="stylesheet" href="mirrors.css?v=3">
+  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="mirrors.css?v=4">
 </head>
 <body>
   <header class="site-header">
@@ -36,6 +36,7 @@
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="../#work">Portfolio</a>
         <a href="./" class="is-active">3D Mirrors</a>
+        <a href="#finished-prints">Real Prints</a>
         <a href="#engineering-process">How It's Made</a>
         <a href="../#resume">Resume</a>
       </nav>
@@ -65,6 +66,16 @@
       </section>
 
       <section class="mirror-gallery-grid" id="mirror-gallery-grid" aria-label="Mirror frame collection"></section>
+
+      <!-- Real Finished Print Examples -->
+      <section class="finished-section" id="finished-prints" aria-labelledby="finished-heading" hidden>
+        <div class="process-header">
+          <span class="section-kicker">REAL PRINTED EXAMPLES &middot; BAMBU LAB P2S + AMS</span>
+          <h2 id="finished-heading">Finished Physical Mirror Frames</h2>
+          <p>Real unedited photos straight off the printer with recessed 5.9&quot; &times; 5.9&quot; glass tiles installed &mdash; zero glue, zero supports, and flush skeletonized slide-rail backs. Click any photo to inspect full screen.</p>
+        </div>
+        <div class="finished-groups" id="finished-groups"></div>
+      </section>
 
       <!-- Prototype-to-Production Engineering Evolution Timeline -->
       <section class="process-section" id="engineering-process" aria-labelledby="process-heading">
@@ -128,6 +139,6 @@
     </div>
   </div>
 
-  <script src="gallery.js?v=4"></script>
+  <script src="gallery.js?v=7"></script>
 </body>
 </html>

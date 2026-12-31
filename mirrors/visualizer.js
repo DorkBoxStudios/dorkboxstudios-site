@@ -9,7 +9,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-const CATALOG_URL = '../../assets/mirrors/catalog.json?v=3';
+const CATALOG_URL = '../../assets/mirrors/catalog.json?v=8';
 const ASSETS_BASE = '../../assets/mirrors/';
 
 const CAMERA_PRESETS = {
@@ -514,6 +514,96 @@ async function initVisualizer() {
   }
 
   renderControls();
+
+  // 7b. Render Real Finished Print Photos (when present in catalog.json) + Lightbox
+  if (Array.isArray(mirror.finishedPhotos) && mirror.finishedPhotos.length > 0) {
+    const finSection = document.getElementById('finished-photos-section');
+    const finRow = document.getElementById('finished-photos-row');
+    const lb = document.getElementById('mirror-lightbox');
+    const lbContent = document.getElementById('mirror-lb-content');
+    const lbCaption = document.getElementById('mirror-lb-caption');
+    const lbCounter = document.getElementById('mirror-lb-counter');
+    const lbClose = document.getElementById('mirror-lb-close');
+    const lbPrev = document.getElementById('mirror-lb-prev');
+    const lbNext = document.getElementById('mirror-lb-next');
+    let lbIdx = 0;
+    let lbLastFocus = null;
+
+    function renderLb() {
+      const p = mirror.finishedPhotos[lbIdx];
+      if (!p || !lbContent) return;
+      while (lbContent.firstChild) lbContent.removeChild(lbContent.firstChild);
+      const im = document.createElement('img');
+      im.src = ASSETS_BASE + p.file;
+      im.alt = p.caption || (mirror.name + ' finished print');
+      lbContent.appendChild(im);
+      if (lbCaption) lbCaption.textContent = mirror.name + ' — ' + (p.caption || '');
+      if (lbCounter) lbCounter.textContent = (lbIdx + 1) + ' / ' + mirror.finishedPhotos.length;
+    }
+
+    function openLb(idx) {
+      if (!lb) return;
+      lbLastFocus = document.activeElement;
+      lbIdx = idx;
+      renderLb();
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+      if (lbClose) lbClose.focus();
+    }
+
+    function closeLb() {
+      if (!lb || lb.hidden) return;
+      lb.hidden = true;
+      if (lbContent) while (lbContent.firstChild) lbContent.removeChild(lbContent.firstChild);
+      document.body.style.overflow = '';
+      if (lbLastFocus && typeof lbLastFocus.focus === 'function') lbLastFocus.focus();
+    }
+
+    function stepLb(delta) {
+      const len = mirror.finishedPhotos.length;
+      lbIdx = (lbIdx + delta + len) % len;
+      renderLb();
+    }
+
+    if (lbClose) lbClose.addEventListener('click', closeLb);
+    if (lbPrev) lbPrev.addEventListener('click', () => stepLb(-1));
+    if (lbNext) lbNext.addEventListener('click', () => stepLb(1));
+    if (lb) lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', (e) => {
+      if (!lb || lb.hidden) return;
+      if (e.key === 'Escape') closeLb();
+      else if (e.key === 'ArrowLeft') stepLb(-1);
+      else if (e.key === 'ArrowRight') stepLb(1);
+    });
+
+    if (finSection && finRow) {
+      while (finRow.firstChild) finRow.removeChild(finRow.firstChild);
+      mirror.finishedPhotos.forEach((p, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'finished-photo-card';
+        btn.setAttribute('aria-label', 'Enlarge photo: ' + (p.caption || mirror.name));
+        btn.addEventListener('click', () => openLb(idx));
+
+        const wrap = document.createElement('span');
+        wrap.className = 'finished-photo-wrap';
+        const img = document.createElement('img');
+        img.src = ASSETS_BASE + p.file;
+        img.alt = p.caption || (mirror.name + ' finished 3D print');
+        img.loading = 'lazy';
+        wrap.appendChild(img);
+        btn.appendChild(wrap);
+
+        const cap = document.createElement('span');
+        cap.className = 'finished-photo-cap';
+        cap.textContent = p.caption || '';
+        btn.appendChild(cap);
+
+        finRow.appendChild(btn);
+      });
+      finSection.hidden = false;
+    }
+  }
 
   // 8. Load GLB Model
   const gltfLoader = new GLTFLoader();

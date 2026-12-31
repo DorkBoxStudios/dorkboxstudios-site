@@ -36,8 +36,9 @@
     return { version: '', name: title || '' };
   }
 
-  /* ---------------- Lightbox ---------------- */
-  const lbItems = [];
+  /* ---------------- Lightbox (supports both Finished Prints & Evolution groups) ---------------- */
+  const lbGroups = { finished: [], evolution: [] };
+  let lbActiveGroup = 'evolution';
   let lbIndex = 0;
   let lbLastFocus = null;
   const lb = document.getElementById('evo-lightbox');
@@ -49,7 +50,8 @@
   const lbNext = document.getElementById('evo-lb-next');
 
   function renderLightbox() {
-    const item = lbItems[lbIndex];
+    const list = lbGroups[lbActiveGroup] || [];
+    const item = list[lbIndex];
     if (!item || !lbContent) return;
     clear(lbContent);
     const img = el('img');
@@ -57,12 +59,14 @@
     img.alt = item.alt;
     lbContent.appendChild(img);
     if (lbCaption) lbCaption.textContent = item.caption;
-    if (lbCounter) lbCounter.textContent = (lbIndex + 1) + ' / ' + lbItems.length;
+    if (lbCounter) lbCounter.textContent = (lbIndex + 1) + ' / ' + list.length;
   }
 
-  function openLightbox(index) {
-    if (!lb || !lbItems.length) return;
+  function openLightbox(group, index) {
+    const list = lbGroups[group] || [];
+    if (!lb || !list.length) return;
     lbLastFocus = document.activeElement;
+    lbActiveGroup = group;
     lbIndex = index;
     renderLightbox();
     lb.hidden = false;
@@ -79,8 +83,9 @@
   }
 
   function stepLightbox(delta) {
-    if (!lbItems.length) return;
-    lbIndex = (lbIndex + delta + lbItems.length) % lbItems.length;
+    const list = lbGroups[lbActiveGroup] || [];
+    if (!list.length) return;
+    lbIndex = (lbIndex + delta + list.length) % list.length;
     renderLightbox();
   }
 
@@ -115,6 +120,9 @@
       img.loading = 'eager';
       mediaLink.appendChild(img);
       mediaLink.appendChild(el('span', 'mirror-style-pill', m.style));
+      if (Array.isArray(m.finishedPhotos) && m.finishedPhotos.length > 0) {
+        mediaLink.appendChild(el('span', 'mirror-printed-pill', m.finishedPhotos.length + ' Real Photos'));
+      }
       card.appendChild(mediaLink);
 
       const body = el('div', 'mirror-card-body');
@@ -150,6 +158,66 @@
     });
   }
 
+  /* ---------------- Finished Physical Print Showcase ---------------- */
+  function renderFinishedPrints(mirrors) {
+    const section = document.getElementById('finished-prints');
+    const container = document.getElementById('finished-groups');
+    if (!section || !container) return;
+
+    const withPhotos = mirrors.filter((m) => Array.isArray(m.finishedPhotos) && m.finishedPhotos.length > 0);
+    if (!withPhotos.length) return;
+
+    clear(container);
+    lbGroups.finished.length = 0;
+
+    withPhotos.forEach((m) => {
+      const group = el('div', 'finished-group');
+
+      const head = el('div', 'finished-group-head');
+      const titleWrap = el('div');
+      titleWrap.appendChild(el('h3', null, m.name));
+      titleWrap.appendChild(el('span', 'finished-group-sub', m.tagline));
+      head.appendChild(titleWrap);
+
+      const cta = el('a', 'btn btn-secondary btn-sm', 'Customize ' + m.name + ' in 3D \u2192');
+      cta.href = './' + m.slug + '/';
+      head.appendChild(cta);
+      group.appendChild(head);
+
+      const photosRow = el('div', 'finished-photos-row');
+      m.finishedPhotos.forEach((p) => {
+        const idx = lbGroups.finished.length;
+        const src = ASSETS + p.file;
+        lbGroups.finished.push({
+          src: src,
+          alt: p.caption || (m.name + ' finished print'),
+          caption: m.name + ' \u2014 ' + (p.caption || '')
+        });
+
+        const btn = el('button', 'finished-photo-card');
+        btn.type = 'button';
+        btn.setAttribute('aria-label', 'Enlarge ' + m.name + ' photo: ' + (p.caption || ''));
+        btn.addEventListener('click', () => openLightbox('finished', idx));
+
+        const imgWrap = el('span', 'finished-photo-wrap');
+        const img = el('img');
+        img.src = src;
+        img.alt = p.caption || (m.name + ' finished 3D print');
+        img.loading = 'lazy';
+        imgWrap.appendChild(img);
+        btn.appendChild(imgWrap);
+
+        btn.appendChild(el('span', 'finished-photo-cap', p.caption || ''));
+        photosRow.appendChild(btn);
+      });
+
+      group.appendChild(photosRow);
+      container.appendChild(group);
+    });
+
+    section.hidden = false;
+  }
+
   /* ---------------- 4-Stage Evolution Timeline ---------------- */
   function renderEvolution(proc) {
     const stepper = document.getElementById('evo-stepper');
@@ -163,7 +231,7 @@
 
     clear(stepper);
     clear(timeline);
-    lbItems.length = 0;
+    lbGroups.evolution.length = 0;
 
     proc.stages.forEach((stage) => {
       const key = statusKey(stage.status);
@@ -210,10 +278,10 @@
 
       const mediaGrid = el('div', 'evo-media-grid');
       (stage.media || []).forEach((m) => {
-        const lbIdx = lbItems.length;
+        const lbIdx = lbGroups.evolution.length;
         const isPhoto = m.type === 'real_photo';
         const src = ASSETS + m.file;
-        lbItems.push({
+        lbGroups.evolution.push({
           src: src,
           alt: m.caption || t.name,
           caption: (t.version ? t.version + ' \u00b7 ' : '') + (isPhoto ? 'Real Print \u2014 ' : 'CAD \u2014 ') + (m.caption || '')
@@ -223,7 +291,7 @@
         btn.type = 'button';
         btn.setAttribute('data-type', isPhoto ? 'real_photo' : 'cad_render');
         btn.setAttribute('aria-label', 'Enlarge: ' + (m.caption || t.name));
-        btn.addEventListener('click', () => openLightbox(lbIdx));
+        btn.addEventListener('click', () => openLightbox('evolution', lbIdx));
 
         const imgWrap = el('span', 'evo-media-img');
         const img = el('img');
@@ -244,11 +312,14 @@
     });
   }
 
-  fetch(ASSETS + 'catalog.json?v=5')
+  fetch(ASSETS + 'catalog.json?v=8')
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {
       if (!data) return;
-      if (Array.isArray(data.mirrors)) renderMirrorCards(data.mirrors);
+      if (Array.isArray(data.mirrors)) {
+        renderMirrorCards(data.mirrors);
+        renderFinishedPrints(data.mirrors);
+      }
       renderEvolution(data.processDocumentation);
     })
     .catch(() => {

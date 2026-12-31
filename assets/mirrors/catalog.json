@@ -311,7 +311,25 @@
                         "lockedMaterials":  [
                                                 "Mirror_Glass"
                                             ],
-                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass.",
+                        "finishedPhotos":  [
+                                               {
+                                                   "file":  "finished_photos/floppy-disk-y2k/floppy_finished_1_front.jpg",
+                                                   "caption":  "Finished 4-color Floppy Disk Y2K mirror frame (Electric Cyan, Hot Pink, Dual-Color Silk Purple/Blue)."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/floppy-disk-y2k/floppy_finished_2_back_rails_clean.jpg",
+                                                   "caption":  "Rear view of the finished skeletonized horizontal slide-rail back panel slid flush home with built-in keyhole hangers."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/floppy-disk-y2k/floppy_finished_3_front_alt.jpg",
+                                                   "caption":  "Front studio shot showing the metallic silk shutter and recessed 5.9\" x 5.9\" glass mirror."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/floppy-disk-y2k/floppy_finished_4_angle_detail.jpg",
+                                                   "caption":  "Angled close-up highlighting the stepped pink bezel, shutter depth, and crisp mirror seating."
+                                               }
+                                           ]
                     },
                     {
                         "slug":  "groovy-garden-stars",
@@ -376,7 +394,25 @@
                         "lockedMaterials":  [
                                                 "Mirror_Glass"
                                             ],
-                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass."
+                        "notes":  "Includes sleek 4.2mm skeletonized horizontal 45-deg dovetail slide-rail back_tray (shares AMS_Slot_1 material) and recessed mirror_glass.",
+                        "finishedPhotos":  [
+                                               {
+                                                   "file":  "finished_photos/groovy-garden-stars/groovy_finished_1_front.jpg",
+                                                   "caption":  "Finished 4-color Groovy Garden Stars mirror frame in custom Hot Pink, Electric Purple, Cyan, and Sunny Yellow PLA."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/groovy-garden-stars/groovy_finished_2_angle.jpg",
+                                                   "caption":  "Angled view showcasing the 3D layered relief of the wide smiley daisies, peace signs, and stars."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/groovy-garden-stars/groovy_finished_3_detail_left.jpg",
+                                                   "caption":  "Close-up of the crisp purple petal color showing through the smiley eyes and mouths."
+                                               },
+                                               {
+                                                   "file":  "finished_photos/groovy-garden-stars/groovy_finished_4_detail_right.jpg",
+                                                   "caption":  "Close-up of the top-center cyan hero flower, mirrored stars, peace sign, and stepped bezel."
+                                               }
+                                           ]
                     }
                 ],
     "processDocumentation":  {
@@ -400,6 +436,16 @@
                                                                       "file":  "process_evolution/stage1_v1_straight_holes_front.webp",
                                                                       "type":  "cad_render",
                                                                       "caption":  "Underside of the v1 front frame showing straight cylindrical corner sockets."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage1_v1_glue_broken_peg_closeup.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Close-up of a snapped v1 straight corner peg surrounded by heavy super-glue residue on the underside of the frame."
+                                                                  },
+                                                                  {
+                                                                      "file":  "process_evolution/stage1_v1_glue_residue_wide.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Wide view of the retired v1 solid 5.5 mm back tray and front underside showing messy super-glue blooming required to hold the straight pegs together."
                                                                   }
                                                               ]
                                                 },
@@ -500,6 +546,21 @@
                                                                       "file":  "process_evolution/stage4_final_front_grooves.webp",
                                                                       "type":  "cad_render",
                                                                       "caption":  "Final front frame underside with full-length horizontal 45° dovetail channels and closed right-hand stop wall."
+                                                                  },
+                                                                  {
+                                                                      "file":  "finished_photos/floppy-disk-y2k/floppy_finished_2_back_rails_clean.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Real finished skeletonized slide-rail back panel on the Floppy Disk Y2K mirror — flush edges, keyhole hangers, and ~44% less filament."
+                                                                  },
+                                                                  {
+                                                                      "file":  "finished_photos/floppy-disk-y2k/floppy_finished_1_front.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Completed Floppy Disk Y2K mirror frame assembled with zero glue and zero hardware."
+                                                                  },
+                                                                  {
+                                                                      "file":  "finished_photos/groovy-garden-stars/groovy_finished_1_front.jpg",
+                                                                      "type":  "real_photo",
+                                                                      "caption":  "Completed Groovy Garden Stars mirror frame printed in a custom Hot Pink / Purple / Cyan / Yellow AMS colorway."
                                                                   }
                                                               ]
                                                 }

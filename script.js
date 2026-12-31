@@ -244,6 +244,16 @@ const GALLERIES = {
       caption: 'v1 (Retired) · CAD — Underside of v1 front frame showing straight cylindrical sockets (required super glue)'
     },
     {
+      src: 'assets/mirrors/process_evolution/stage1_v1_glue_broken_peg_closeup.jpg',
+      alt: 'Close-up of snapped v1 straight corner peg and super-glue residue',
+      caption: 'v1 (Retired) · Real Print — Close-up of snapped straight corner peg surrounded by heavy super-glue residue'
+    },
+    {
+      src: 'assets/mirrors/process_evolution/stage1_v1_glue_residue_wide.jpg',
+      alt: 'Wide shot of retired v1 solid back tray covered in super-glue residue',
+      caption: 'v1 (Retired) · Real Print — Wide view of solid 5.5 mm back tray & front underside showing messy super-glue blooming'
+    },
+    {
       src: 'assets/mirrors/process_evolution/stage2_snapfit_proto_pins_iso.webp',
       alt: 'v2 mini snap-fit test prototype back with 4 split-cantilever pins',
       caption: 'v2 (Tested & Retired) · CAD — Mini 68 mm snap-fit test prototype back with 4 split-cantilever vertical pins'
@@ -312,6 +322,63 @@ const GALLERIES = {
       src: 'assets/mirrors/process_evolution/stage4_final_front_grooves.webp',
       alt: 'v4 final front frame underside with full-length horizontal dovetail channels',
       caption: 'v4 (Final Production) · CAD — Final front frame underside with full-length 45° dovetail channels & right stop wall'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_2_back_rails_clean.jpg',
+      alt: 'Finished skeletonized slide-rail back panel on Floppy Disk Y2K mirror',
+      caption: 'v4 (Final Production) · Real Print — Finished skeletonized slide-rail back panel on Floppy Disk Y2K (flush edges, keyhole hangers, ~44% less filament)'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_1_front.jpg',
+      alt: 'Completed Floppy Disk Y2K mirror frame assembled with zero glue',
+      caption: 'v4 (Final Production) · Real Print — Completed Floppy Disk Y2K mirror frame assembled with zero glue and zero hardware'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_1_front.jpg',
+      alt: 'Completed Groovy Garden Stars mirror frame in Hot Pink, Purple, Cyan, and Yellow PLA',
+      caption: 'v4 (Final Production) · Real Print — Completed Groovy Garden Stars mirror frame printed in custom Hot Pink / Purple / Cyan / Yellow AMS colorway'
+    }
+  ],
+  'mirror-finished': [
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_1_front.jpg',
+      alt: 'Finished 4-color Floppy Disk Y2K mirror frame front',
+      caption: 'Floppy Disk Y2K — Finished 4-color print (Electric Cyan, Hot Pink, Dual-Color Silk Purple/Blue)'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_2_back_rails_clean.jpg',
+      alt: 'Finished Floppy Disk Y2K rear skeletonized slide-rail back',
+      caption: 'Floppy Disk Y2K — Rear view of finished skeletonized horizontal slide-rail back panel slid flush home with keyhole hangers'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_3_front_alt.jpg',
+      alt: 'Floppy Disk Y2K front studio shot with metallic silk shutter',
+      caption: 'Floppy Disk Y2K — Front studio shot showing metallic silk shutter and recessed 5.9" × 5.9" glass mirror'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_4_angle_detail.jpg',
+      alt: 'Floppy Disk Y2K angled close-up detail',
+      caption: 'Floppy Disk Y2K — Angled close-up highlighting stepped pink bezel, shutter depth & crisp mirror seating'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_1_front.jpg',
+      alt: 'Finished 4-color Groovy Garden Stars mirror frame front',
+      caption: 'Groovy Garden Stars — Finished 4-color print in custom Hot Pink, Electric Purple, Cyan & Sunny Yellow PLA'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_2_angle.jpg',
+      alt: 'Finished Groovy Garden Stars angled 3D relief view',
+      caption: 'Groovy Garden Stars — Angled view showcasing 3D layered relief of wide smiley daisies, peace signs & stars'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_3_detail_left.jpg',
+      alt: 'Groovy Garden Stars macro detail left',
+      caption: 'Groovy Garden Stars — Close-up of crisp purple petal color showing through smiley eyes and mouths'
+    },
+    {
+      src: 'assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_4_detail_right.jpg',
+      alt: 'Groovy Garden Stars macro detail right',
+      caption: 'Groovy Garden Stars — Close-up of top-center cyan hero flower, mirrored stars, peace sign & stepped bezel'
     }
   ]
 };

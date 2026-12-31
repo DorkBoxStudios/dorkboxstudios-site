@@ -24,8 +24,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="../../styles.css?v=7">
-  <link rel="stylesheet" href="../mirrors.css?v=1">
+  <link rel="stylesheet" href="../../styles.css?v=10">
+  <link rel="stylesheet" href="../mirrors.css?v=4">
 
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 </head>
@@ -134,6 +134,16 @@
           </div>
         </section>
       </div>
+
+      <!-- Real Finished Print Photos (shown automatically when catalog.json lists finishedPhotos) -->
+      <section class="finished-section" id="finished-photos-section" aria-labelledby="finished-photos-heading" hidden>
+        <div class="process-header">
+          <span class="section-kicker">REAL PRINTED EXAMPLES &middot; BAMBU LAB P2S + AMS</span>
+          <h2 id="finished-photos-heading">Finished Physical Print Photos</h2>
+          <p>Real unedited photos of this mirror frame straight off the printer with the recessed 5.9&quot; &times; 5.9&quot; glass mirror and flush skeletonized slide-rail back installed. Click any photo to zoom.</p>
+        </div>
+        <div class="finished-photos-row" id="finished-photos-row"></div>
+      </section>
     </div>
   </main>
 
@@ -144,8 +154,25 @@
     </div>
   </footer>
 
+  <div class="modal-backdrop" id="mirror-lightbox" role="dialog" aria-modal="true" aria-labelledby="mirror-lb-caption" hidden>
+    <div class="modal-shell">
+      <div class="modal-bar">
+        <div class="modal-meta">
+          <span class="modal-counter" id="mirror-lb-counter"></span>
+          <span class="modal-caption" id="mirror-lb-caption"></span>
+        </div>
+        <button type="button" class="modal-close" id="mirror-lb-close" aria-label="Close viewer">&times;</button>
+      </div>
+      <div class="modal-stage">
+        <button type="button" class="modal-nav modal-prev" id="mirror-lb-prev" aria-label="Previous image">&lsaquo;</button>
+        <div class="modal-content" id="mirror-lb-content"></div>
+        <button type="button" class="modal-nav modal-next" id="mirror-lb-next" aria-label="Next image">&rsaquo;</button>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script type="module" src="../visualizer.js?v=3"></script>
+  <script type="module" src="../visualizer.js?v=5"></script>
 </body>
 </html>
