@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "DorkBox Studios",
+  "hubTitle": "3D Printing & CAD Projects",
+  "hubSubtitle": "Physical products engineered in Autodesk Fusion, iterated on the Bambu Lab P2S + AMS, and paired with interactive real-time 3D WebGL visualizers.",
+  "categories": [
+    { "id": "all", "label": "All 3D Projects" },
+    { "id": "mirrors", "label": "Mirror Frames" }
+  ],
+  "projects": [
+    {
+      "id": "mirror-frames",
+      "category": "mirrors",
+      "status": "Live · 4 Designs + 3D Configurator",
+      "statusType": "live",
+      "title": "4-Color 3D-Printed Mirror Frames",
+      "tagline": "Original multi-color AMS frames built around a recessed 5.9\" × 5.9\" glass tile with a zero-support 45° horizontal dovetail slide-rail and ~45% lighter skeletonized back panel.",
+      "href": "../mirrors/",
+      "primaryCta": "Open Mirror Frames & 3D Configurator →",
+      "secondaryHref": "../mirrors/#engineering-process",
+      "secondaryCta": "4-Stage Engineering Story",
+      "specs": [
+        "4 Interactive 3D Designs",
+        "Autodesk Fusion · 0 Interferences",
+        "45° Horizontal Dovetail Slide-Rail",
+        "18 Bambu PLA Swatches (Matte/Basic/Silk)",
+        "8 Real Finished P2S Print Photos"
+      ],
+      "items": [
+        {
+          "name": "HyperSlime",
+          "style": "Y2K Rave / Skate",
+          "image": "../assets/mirrors/previews/hyperslime.png",
+          "href": "../mirrors/hyperslime/"
+        },
+        {
+          "name": "Acid Meltdown",
+          "style": "Y2K Rave",
+          "image": "../assets/mirrors/previews/acid-meltdown.png",
+          "href": "../mirrors/acid-meltdown/"
+        },
+        {
+          "name": "Floppy Disk Y2K",
+          "style": "Retro Tech · Real Photos",
+          "image": "../assets/mirrors/finished_photos/floppy-disk-y2k/floppy_finished_1_front.jpg",
+          "href": "../mirrors/floppy-disk-y2k/",
+          "isPhoto": true
+        },
+        {
+          "name": "Groovy Garden Stars",
+          "style": "60s Retro · Real Photos",
+          "image": "../assets/mirrors/finished_photos/groovy-garden-stars/groovy_finished_1_front.jpg",
+          "href": "../mirrors/groovy-garden-stars/",
+          "isPhoto": true
+        }
+      ]
+    }
+  ]
+}

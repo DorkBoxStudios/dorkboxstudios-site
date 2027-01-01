@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Projects &amp; CAD Workshop — DorkBox Studios</title>
+  <meta name="description" content="Explore DorkBox Studios' physical 3D printing and Autodesk Fusion CAD projects — starting with the interactive 4-color Bambu AMS Mirror Frame Configurator, with new builds in progress.">
+  <meta name="theme-color" content="#101013">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; object-src 'none';">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dorkboxstudios.com/3d/">
+  <meta property="og:title" content="3D Projects &amp; CAD Workshop — DorkBox Studios">
+  <meta property="og:description" content="Physical 3D-printed products engineered in Autodesk Fusion, printed on Bambu Lab P2S + AMS, and paired with interactive Three.js 3D visualizers.">
+  <meta property="og:image" content="https://dorkboxstudios.com/assets/mirrors/previews/hyperslime.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../assets/brand/favicon-512.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="projects.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../" class="brand-link" aria-label="DorkBox Studios Home">
+        <img src="../assets/brand/logo-darkbg.png" alt="DorkBox Studios" class="nav-logo" width="180" height="45">
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../#work">Portfolio</a>
+        <a href="./" class="is-active">3D Projects</a>
+        <a href="../mirrors/">Mirror Frames</a>
+        <a href="../#pipeline">AI Pipeline</a>
+        <a href="../#resume">Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../" class="btn btn-ghost btn-sm">&larr; Back to Portfolio</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="hub-main">
+    <div class="container">
+      <div class="hub-breadcrumb">
+        <div class="crumb-trail">
+          <a href="../">DorkBox Studios</a>
+          <span>/</span>
+          <span>3D Projects</span>
+        </div>
+      </div>
+
+      <section class="hub-hero">
+        <div class="hub-hero-head">
+          <div>
+            <span class="section-kicker">AUTODESK FUSION &middot; BAMBU LAB P2S + AMS &middot; THREE.JS WEBGL</span>
+            <h1 id="hub-title">3D Printing &amp; CAD Projects</h1>
+            <p id="hub-subtitle">
+              Physical products engineered in Autodesk Fusion, iterated on the Bambu Lab P2S + AMS, and paired with interactive real-time 3D WebGL visualizers.
+            </p>
+          </div>
+          <div class="filter-bar" id="hub-filters" role="tablist" aria-label="Filter 3D project collections"></div>
+        </div>
+      </section>
+
+      <section class="hub-projects" id="hub-projects" aria-label="3D print project collections"></section>
+
+      <!-- Upcoming Workshop Teaser -->
+      <section class="hub-upcoming" aria-label="Upcoming 3D projects">
+        <div class="upcoming-card">
+          <div>
+            <span class="badge badge-neutral">In the Workshop</span>
+            <h2>More 3D Print Drops Coming Soon</h2>
+            <p>
+              New multi-color Bambu AMS functional prints, custom Fusion assemblies, and interactive 3D previews are currently in prototyping &mdash; each new collection will plug straight into this hub as it ships.
+            </p>
+          </div>
+          <div class="upcoming-actions">
+            <a href="../mirrors/#engineering-process" class="btn btn-secondary btn-sm">See How We Prototype &rarr;</a>
+            <a href="../#contact" class="btn btn-ghost btn-sm">Contact / Custom Orders</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">2027</span> DorkBox Studios &middot; Scott Bush.</span>
+      <a href="../" class="back-top">&larr; Back to dorkboxstudios.com</a>
+    </div>
+  </footer>
+
+  <script src="projects.js?v=1"></script>
+</body>
+</html>
