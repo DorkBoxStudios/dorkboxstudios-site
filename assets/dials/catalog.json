@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": "1.0",
+  "brand": "DorkBox Studios",
+  "productLine": "Tamagotchi Paradise Direct Slip-On Click Dials",
+  "etsyShopUrl": "https://www.etsy.com/shop/DorkBoxStudios",
+  "compatibilityGroups": {
+    "plaque": {
+      "label": "13.0 mm Plaque Group (9 Unique Smooth & Textured Buttons!)",
+      "swappable": true
+    },
+    "orb": {
+      "label": "23.0 mm Orb Group (3 Mix-and-Match Orb Buttons!)",
+      "swappable": true
+    },
+    "space3d": {
+      "label": "3D Space Dome Group (Matched High Dome)",
+      "swappable": false
+    },
+    "matched_ps_bow_3d": {
+      "label": "Matched 3D Puffed Knot Button",
+      "swappable": false
+    },
+    "matched_ufo": {
+      "label": "Matched UFO Cockpit Dome",
+      "swappable": false
+    },
+    "matched_donut": {
+      "label": "Matched Glazed Donut Center",
+      "swappable": false
+    },
+    "matched_macaron": {
+      "label": "Matched Macaron Cream Swirl",
+      "swappable": false
+    },
+    "matched_cupcake": {
+      "label": "Matched Cupcake Rosette",
+      "swappable": false
+    }
+  },
+  "finishPresets": {
+    "matte": {
+      "label": "Matte PLA",
+      "roughness": 0.74,
+      "metalness": 0.0
+    },
+    "basic": {
+      "label": "Basic PLA",
+      "roughness": 0.4,
+      "metalness": 0.0
+    },
+    "silk": {
+      "label": "Silk PLA",
+      "roughness": 0.22,
+      "metalness": 0.65
+    }
+  },
+  "filamentPalette": [
+    {
+      "name": "Matte Ivory White",
+      "hex": "#F4F2EC",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Sakura Pink",
+      "hex": "#F2B6C6",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Lilac Purple",
+      "hex": "#AE96D4",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Ice Blue",
+      "hex": "#A3D8E1",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Mint Green",
+      "hex": "#9CE0B6",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Lemon Yellow",
+      "hex": "#F7D959",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Mandarin Orange",
+      "hex": "#F99963",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Scarlet Red",
+      "hex": "#DE4343",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Latte Brown",
+      "hex": "#D3B7A7",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Ash Gray",
+      "hex": "#9B9EA0",
+      "finish": "matte"
+    },
+    {
+      "name": "Matte Charcoal Black",
+      "hex": "#1E1E1E",
+      "finish": "matte"
+    },
+    {
+      "name": "Basic Jade White",
+      "hex": "#FFFFFF",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Bubblegum Pink",
+      "hex": "#FF5898",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Hot Pink",
+      "hex": "#FF2E93",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Cherry Red",
+      "hex": "#E11D48",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Tangerine Orange",
+      "hex": "#FF6A13",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Sunflower Yellow",
+      "hex": "#FEC600",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Neon Slime Green",
+      "hex": "#39FF14",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Bambu Green",
+      "hex": "#00AE42",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Electric Cyan",
+      "hex": "#00B6E5",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Cobalt Blue",
+      "hex": "#0056B8",
+      "finish": "basic"
+    },
+    {
+      "name": "Basic Electric Purple",
+      "hex": "#7E3AF2",
+      "finish": "basic"
+    },
+    {
+      "name": "Silk Silver",
+      "hex": "#C8CDD4",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Gold",
+      "hex": "#E2B649",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Candy Pink",
+      "hex": "#F48FB1",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Chrome Purple",
+      "hex": "#A855F7",
+      "finish": "silk"
+    },
+    {
+      "name": "Silk Copper",
+      "hex": "#C8754A",
+      "finish": "silk"
+    }
+  ],
+  "dials": [
+    {
+      "slug": "ps-bow-flat",
+      "name": "P's-Style Kawaii Bow (Flat)",
+      "category": "Classics",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Sakura Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        49.2,
+        28.0,
+        12.5
+      ],
+      "glb": "models/dials/ps-bow-flat.glb",
+      "sizeKb": 62.3
+    },
+    {
+      "slug": "ps-bow-3d",
+      "name": "P's-Style Kawaii Bow (3D Puffed)",
+      "category": "3D Sculpted",
+      "styleBadge": "3D Puffed Candy",
+      "compatibilityGroup": "matched_ps_bow_3d",
+      "defaultButtonId": "ps-bow-3d-btn",
+      "defaultDialColor": "Matte Sakura Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.5,
+      "dimensionsMm": [
+        49.2,
+        28.0,
+        16.0
+      ],
+      "glb": "models/dials/ps-bow-3d.glb",
+      "sizeKb": 143.1
+    },
+    {
+      "slug": "classic-bow",
+      "name": "Classic Kawaii Bow",
+      "category": "Classics",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Basic Bubblegum Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        45.6,
+        25.3,
+        12.5
+      ],
+      "glb": "models/dials/classic-bow.glb",
+      "sizeKb": 60.4
+    },
+    {
+      "slug": "double-loop-bow",
+      "name": "Double-Loop Kawaii Bow",
+      "category": "Classics",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Basic Bubblegum Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        44.0,
+        29.2,
+        12.5
+      ],
+      "glb": "models/dials/double-loop-bow.glb",
+      "sizeKb": 79.4
+    },
+    {
+      "slug": "daisy-flower",
+      "name": "Smooth 5-Petal Daisy",
+      "category": "Classics",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Basic Sunflower Yellow",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        41.8,
+        40.8,
+        12.5
+      ],
+      "glb": "models/dials/daisy-flower.glb",
+      "sizeKb": 66.7
+    },
+    {
+      "slug": "sharp-star",
+      "name": "Sharp 5-Point Star",
+      "category": "Classics",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Lemon Yellow",
+      "defaultButtonColor": "Basic Bubblegum Pink",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        41.1,
+        39.2,
+        12.5
+      ],
+      "glb": "models/dials/sharp-star.glb",
+      "sizeKb": 51.2
+    },
+    {
+      "slug": "bumpy-globe",
+      "name": "Bumpy Pearl Globe",
+      "category": "Orbs",
+      "styleBadge": "3D Tactile Orb",
+      "compatibilityGroup": "orb",
+      "defaultButtonId": "bumpy-pearl-orb",
+      "defaultDialColor": "Basic Bubblegum Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        30.0,
+        30.0,
+        23.1
+      ],
+      "glb": "models/dials/bumpy-globe.glb",
+      "sizeKb": 1987.4
+    },
+    {
+      "slug": "smooth-ball",
+      "name": "Smooth Classic Orb",
+      "category": "Orbs",
+      "styleBadge": "3D Smooth Orb",
+      "compatibilityGroup": "orb",
+      "defaultButtonId": "smooth-orb",
+      "defaultDialColor": "Matte Sakura Pink",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        28.0,
+        28.0,
+        23.1
+      ],
+      "glb": "models/dials/smooth-ball.glb",
+      "sizeKb": 417.1
+    },
+    {
+      "slug": "ufo-saucer",
+      "name": "Retro UFO Saucer",
+      "category": "3D Sculpted",
+      "styleBadge": "Multi-Color 3D",
+      "compatibilityGroup": "matched_ufo",
+      "defaultButtonId": "ufo-dome",
+      "defaultDialColor": "Matte Ice Blue",
+      "defaultButtonColor": "Basic Bubblegum Pink",
+      "zSeatMm": 7.25,
+      "dimensionsMm": [
+        28.0,
+        28.0,
+        13.5
+      ],
+      "glb": "models/dials/ufo-saucer.glb",
+      "sizeKb": 1141.2
+    },
+    {
+      "slug": "donut-sprinkle",
+      "name": "Frosted Sprinkle Donut",
+      "category": "Sweet Treats",
+      "styleBadge": "3D Bakery Dome",
+      "compatibilityGroup": "matched_donut",
+      "defaultButtonId": "donut-hole",
+      "defaultDialColor": "Matte Sakura Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        40.2,
+        40.2,
+        17.6
+      ],
+      "glb": "models/dials/donut-sprinkle.glb",
+      "sizeKb": 261.1
+    },
+    {
+      "slug": "macaron-pearl",
+      "name": "Pastel Macaron",
+      "category": "Sweet Treats",
+      "styleBadge": "3D Bakery Dome",
+      "compatibilityGroup": "matched_macaron",
+      "defaultButtonId": "macaron-pearl-btn",
+      "defaultDialColor": "Matte Lilac Purple",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        37.6,
+        37.6,
+        16.0
+      ],
+      "glb": "models/dials/macaron-pearl.glb",
+      "sizeKb": 143.4
+    },
+    {
+      "slug": "cupcake-swirl",
+      "name": "Cupcake Frosting Swirl",
+      "category": "Sweet Treats",
+      "styleBadge": "3D Bakery Dome",
+      "compatibilityGroup": "matched_cupcake",
+      "defaultButtonId": "cupcake-rosette",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Basic Bubblegum Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        37.2,
+        37.2,
+        15.9
+      ],
+      "glb": "models/dials/cupcake-swirl.glb",
+      "sizeKb": 122.6
+    },
+    {
+      "slug": "cat-paw",
+      "name": "Cat Paw Pad",
+      "category": "Kawaii Critters",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Matte Sakura Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        38.9,
+        13.0
+      ],
+      "glb": "models/dials/cat-paw.glb",
+      "sizeKb": 248.2
+    },
+    {
+      "slug": "bear-face",
+      "name": "Teddy Bear",
+      "category": "Kawaii Critters",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "bear-snout",
+      "defaultDialColor": "Matte Latte Brown",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        37.8,
+        13.0
+      ],
+      "glb": "models/dials/bear-face.glb",
+      "sizeKb": 197.5
+    },
+    {
+      "slug": "bunny-ears",
+      "name": "Kawaii Bunny Ears",
+      "category": "Kawaii Critters",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "bunny-pom",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Matte Sakura Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        40.0,
+        43.9,
+        13.0
+      ],
+      "glb": "models/dials/bunny-ears.glb",
+      "sizeKb": 219.2
+    },
+    {
+      "slug": "heart-jewel",
+      "name": "Heart Jewel",
+      "category": "Magical & Celestial",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "faceted-gem",
+      "defaultDialColor": "Basic Bubblegum Pink",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        39.0,
+        13.0
+      ],
+      "glb": "models/dials/heart-jewel.glb",
+      "sizeKb": 395.4
+    },
+    {
+      "slug": "princess-crown",
+      "name": "Princess Crown",
+      "category": "Magical & Celestial",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "ruby-jewel",
+      "defaultDialColor": "Silk Gold",
+      "defaultButtonColor": "Basic Hot Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        36.0,
+        13.0
+      ],
+      "glb": "models/dials/princess-crown.glb",
+      "sizeKb": 183.1
+    },
+    {
+      "slug": "saturn-ring",
+      "name": "Saturn Ring",
+      "category": "Magical & Celestial",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Lilac Purple",
+      "defaultButtonColor": "Matte Lemon Yellow",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        48.0,
+        28.0,
+        13.0
+      ],
+      "glb": "models/dials/saturn-ring.glb",
+      "sizeKb": 181.3
+    },
+    {
+      "slug": "mermaid-shell",
+      "name": "Mermaid Shell",
+      "category": "Nature Charms",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ice Blue",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        41.8,
+        39.0,
+        13.0
+      ],
+      "glb": "models/dials/mermaid-shell.glb",
+      "sizeKb": 113.7
+    },
+    {
+      "slug": "strawberry",
+      "name": "Sweet Strawberry",
+      "category": "Nature Charms",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "berry-dome",
+      "defaultDialColor": "Basic Cherry Red",
+      "defaultButtonColor": "Matte Sakura Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        37.5,
+        42.0,
+        13.0
+      ],
+      "glb": "models/dials/strawberry.glb",
+      "sizeKb": 102.9
+    },
+    {
+      "slug": "sun-rays",
+      "name": "Sunburst Rays",
+      "category": "Nature Charms",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "sun-face",
+      "defaultDialColor": "Basic Tangerine Orange",
+      "defaultButtonColor": "Basic Sunflower Yellow",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        42.0,
+        13.0
+      ],
+      "glb": "models/dials/sun-rays.glb",
+      "sizeKb": 106.7
+    },
+    {
+      "slug": "retro-camera",
+      "name": "Retro Camera",
+      "category": "Fidget & Playful",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "camera-lens",
+      "defaultDialColor": "Matte Charcoal Black",
+      "defaultButtonColor": "Silk Silver",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        42.0,
+        32.0,
+        13.0
+      ],
+      "glb": "models/dials/retro-camera.glb",
+      "sizeKb": 105.3
+    },
+    {
+      "slug": "candy-gear",
+      "name": "Candy Gear",
+      "category": "Fidget & Playful",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "candy-gear",
+      "defaultDialColor": "Matte Mint Green",
+      "defaultButtonColor": "Matte Sakura Pink",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        40.5,
+        38.9,
+        13.0
+      ],
+      "glb": "models/dials/candy-gear.glb",
+      "sizeKb": 128.9
+    },
+    {
+      "slug": "capsule-orb",
+      "name": "Gachapon Capsule Orb",
+      "category": "Orbs",
+      "styleBadge": "3D Tactile Orb",
+      "compatibilityGroup": "orb",
+      "defaultButtonId": "capsule-orb-btn",
+      "defaultDialColor": "Basic Electric Cyan",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.1,
+      "dimensionsMm": [
+        31.9,
+        31.9,
+        23.0
+      ],
+      "glb": "models/dials/capsule-orb.glb",
+      "sizeKb": 225.9
+    },
+    {
+      "slug": "cloud-3puff",
+      "name": "Fluffy 3-Puff Cloud",
+      "category": "Basic Shapes",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ice Blue",
+      "defaultButtonColor": "Matte Lemon Yellow",
+      "zSeatMm": 6.2,
+      "dimensionsMm": [
+        46.0,
+        29.5,
+        13.0
+      ],
+      "glb": "models/dials/cloud-3puff.glb",
+      "sizeKb": 329.0
+    },
+    {
+      "slug": "sparkle-4pt",
+      "name": "4-Point Sparkle",
+      "category": "Basic Shapes",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Lilac Purple",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.2,
+      "dimensionsMm": [
+        42.6,
+        42.8,
+        13.0
+      ],
+      "glb": "models/dials/sparkle-4pt.glb",
+      "sizeKb": 339.4
+    },
+    {
+      "slug": "cat-head",
+      "name": "Kawaii Cat Head",
+      "category": "Basic Shapes",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Matte Sakura Pink",
+      "zSeatMm": 6.2,
+      "dimensionsMm": [
+        39.6,
+        37.7,
+        13.0
+      ],
+      "glb": "models/dials/cat-head.glb",
+      "sizeKb": 318.5
+    },
+    {
+      "slug": "scalloped-circle",
+      "name": "Scalloped Cookie",
+      "category": "Basic Shapes",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Sakura Pink",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.2,
+      "dimensionsMm": [
+        38.5,
+        40.0,
+        13.0
+      ],
+      "glb": "models/dials/scalloped-circle.glb",
+      "sizeKb": 63.7
+    },
+    {
+      "slug": "heart-clean",
+      "name": "Smooth Diamond-V Heart",
+      "category": "Basic Shapes",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Basic Bubblegum Pink",
+      "defaultButtonColor": "Matte Ivory White",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        40.4,
+        34.7,
+        12.5
+      ],
+      "glb": "models/dials/heart-clean.glb",
+      "sizeKb": 53.3
+    },
+    {
+      "slug": "rocket-flat",
+      "name": "Rocket Ship (Flat)",
+      "category": "Space Adventure",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Basic Cherry Red",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        37.6,
+        42.9,
+        12.5
+      ],
+      "glb": "models/dials/rocket-flat.glb",
+      "sizeKb": 51.7
+    },
+    {
+      "slug": "planet-flat",
+      "name": "Cosmic Planet (Flat)",
+      "category": "Space Adventure",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Basic Electric Purple",
+      "defaultButtonColor": "Basic Electric Cyan",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        42.5,
+        31.0,
+        12.5
+      ],
+      "glb": "models/dials/planet-flat.glb",
+      "sizeKb": 54.4
+    },
+    {
+      "slug": "spaceman-flat",
+      "name": "Spaceman Helmet (Flat)",
+      "category": "Space Adventure",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Silk Gold",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        41.2,
+        35.4,
+        12.5
+      ],
+      "glb": "models/dials/spaceman-flat.glb",
+      "sizeKb": 58.8
+    },
+    {
+      "slug": "alien-flat",
+      "name": "Retro Alien Head (Flat)",
+      "category": "Space Adventure",
+      "styleBadge": "Flat Smooth",
+      "compatibilityGroup": "plaque",
+      "defaultButtonId": "smooth-dome",
+      "defaultDialColor": "Basic Neon Slime Green",
+      "defaultButtonColor": "Matte Charcoal Black",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        34.3,
+        40.6,
+        12.5
+      ],
+      "glb": "models/dials/alien-flat.glb",
+      "sizeKb": 61.5
+    },
+    {
+      "slug": "rocket-3d",
+      "name": "Rocket Ship (3D Sculpted)",
+      "category": "3D Sculpted",
+      "styleBadge": "3D Sculpted",
+      "compatibilityGroup": "space3d",
+      "defaultButtonId": "space-3d-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Basic Cherry Red",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        42.7,
+        51.7,
+        17.3
+      ],
+      "glb": "models/dials/rocket-3d.glb",
+      "sizeKb": 971.2
+    },
+    {
+      "slug": "saturn-3d",
+      "name": "Saturn Planet (3D Sculpted)",
+      "category": "3D Sculpted",
+      "styleBadge": "3D Sculpted",
+      "compatibilityGroup": "space3d",
+      "defaultButtonId": "space-3d-dome",
+      "defaultDialColor": "Basic Electric Purple",
+      "defaultButtonColor": "Silk Gold",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        52.5,
+        32.8,
+        15.5
+      ],
+      "glb": "models/dials/saturn-3d.glb",
+      "sizeKb": 774.6
+    },
+    {
+      "slug": "spaceman-3d",
+      "name": "Spaceman Helmet (3D Sculpted)",
+      "category": "3D Sculpted",
+      "styleBadge": "3D Sculpted",
+      "compatibilityGroup": "space3d",
+      "defaultButtonId": "space-3d-dome",
+      "defaultDialColor": "Matte Ivory White",
+      "defaultButtonColor": "Basic Electric Cyan",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        44.2,
+        38.0,
+        16.0
+      ],
+      "glb": "models/dials/spaceman-3d.glb",
+      "sizeKb": 804.6
+    },
+    {
+      "slug": "alien-3d",
+      "name": "Retro Alien Head (3D Sculpted)",
+      "category": "3D Sculpted",
+      "styleBadge": "3D Sculpted",
+      "compatibilityGroup": "space3d",
+      "defaultButtonId": "space-3d-dome",
+      "defaultDialColor": "Basic Neon Slime Green",
+      "defaultButtonColor": "Matte Charcoal Black",
+      "zSeatMm": 6.65,
+      "dimensionsMm": [
+        35.6,
+        43.4,
+        16.2
+      ],
+      "glb": "models/dials/alien-3d.glb",
+      "sizeKb": 880.1
+    }
+  ],
+  "buttons": [
+    {
+      "id": "smooth-dome",
+      "name": "Smooth Dome",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        15.6,
+        15.6,
+        10.4
+      ],
+      "glb": "models/buttons/smooth-dome.glb",
+      "sizeKb": 47.3
+    },
+    {
+      "id": "faceted-gem",
+      "name": "Faceted Crystal Gem",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.7
+      ],
+      "glb": "models/buttons/faceted-gem.glb",
+      "sizeKb": 22.9
+    },
+    {
+      "id": "ruby-jewel",
+      "name": "Stepped Bezel Dome",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.5
+      ],
+      "glb": "models/buttons/ruby-jewel.glb",
+      "sizeKb": 72.2
+    },
+    {
+      "id": "bear-snout",
+      "name": "Bear Nose",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.3
+      ],
+      "glb": "models/buttons/bear-snout.glb",
+      "sizeKb": 91.6
+    },
+    {
+      "id": "bunny-pom",
+      "name": "Cloud Pom-Pom (Textured)",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.3
+      ],
+      "glb": "models/buttons/bunny-pom.glb",
+      "sizeKb": 211.3
+    },
+    {
+      "id": "berry-dome",
+      "name": "Dimpled Berry (Textured)",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.4
+      ],
+      "glb": "models/buttons/berry-dome.glb",
+      "sizeKb": 95.1
+    },
+    {
+      "id": "sun-face",
+      "name": "Sunburst Textured Dome",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.3
+      ],
+      "glb": "models/buttons/sun-face.glb",
+      "sizeKb": 103.1
+    },
+    {
+      "id": "camera-lens",
+      "name": "Fluted Ringed Lens (Textured)",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        11.2
+      ],
+      "glb": "models/buttons/camera-lens.glb",
+      "sizeKb": 96.5
+    },
+    {
+      "id": "candy-gear",
+      "name": "Concentric Bullseye (Textured)",
+      "compatibilityGroup": "plaque",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        10.6
+      ],
+      "glb": "models/buttons/candy-gear.glb",
+      "sizeKb": 129.4
+    },
+    {
+      "id": "bumpy-pearl-orb",
+      "name": "7-Pearl Bumpy Dome (Textured)",
+      "compatibilityGroup": "orb",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        21.5
+      ],
+      "glb": "models/buttons/bumpy-pearl-orb.glb",
+      "sizeKb": 331.6
+    },
+    {
+      "id": "smooth-orb",
+      "name": "Smooth Orb Dome",
+      "compatibilityGroup": "orb",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        20.5
+      ],
+      "glb": "models/buttons/smooth-orb.glb",
+      "sizeKb": 160.6
+    },
+    {
+      "id": "capsule-orb-btn",
+      "name": "Ringed Flat-Dome (Textured)",
+      "compatibilityGroup": "orb",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        19.5
+      ],
+      "glb": "models/buttons/capsule-orb-btn.glb",
+      "sizeKb": 112.4
+    },
+    {
+      "id": "space-3d-dome",
+      "name": "Smooth High Dome (3D Space)",
+      "compatibilityGroup": "space3d",
+      "dimensionsMm": [
+        15.6,
+        15.6,
+        14.0
+      ],
+      "glb": "models/buttons/space-3d-dome.glb",
+      "sizeKb": 68.5
+    },
+    {
+      "id": "ps-bow-3d-btn",
+      "name": "Smooth High-Crown Dome (3D Bow)",
+      "compatibilityGroup": "matched_ps_bow_3d",
+      "dimensionsMm": [
+        15.6,
+        15.6,
+        14.2
+      ],
+      "glb": "models/buttons/ps-bow-3d-btn.glb",
+      "sizeKb": 46.0
+    },
+    {
+      "id": "ufo-dome",
+      "name": "Tall Cockpit Dome (UFO)",
+      "compatibilityGroup": "matched_ufo",
+      "dimensionsMm": [
+        16.2,
+        16.2,
+        15.0
+      ],
+      "glb": "models/buttons/ufo-dome.glb",
+      "sizeKb": 333.8
+    },
+    {
+      "id": "donut-hole",
+      "name": "Textured Glaze Dome (Donut)",
+      "compatibilityGroup": "matched_donut",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        13.3
+      ],
+      "glb": "models/buttons/donut-hole.glb",
+      "sizeKb": 90.5
+    },
+    {
+      "id": "macaron-pearl-btn",
+      "name": "Swirl Textured Dome (Macaron)",
+      "compatibilityGroup": "matched_macaron",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        13.0
+      ],
+      "glb": "models/buttons/macaron-pearl-btn.glb",
+      "sizeKb": 104.6
+    },
+    {
+      "id": "cupcake-rosette",
+      "name": "Rosette Swirl Dome (Cupcake)",
+      "compatibilityGroup": "matched_cupcake",
+      "dimensionsMm": [
+        16.0,
+        16.0,
+        12.7
+      ],
+      "glb": "models/buttons/cupcake-rosette.glb",
+      "sizeKb": 121.3
+    }
+  ]
+}

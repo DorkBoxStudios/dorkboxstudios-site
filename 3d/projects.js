@@ -112,7 +112,7 @@
     });
   }
 
-  fetch('../assets/3d/projects.json?v=1')
+  fetch('../assets/3d/projects.json?v=3')
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {
       if (!data) return;

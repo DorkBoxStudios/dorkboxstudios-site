@@ -5,9 +5,55 @@
   "hubSubtitle": "Physical products engineered in Autodesk Fusion, iterated on the Bambu Lab P2S + AMS, and paired with interactive real-time 3D WebGL visualizers.",
   "categories": [
     { "id": "all", "label": "All 3D Projects" },
+    { "id": "dials", "label": "Tamagotchi Click-Dials" },
     { "id": "mirrors", "label": "Mirror Frames" }
   ],
   "projects": [
+    {
+      "id": "paradise-click-dials",
+      "category": "dials",
+      "status": "Live · 37 Dials + 3D Configurator",
+      "statusType": "live",
+      "title": "Tamagotchi Paradise Direct Slip-On Click-Dials",
+      "tagline": "Hardware-verified slip-on custom dials with an engineered zero-glue floating center click button — keeps 100% spin & push-button action with zero shell disassembly.",
+      "href": "../dials/",
+      "primaryCta": "Launch 3D Click-Dial Studio →",
+      "secondaryHref": "https://www.etsy.com/shop/DorkBoxStudios",
+      "secondaryCta": "Shop on Etsy",
+      "specs": [
+        "37 Direct Click-Dial Designs",
+        "Smart Compatible Button Swapping",
+        "27 Bambu Lab PLA Swatches (Matte/Basic/Silk)",
+        "Zero-Glue Captive Click Mechanism",
+        "Hardware Fit-Verified on Bambu Lab P2S"
+      ],
+      "items": [
+        {
+          "name": "All 32 Flat & Classic Dials",
+          "style": "9 Compatible Smooth & Textured Buttons",
+          "image": "../assets/dials/previews/sheet_32_flat.webp",
+          "href": "../dials/?dial=ps-bow-flat"
+        },
+        {
+          "name": "5 Sculpted 3D Dials",
+          "style": "3D Puffed Bow + 4 Space 3D",
+          "image": "../assets/dials/previews/sheet_5_3d.webp",
+          "href": "../dials/?dial=ps-bow-3d"
+        },
+        {
+          "name": "Bumpy Pearl Globe",
+          "style": "3D Tactile Orb · 3 Orb Buttons",
+          "image": "../assets/dials/previews/bumpy_globe.webp",
+          "href": "../dials/?dial=bumpy-globe"
+        },
+        {
+          "name": "Retro UFO Saucer",
+          "style": "Multi-Color 3D Sculpted",
+          "image": "../assets/dials/previews/ufo.webp",
+          "href": "../dials/?dial=ufo-saucer"
+        }
+      ]
+    },
     {
       "id": "mirror-frames",
       "category": "mirrors",

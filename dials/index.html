@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamagotchi Paradise 3D Click-Dial Configurator | DorkBox Studios</title>
+  <meta name="description" content="Mix and match 37 custom 3D-printed Tamagotchi Paradise Click-Dials, compatible center buttons, and 27 Bambu Lab PLA Matte, Basic &amp; Silk colors in live interactive 3D.">
+  <meta name="theme-color" content="#101013">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-+S5cjrE2kA9WKYoBqOcm8PSjn1mZpTjpO5Uc7USBpj0=' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://cdn.jsdelivr.net; base-uri 'self'; object-src 'none';">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dorkboxstudios.com/dials/">
+  <meta property="og:title" content="Tamagotchi Paradise 3D Click-Dial Configurator | DorkBox Studios">
+  <meta property="og:description" content="Build your custom 2-color Tamagotchi Paradise Click-Dial in interactive 3D. Pick your outer dial, compatible center button, and Bambu Lab PLA colors.">
+  <meta property="og:image" content="https://dorkboxstudios.com/assets/brand/og-share-v2.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://dorkboxstudios.com/assets/brand/og-share-v2.jpg">
+
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/brand/favicon-64.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="../assets/brand/favicon-512.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css?v=10">
+  <link rel="stylesheet" href="../mirrors/mirrors.css?v=4">
+  <link rel="stylesheet" href="dials.css?v=3">
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="../" class="brand-link" aria-label="DorkBox Studios Home">
+        <img src="../assets/brand/logo-darkbg.png" alt="DorkBox Studios" class="nav-logo" width="180" height="45">
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../#work">Portfolio</a>
+        <a href="../3d/">3D Projects</a>
+        <a href="../mirrors/">Mirror Frames</a>
+        <a href="./" class="is-active">Click-Dials</a>
+        <a href="../#resume">Resume</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.etsy.com/shop/DorkBoxStudios" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Etsy Shop &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="mirrors-main dials-main">
+    <div class="container">
+      <div class="mirrors-breadcrumb">
+        <div class="crumb-trail">
+          <a href="../">DorkBox Studios</a>
+          <span>/</span>
+          <a href="../3d/">3D Projects</a>
+          <span>/</span>
+          <span>Paradise Click-Dials 3D Studio</span>
+        </div>
+        <div class="dials-quick-meta">
+          <span class="badge badge-live">37 Direct Dials</span>
+          <span class="badge badge-accent">Zero-Glue Click Mechanism</span>
+        </div>
+      </div>
+
+      <div class="configurator-grid dials-config-grid">
+        <!-- Left: Interactive 3D WebGL Studio Viewport -->
+        <section class="viewport-panel" aria-label="Interactive 3D click-dial preview">
+          <div class="viewport-stage" id="viewport-stage">
+            <div class="viewport-loader" id="viewport-loader">
+              <div class="spinner" aria-hidden="true"></div>
+              <span id="loader-text">Loading 3D Click-Dial...</span>
+            </div>
+            <span class="viewport-hint">Drag to spin &middot; Scroll or pinch to zoom</span>
+          </div>
+
+          <div class="viewport-toolbar">
+            <div class="cam-presets" role="group" aria-label="Camera angle presets">
+              <button type="button" class="tool-pill" data-cam-preset="front">Front</button>
+              <button type="button" class="tool-pill is-active" data-cam-preset="angle">3D Angle</button>
+              <button type="button" class="tool-pill" data-cam-preset="side">Side</button>
+              <button type="button" class="tool-pill" data-cam-preset="back">Back Bore</button>
+            </div>
+            <div class="demo-actions" role="group" aria-label="Mechanism demos">
+              <button type="button" class="tool-pill tool-pill-accent" id="click-test-btn" title="Animate the floating center button click travel">Click Test</button>
+              <button type="button" class="tool-pill" id="explode-btn" aria-pressed="false" title="Slide the captive center button out the bottom bore to inspect the zero-glue mechanism">Explode View</button>
+            </div>
+          </div>
+
+          <div class="dial-feature-strip">
+            <div class="feature-chip">
+              <strong>Real-Hardware Fit</strong>
+              <span>Slips onto stock Tamagotchi Paradise dial &mdash; zero shell disassembly</span>
+            </div>
+            <div class="feature-chip">
+              <strong>Full Spin + Click</strong>
+              <span>Floating center button keeps 100% click action with zero glue</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right: Mix-and-Match Dial, Button & Bambu PLA Color Studio -->
+        <section class="controls-panel dials-controls" aria-label="Click-dial part and color customizer">
+          <div class="controls-head">
+            <div class="badge-row">
+              <span class="badge badge-live" id="dial-style-badge">Flat Smooth</span>
+              <span class="badge badge-compat" id="compat-badge">Mix &amp; Match Compatible</span>
+            </div>
+            <h1 id="dial-title">Tamagotchi Paradise Click-Dial Studio</h1>
+            <p class="dials-subtitle">Pick your outer dial topper, choose a compatible center button, and preview any Bambu Lab PLA color combo live in 3D.</p>
+            <div class="spec-pills" id="dial-specs"></div>
+          </div>
+
+          <!-- Step 1 & 2: Easy Compatible Part Dropdowns -->
+          <div class="part-selectors-box">
+            <div class="select-field">
+              <label class="select-label" for="dial-select">
+                <span class="step-num">1</span>
+                <span>Outer Dial Topper</span>
+              </label>
+              <select id="dial-select" class="dials-select" aria-label="Select outer dial topper"></select>
+            </div>
+
+            <div class="select-field">
+              <label class="select-label" for="button-select">
+                <span class="step-num">2</span>
+                <span>Center Click Button</span>
+                <span class="compat-count" id="compat-count"></span>
+              </label>
+              <select id="button-select" class="dials-select" aria-label="Select compatible center click button"></select>
+              <p class="compat-note" id="compat-note"></p>
+            </div>
+          </div>
+
+          <!-- Step 3: Pick Which Part to Color -->
+          <div class="color-target-section">
+            <div class="color-target-head">
+              <span class="select-label"><span class="step-num">3</span><span>Bambu Lab PLA Colors</span></span>
+              <div class="quick-color-tools">
+                <button type="button" class="mini-tool-btn" id="swap-colors-btn" title="Swap outer dial and center button colors">Swap</button>
+                <button type="button" class="mini-tool-btn" id="random-combo-btn" title="Try a random color pairing">Surprise Me</button>
+              </div>
+            </div>
+
+            <div class="slot-list two-col-slots" id="part-color-tabs" role="group" aria-label="Choose part to color">
+              <button type="button" class="slot-btn is-active" data-color-target="dial" id="tab-dial-color">
+                <span class="slot-swatch" id="swatch-dial"></span>
+                <span class="slot-info">
+                  <strong>Outer Dial Topper</strong>
+                  <span id="readout-dial-color">Matte Sakura Pink</span>
+                </span>
+              </button>
+              <button type="button" class="slot-btn" data-color-target="button" id="tab-button-color">
+                <span class="slot-swatch" id="swatch-button"></span>
+                <span class="slot-info">
+                  <strong>Center Click Button</strong>
+                  <span id="readout-button-color">Basic Hot Pink</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bambu Lab PLA Swatch Palette -->
+          <div class="palette-box">
+            <div class="palette-head">
+              <strong id="palette-target-title">Outer Dial Color</strong>
+              <div class="finish-filter-pills" id="finish-filter-pills" role="group" aria-label="Filter Bambu PLA finish">
+                <button type="button" class="finish-pill is-active" data-finish-filter="all">All</button>
+                <button type="button" class="finish-pill" data-finish-filter="matte">Matte</button>
+                <button type="button" class="finish-pill" data-finish-filter="basic">Basic</button>
+                <button type="button" class="finish-pill" data-finish-filter="silk">Silk</button>
+              </div>
+            </div>
+
+            <div class="filament-grid" id="filament-grid" aria-label="Bambu Lab PLA filament swatches"></div>
+          </div>
+
+          <!-- Ready-to-Paste Etsy Order Code -->
+          <div class="order-summary-box">
+            <div class="order-summary-head">
+              <h3>Your Custom Order Code (Paste into Etsy Personalization)</h3>
+            </div>
+            <div class="order-code-preview" id="order-code-preview"></div>
+          </div>
+
+          <div class="config-actions">
+            <button type="button" class="btn btn-primary" id="copy-order-btn">Copy Order Code for Etsy</button>
+            <div class="config-actions-row">
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-link-btn">Copy Shareable 3D Link</button>
+              <a href="https://www.etsy.com/shop/DorkBoxStudios" class="btn btn-ghost btn-sm" id="etsy-shop-link" target="_blank" rel="noopener noreferrer">Open Etsy Shop &rarr;</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>&copy; 2027 DorkBox Studios. Independent fan-made accessories compatible with Tamagotchi Paradise.</span>
+      <a href="../3d/" class="back-top">&larr; All 3D Projects</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="configurator.js?v=4"></script>
+</body>
+</html>
