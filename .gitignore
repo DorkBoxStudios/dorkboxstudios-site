@@ -1,4 +1,5 @@
-# Prevent accidental commits of secrets, keys, or local temp files
+# Prevent accidental commits of secrets, keys, local handoff docs, or temp files
+WEBSITE_HANDOFF.md
 .env
 .env.*
 *.pem
